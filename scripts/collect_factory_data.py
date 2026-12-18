@@ -51,22 +51,33 @@ INVENTORY = [
     ("C", "SnapVanish", "Gesture Webcam CV Effects"),
 ]
 
-# Verified architectural relationships (visualized distinctly from ambient network fabric).
+# Verified architectural & domain pipeline relationships across the 32 units.
 ARCHITECTURAL_LINKS = [
     ("DevPlatform", "Runloop", "orchestrates"),
     ("DevPlatform", "Eks-Slo-Platform", "deploys-to"),
     ("Eks-Slo-Platform", "target-reconciliation-service", "reconciles"),
+    ("Terraform-aws-ecs-blue-green", "Eks-Slo-Platform", "canary-iac"),
+    ("Terraform-Org-Governance", "Privatelink-Serverless-api", "governs"),
+    ("Sagemaker-Vision-MLops", "BackSeat", "vision-mlops"),
+    ("RouteKernel", "CoreMach9", "edge-perf"),
+    ("RouteKernel", "LoadMach9", "load-profile"),
     ("Model-Lens", "Eks-Slo-Platform", "telemetry"),
+    ("Model-Lens", "Runloop", "agent-traces"),
+    ("Token-Tariff", "Model-Lens", "cost-telemetry"),
     ("mcp-authz-proxy", "Mcp-Server-Atlas", "governs"),
     ("Agentcore-Architecture-Harness", "mcp-authz-proxy", "uses-mcp"),
     ("LLM-Hallucination-Detector", "EvalCore", "verifies"),
     ("RAG-Attest", "Oriel", "retrieves"),
     ("PromptTestKit", "EvalCore", "gates"),
     ("Eval-Boundary-Controller", "EvalCore", "bounds"),
+    ("DiffMind", "Runloop", "pr-feedback"),
+    ("Aevora", "GraphForge", "agent-graph"),
     ("CoreMach9", "FrameworkFaceoff", "benchmarks"),
     ("LoadMach9", "FrameworkFaceoff", "benchmarks"),
     ("Synoptic", "Orbiscope", "spatial-data"),
     ("EDWIN", "NeuroMirror", "cv-landmarks"),
+    ("EDWIN", "SnapVanish", "cv-segmentation"),
+    ("BackSeat", "EDWIN", "perception-stream"),
 ]
 
 

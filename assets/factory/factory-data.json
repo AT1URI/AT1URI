@@ -1,6 +1,6 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-18T07:57:26Z",
+  "generated_at": "2026-12-18T08:17:26Z",
   "summary": {
     "total_units": 32,
     "divisions": {
@@ -35,9 +35,44 @@
       "relation": "reconciles"
     },
     {
+      "source": "Terraform-aws-ecs-blue-green",
+      "target": "Eks-Slo-Platform",
+      "relation": "canary-iac"
+    },
+    {
+      "source": "Terraform-Org-Governance",
+      "target": "Privatelink-Serverless-api",
+      "relation": "governs"
+    },
+    {
+      "source": "Sagemaker-Vision-MLops",
+      "target": "BackSeat",
+      "relation": "vision-mlops"
+    },
+    {
+      "source": "RouteKernel",
+      "target": "CoreMach9",
+      "relation": "edge-perf"
+    },
+    {
+      "source": "RouteKernel",
+      "target": "LoadMach9",
+      "relation": "load-profile"
+    },
+    {
       "source": "Model-Lens",
       "target": "Eks-Slo-Platform",
       "relation": "telemetry"
+    },
+    {
+      "source": "Model-Lens",
+      "target": "Runloop",
+      "relation": "agent-traces"
+    },
+    {
+      "source": "Token-Tariff",
+      "target": "Model-Lens",
+      "relation": "cost-telemetry"
     },
     {
       "source": "mcp-authz-proxy",
@@ -70,6 +105,16 @@
       "relation": "bounds"
     },
     {
+      "source": "DiffMind",
+      "target": "Runloop",
+      "relation": "pr-feedback"
+    },
+    {
+      "source": "Aevora",
+      "target": "GraphForge",
+      "relation": "agent-graph"
+    },
+    {
       "source": "CoreMach9",
       "target": "FrameworkFaceoff",
       "relation": "benchmarks"
@@ -88,6 +133,16 @@
       "source": "EDWIN",
       "target": "NeuroMirror",
       "relation": "cv-landmarks"
+    },
+    {
+      "source": "EDWIN",
+      "target": "SnapVanish",
+      "relation": "cv-segmentation"
+    },
+    {
+      "source": "BackSeat",
+      "target": "EDWIN",
+      "relation": "perception-stream"
     }
   ],
   "units": [

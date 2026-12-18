@@ -273,69 +273,95 @@ def generate_svg(data: dict) -> str:
   </g>
 """)
 
-    # Layer 1: Ambient Industrial Network Fabric
+    # Layer 1: Dense Dual-Rail Industrial Network Fabric + Chamfered Unit Drop-Legs
     parts.append('<g id="layer-ambient-network">')
     busbars = [
-        (42, 316, 1158, 316, C_AMBER, "flow-slow"),
-        (42, 720, 515, 720, C_GOLD, "flow-med"),
-        (685, 720, 1158, 720, C_GOLD, "flow-rev"),
-        (42, 1424, 1158, 1424, C_WHITE, "flow-fast"),
-        (312, 174, 312, 1740, C_AMBER, "flow-slow"),
-        (884, 174, 884, 1740, C_GOLD, "flow-med"),
+        (42, 312, 1158, 312, C_AMBER, "flow-slow"),
+        (42, 322, 1158, 322, C_GOLD, "flow-fast"),
+        (42, 716, 512, 716, C_GOLD, "flow-med"),
+        (42, 726, 512, 726, C_WHITE, "flow-rev"),
+        (688, 716, 1158, 716, C_GOLD, "flow-rev"),
+        (688, 726, 1158, 726, C_AMBER, "flow-med"),
+        (42, 1022, 1158, 1022, C_GOLD, "flow-med"),
+        (42, 1420, 1158, 1420, C_WHITE, "flow-fast"),
+        (42, 1430, 1158, 1430, C_GREEN, "flow-med"),
+        (312, 154, 312, 1784, C_AMBER, "flow-slow"),
+        (600, 154, 600, 1784, C_GOLD, "flow-fast"),
+        (884, 154, 884, 1784, C_WHITE, "flow-med"),
     ]
     for bx1, by1, bx2, by2, col, cls in busbars:
-        parts.append(f'<line x1="{bx1}" y1="{by1}" x2="{bx2}" y2="{by2}" stroke="#1a2230" stroke-width="2.6"/>')
-        parts.append(f'<line x1="{bx1}" y1="{by1}" x2="{bx2}" y2="{by2}" stroke="{col}" stroke-opacity="0.36" stroke-width="1.3" class="{cls}"/>')
+        parts.append(f'<line x1="{bx1}" y1="{by1}" x2="{bx2}" y2="{by2}" stroke="#17202e" stroke-width="4.2"/>')
+        parts.append(f'<line x1="{bx1}" y1="{by1}" x2="{bx2}" y2="{by2}" stroke="{col}" stroke-opacity="0.52" stroke-width="1.5" class="{cls}"/>')
+
+    for sx, scol, sdur in [(312, C_AMBER, 5.5), (600, C_GOLD, 3.8), (884, C_WHITE, 4.6)]:
+        sd = f"M {sx} 154 L {sx} 1784"
+        parts.append(render_particle(sd, sdur, -0.5, scol, 2.8))
+        parts.append(render_particle(sd, sdur * 1.4, -2.1, C_GREEN, 2.2, "rect"))
 
     for idx, u in enumerate(units):
         p = pos[u["name"]]
         div = u["division"]
         if div == "A":
-            d1 = make_curved_conduit(p["cx"], p["cy"], p["cx"], 316, "chamfer")
+            d_in = make_curved_conduit(p["cx"] - 36, 312, p["cx"] - 36, p["y"], "chamfer")
+            d_out = make_curved_conduit(p["cx"] + 36, p["y"] + p["h"], p["cx"] + 36, 322, "chamfer")
             col, cls = C_AMBER, "flow-med"
         elif div == "B":
-            d1 = make_curved_conduit(p["cx"], p["cy"], 600, 802, "bezier")
-            col, cls = C_GOLD_DIM, "flow-slow"
+            d_in = make_curved_conduit(p["cx"], p["cy"], 600, 802, "bezier")
+            d_out = make_curved_conduit(p["cx"] + 30, p["y"] + p["h"], p["cx"] + 30, 1022, "chamfer")
+            col, cls = C_GOLD, "flow-slow"
         else:
-            d1 = make_curved_conduit(p["cx"], p["cy"], p["cx"], 1424, "chamfer")
-            col, cls = C_MUTED, "flow-fast"
+            d_in = make_curved_conduit(p["cx"] - 36, 1420, p["cx"] - 36, p["y"], "chamfer")
+            d_out = make_curved_conduit(p["cx"] + 36, p["y"] + p["h"], p["cx"] + 36, 1430, "chamfer")
+            col, cls = C_WHITE, "flow-fast"
 
-        parts.append(f'<path d="{d1}" fill="none" stroke="{col}" stroke-opacity="0.32" stroke-width="1.2" class="{cls}"/>')
+        parts.append(f'<path d="{d_in}" fill="none" stroke="#16202e" stroke-width="3.2"/>')
+        parts.append(f'<path d="{d_in}" fill="none" stroke="{col}" stroke-opacity="0.48" stroke-width="1.3" class="{cls}"/>')
+        parts.append(f'<path d="{d_out}" fill="none" stroke="{col}" stroke-opacity="0.35" stroke-width="1.1" class="flow-rev"/>')
+
+        dur = seeded_float(f"amb-{idx}", 2.0, 4.8)
+        beg = -seeded_float(f"amb-b-{idx}", 0.0, dur)
+        parts.append(render_particle(d_in, dur, beg, col, 2.3))
         if idx % 2 == 0:
-            dur = seeded_float(f"amb-{idx}", 2.2, 5.2)
-            beg = -seeded_float(f"amb-b-{idx}", 0.0, dur)
-            parts.append(render_particle(d1, dur, beg, col, 2.2))
+            parts.append(render_particle(d_out, dur * 1.25, beg * 0.7, C_GOLD, 1.9, "rect"))
 
     parts.append("</g>")
 
-    # Layer 2: Verified Architectural Links with Junction Hubs & Triple Particle Streams
+    # Layer 2: Multi-Lane Verified Architectural Pipelines & Junction Hubs
     parts.append('<g id="layer-architectural-links">')
     for idx, link in enumerate(arch_links):
         s_name, t_name = link["source"], link["target"]
         if s_name not in pos or t_name not in pos:
             continue
         sp, tp = pos[s_name], pos[t_name]
-        sx, sy = sp["cx"], sp["cy"]
-        tx, ty = tp["cx"], tp["cy"]
+        sx = sp["cx"] + (18 if sp["cx"] < tp["cx"] else -18)
+        sy = sp["cy"]
+        tx = tp["cx"] - (18 if sp["cx"] < tp["cx"] else -18)
+        ty = tp["cy"]
         d = make_curved_conduit(sx, sy, tx, ty, "bezier")
-        parts.append(f'<path d="{d}" fill="none" stroke="{C_GOLD}" stroke-opacity="0.24" stroke-width="2.8"/>')
-        parts.append(f'<path d="{d}" fill="none" stroke="{C_GOLD}" stroke-opacity="0.72" stroke-width="1.3" class="flow-med"/>')
+        parts.append(f'<path d="{d}" fill="none" stroke="#141c28" stroke-width="5.2"/>')
+        parts.append(f'<path d="{d}" fill="none" stroke="{C_GOLD}" stroke-opacity="0.32" stroke-width="3.0"/>')
+        parts.append(f'<path d="{d}" fill="none" stroke="{C_GOLD}" stroke-opacity="0.88" stroke-width="1.4" class="flow-fast"/>')
 
-        dur1 = seeded_float(f"link1-{s_name}-{t_name}", 2.0, 4.3)
+        dur1 = seeded_float(f"link1-{s_name}-{t_name}", 1.8, 3.9)
         dur2 = dur1 * 1.45
         dur3 = dur1 * 1.85
         beg1 = -seeded_float(f"b1-{idx}", 0.0, dur1)
         beg2 = -seeded_float(f"b2-{idx}", 0.0, dur2)
         beg3 = -seeded_float(f"b3-{idx}", 0.0, dur3)
-        parts.append(render_particle(d, dur1, beg1, C_GOLD, 3.0))
-        parts.append(render_particle(d, dur2, beg2, C_WHITE, 2.2, "rect"))
-        parts.append(render_particle(d, dur3, beg3, C_GREEN, 1.9))
+        parts.append(render_particle(d, dur1, beg1, C_GOLD, 3.2))
+        parts.append(render_particle(d, dur2, beg2, C_WHITE, 2.3, "rect"))
+        parts.append(render_particle(d, dur3, beg3, C_GREEN, 2.0))
 
-    # Junction nodes at busbar intersections
-    for jx, jy, jcol in [(312, 316, C_AMBER), (884, 316, C_AMBER), (312, 720, C_GOLD), (884, 720, C_GOLD), (312, 1424, C_WHITE), (884, 1424, C_WHITE)]:
+    junctions = [
+        (312, 312, C_AMBER), (600, 312, C_GOLD), (884, 312, C_AMBER),
+        (312, 716, C_GOLD), (884, 716, C_GOLD),
+        (312, 1022, C_GOLD), (600, 1022, C_GOLD), (884, 1022, C_GOLD),
+        (312, 1420, C_WHITE), (600, 1420, C_GREEN), (884, 1420, C_WHITE),
+    ]
+    for jx, jy, jcol in junctions:
         parts.append(
-            f'<circle cx="{jx}" cy="{jy}" r="6" fill="#0b1017" stroke="{jcol}" stroke-width="1.5" filter="url(#glow-soft)"/>'
-            f'<circle cx="{jx}" cy="{jy}" r="2.4" fill="{jcol}" class="pulse-ok"/>'
+            f'<circle cx="{jx}" cy="{jy}" r="7" fill="#0b1017" stroke="{jcol}" stroke-width="1.8" filter="url(#glow-soft)"/>'
+            f'<circle cx="{jx}" cy="{jy}" r="2.8" fill="{jcol}" class="pulse-ok"/>'
         )
     parts.append("</g>")
 
