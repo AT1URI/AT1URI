@@ -1,4 +1,4 @@
-name: Update Living Factory Telemetry
+name: Update CONVERGENCE Telemetry
 
 on:
   schedule:
@@ -8,9 +8,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: convergence-telemetry-refresh
+  cancel-in-progress: false
+
 jobs:
-  refresh-factory:
+  refresh-convergence:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -25,17 +30,33 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/collect_factory_data.py
 
-      - name: Regenerate Living Factory SVG and README
+      - name: Regenerate CONVERGENCE SVG and README
         run: |
           python scripts/generate_factory_svg.py
           python scripts/generate_readme.py
 
-      - name: Commit updated factory assets if changed
+      - name: Verify SVG XML, GitHub compatibility, and 32-unit integrity
+        run: python scripts/verify_factory.py
+
+      - name: Publish telemetry summary
+        run: |
+          python -c "
+          import json
+          from pathlib import Path
+          d = json.loads(Path('assets/factory/factory-data.json').read_text())
+          c = d['summary']['ci_counts']
+          svg_kb = Path('assets/factory/factory.svg').stat().st_size / 1024
+          print(f'### AT1URI // CONVERGENCE Telemetry')
+          print(f'- **Units:** {d[\"summary\"][\"total_units\"]} | **Workflows:** {d[\"summary\"][\"total_workflows\"]} | **SVG Size:** {svg_kb:.1f} KB')
+          print(f'- **CI:** {c[\"passing\"]} passing, {c[\"failing\"]} failing, {c[\"warning\"]} warn, {c[\"none\"] + c[\"configured_no_runs\"]} no-CI')
+          " >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit updated assets if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/factory/factory-data.json assets/factory/factory.svg README.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore(factory): refresh live CI telemetry and SVG"
+            git commit -m "chore(convergence): refresh live CI telemetry and SVG"
             git push
           fi

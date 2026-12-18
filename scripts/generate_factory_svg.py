@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the Living Factory animated SVG (GitHub README compatible: pure SVG + CSS + SMIL)."""
+"""Generate the AT1URI // CONVERGENCE animated SVG (GitHub README compatible: pure SVG + CSS + SMIL)."""
 
 import hashlib
 import json
@@ -65,7 +65,6 @@ def compute_unit_positions(units: list) -> dict:
     card_w = 264
     card_h = 128
 
-    # Division A: 8 units -> 4 cols x 2 rows (y: 178..468)
     div_a = [u for u in units if u["division"] == "A"]
     for idx, u in enumerate(div_a):
         col = idx % 4
@@ -74,7 +73,6 @@ def compute_unit_positions(units: list) -> dict:
         y = 178 + row * 150 + (8 if col % 2 == 1 else 0)
         pos[u["name"]] = {"x": x, "y": y, "w": card_w, "h": card_h, "cx": x + card_w / 2, "cy": y + card_h / 2}
 
-    # Division B: 14 units -> 4 cols x 4 rows (row 1 leaves center slot for MCP/Eval Hub)
     div_b = [u for u in units if u["division"] == "B"]
     b_slots = [
         (0, 0), (1, 0), (2, 0), (3, 0),
@@ -88,7 +86,6 @@ def compute_unit_positions(units: list) -> dict:
         y = 582 + row * 150 + (8 if col % 2 == 1 else 0)
         pos[u["name"]] = {"x": x, "y": y, "w": card_w, "h": card_h, "cx": x + card_w / 2, "cy": y + card_h / 2}
 
-    # Division C: 10 units -> 4 cols x 3 rows (row 2 centered 2 units)
     div_c = [u for u in units if u["division"] == "C"]
     c_slots = [
         (0, 0), (1, 0), (2, 0), (3, 0),
@@ -138,6 +135,40 @@ def render_particle(path_d: str, dur: float, begin: float, color: str, radius: f
     )
 
 
+def render_stage_nodes(x: float, y: float, w: float, h: float, ci_state: str, div_accent: str) -> str:
+    """Render 4-stage workflow pipeline rail (SRC -> BLD -> TST -> OPS) inside each unit."""
+    pipe_y = y + h - 22
+    sx = x + 16
+    ex = x + w - 16
+    span = ex - sx
+    pts = [
+        (sx, pipe_y),
+        (sx + span * 0.33, pipe_y - 7),
+        (sx + span * 0.66, pipe_y - 7),
+        (ex, pipe_y),
+    ]
+    labels = ["SRC", "BLD", "TST", "OPS"]
+
+    if ci_state == "passing":
+        cols = [div_accent, C_GOLD, C_GREEN, C_GREEN]
+    elif ci_state == "failing":
+        cols = [div_accent, C_GOLD, C_CRIMSON, C_SLATE]
+    elif ci_state == "warning":
+        cols = [div_accent, C_GOLD, C_WARN, C_SLATE]
+    else:
+        cols = [div_accent, C_SLATE, C_SLATE, C_SLATE]
+
+    out = []
+    for i, ((px, py), lbl, col) in enumerate(zip(pts, labels, cols)):
+        pulse = ' class="pulse-fail"' if (ci_state == "failing" and i == 2) else (' class="pulse-ok"' if col == C_GREEN else "")
+        out.append(
+            f'<circle cx="{px:.1f}" cy="{py:.1f}" r="4.2" fill="#0b1017" stroke="{col}" stroke-width="1.4"{pulse}/>'
+            f'<circle cx="{px:.1f}" cy="{py:.1f}" r="1.8" fill="{col}"/>'
+            f'<text x="{px:.1f}" y="{py+11:.1f}" text-anchor="middle" class="mono" font-size="7" fill="{col}" opacity="0.9">{lbl}</text>'
+        )
+    return "\n".join(out)
+
+
 def generate_svg(data: dict) -> str:
     units = data["units"]
     summary = data["summary"]
@@ -168,6 +199,11 @@ def generate_svg(data: dict) -> str:
       <stop offset="50%" stop-color="#161f2e"/>
       <stop offset="100%" stop-color="#111722"/>
     </linearGradient>
+    <linearGradient id="sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{C_GOLD}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="{C_GOLD}" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="{C_GOLD}" stop-opacity="0"/>
+    </linearGradient>
     <filter id="glow-gold" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="2.5" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -180,20 +216,20 @@ def generate_svg(data: dict) -> str:
   <style>
     .mono {{ font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }}
     .sans {{ font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }}
-    .flow-fast {{ stroke-dasharray: 7 11; animation: flowDash 1.8s linear infinite; }}
-    .flow-med {{ stroke-dasharray: 9 15; animation: flowDash 3.2s linear infinite; }}
-    .flow-slow {{ stroke-dasharray: 11 19; animation: flowDash 5.0s linear infinite; }}
-    .flow-rev {{ stroke-dasharray: 6 12; animation: flowDashRev 2.6s linear infinite; }}
+    .flow-fast {{ stroke-dasharray: 7 11; animation: flowDash 1.7s linear infinite; }}
+    .flow-med {{ stroke-dasharray: 9 15; animation: flowDash 3.0s linear infinite; }}
+    .flow-slow {{ stroke-dasharray: 11 19; animation: flowDash 4.8s linear infinite; }}
+    .flow-rev {{ stroke-dasharray: 6 12; animation: flowDashRev 2.5s linear infinite; }}
     .pulse-ok {{ animation: pulseOk 2.8s ease-in-out infinite; }}
-    .pulse-fail {{ animation: pulseFail 1.3s ease-in-out infinite; }}
-    .pulse-warn {{ animation: pulseWarn 2.1s ease-in-out infinite; }}
+    .pulse-fail {{ animation: pulseFail 1.2s ease-in-out infinite; }}
+    .pulse-warn {{ animation: pulseWarn 2.0s ease-in-out infinite; }}
     .hub-spin {{ transform-origin: 600px 802px; animation: spinSlow 24s linear infinite; }}
     .hub-spin-rev {{ transform-origin: 600px 802px; animation: spinRev 16s linear infinite; }}
     @keyframes flowDash {{ to {{ stroke-dashoffset: -64; }} }}
     @keyframes flowDashRev {{ to {{ stroke-dashoffset: 64; }} }}
     @keyframes pulseOk {{ 0%, 100% {{ opacity: 0.6; }} 50% {{ opacity: 1; }} }}
-    @keyframes pulseFail {{ 0%, 100% {{ opacity: 0.35; }} 50% {{ opacity: 1; }} }}
-    @keyframes pulseWarn {{ 0%, 100% {{ opacity: 0.5; }} 50% {{ opacity: 0.98; }} }}
+    @keyframes pulseFail {{ 0%, 100% {{ opacity: 0.3; }} 50% {{ opacity: 1; }} }}
+    @keyframes pulseWarn {{ 0%, 100% {{ opacity: 0.45; }} 50% {{ opacity: 0.98; }} }}
     @keyframes spinSlow {{ to {{ transform: rotate(360deg); }} }}
     @keyframes spinRev {{ to {{ transform: rotate(-360deg); }} }}
     @media (prefers-reduced-motion: reduce) {{
@@ -218,20 +254,20 @@ def generate_svg(data: dict) -> str:
         parts.append(
             f'<g id="floor-{title[9]}">'
             f'<rect x="{fx}" y="{fy}" width="{fw}" height="{fh}" rx="8" fill="{C_PANEL}" fill-opacity="0.78" stroke="#1d2736" stroke-width="1.4"/>'
-            f'<path d="M {fx} {fy+24} L {fx+20} {fy} L {fx+fw-20} {fy} L {fx+fw} {fy+24}" fill="none" stroke="{accent}" stroke-opacity="0.4" stroke-width="1.2"/>'
+            f'<path d="M {fx} {fy+24} L {fx+20} {fy} L {fx+fw-20} {fy} L {fx+fw} {fy+24}" fill="none" stroke="{accent}" stroke-opacity="0.45" stroke-width="1.3"/>'
             f'<text x="{fx+20}" y="{fy+28}" class="mono" font-size="14.5" font-weight="700" fill="{accent}" letter-spacing="1.4">{title}</text>'
             f'<text x="{fx+fw-20}" y="{fy+28}" text-anchor="end" class="mono" font-size="11.5" fill="{C_MUTED}" letter-spacing="0.8">{sub}</text>'
             f'<line x1="{fx+18}" y1="{fy+42}" x2="{fx+fw-18}" y2="{fy+42}" stroke="#1f2937" stroke-width="1.1"/>'
             f'</g>'
         )
 
-    # Central MCP/Eval Router Hub inside Division B (centered at x=600, y=802)
+    # Central MCP/Eval Router Hub inside Division B
     parts.append(f"""
   <g id="mcp-eval-hub">
-    <circle cx="600" cy="802" r="76" fill="#0d131d" stroke="{C_GOLD_DIM}" stroke-width="1.5"/>
-    <circle cx="600" cy="802" r="60" fill="none" stroke="{C_GOLD}" stroke-width="1.3" stroke-dasharray="8 7" class="hub-spin" opacity="0.75"/>
-    <circle cx="600" cy="802" r="44" fill="none" stroke="{C_AMBER}" stroke-width="1.4" stroke-dasharray="5 9" class="hub-spin-rev" opacity="0.85"/>
-    <circle cx="600" cy="802" r="24" fill="#161f2e" stroke="{C_GOLD}" stroke-width="1.4"/>
+    <circle cx="600" cy="802" r="78" fill="#0d131d" stroke="{C_GOLD_DIM}" stroke-width="1.6"/>
+    <circle cx="600" cy="802" r="62" fill="none" stroke="{C_GOLD}" stroke-width="1.4" stroke-dasharray="8 7" class="hub-spin" opacity="0.78"/>
+    <circle cx="600" cy="802" r="45" fill="none" stroke="{C_AMBER}" stroke-width="1.5" stroke-dasharray="5 9" class="hub-spin-rev" opacity="0.88"/>
+    <circle cx="600" cy="802" r="25" fill="#161f2e" stroke="{C_GOLD}" stroke-width="1.5" filter="url(#glow-soft)"/>
     <text x="600" y="799" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="{C_GOLD}">MCP / EVAL</text>
     <text x="600" y="813" text-anchor="middle" class="mono" font-size="9.5" fill="{C_WHITE}">ROUTER</text>
   </g>
@@ -249,7 +285,7 @@ def generate_svg(data: dict) -> str:
     ]
     for bx1, by1, bx2, by2, col, cls in busbars:
         parts.append(f'<line x1="{bx1}" y1="{by1}" x2="{bx2}" y2="{by2}" stroke="#1a2230" stroke-width="2.6"/>')
-        parts.append(f'<line x1="{bx1}" y1="{by1}" x2="{bx2}" y2="{by2}" stroke="{col}" stroke-opacity="0.34" stroke-width="1.3" class="{cls}"/>')
+        parts.append(f'<line x1="{bx1}" y1="{by1}" x2="{bx2}" y2="{by2}" stroke="{col}" stroke-opacity="0.36" stroke-width="1.3" class="{cls}"/>')
 
     for idx, u in enumerate(units):
         p = pos[u["name"]]
@@ -264,7 +300,7 @@ def generate_svg(data: dict) -> str:
             d1 = make_curved_conduit(p["cx"], p["cy"], p["cx"], 1424, "chamfer")
             col, cls = C_MUTED, "flow-fast"
 
-        parts.append(f'<path d="{d1}" fill="none" stroke="{col}" stroke-opacity="0.3" stroke-width="1.2" class="{cls}"/>')
+        parts.append(f'<path d="{d1}" fill="none" stroke="{col}" stroke-opacity="0.32" stroke-width="1.2" class="{cls}"/>')
         if idx % 2 == 0:
             dur = seeded_float(f"amb-{idx}", 2.2, 5.2)
             beg = -seeded_float(f"amb-b-{idx}", 0.0, dur)
@@ -272,7 +308,7 @@ def generate_svg(data: dict) -> str:
 
     parts.append("</g>")
 
-    # Layer 2: Verified Architectural Links
+    # Layer 2: Verified Architectural Links with Junction Hubs & Triple Particle Streams
     parts.append('<g id="layer-architectural-links">')
     for idx, link in enumerate(arch_links):
         s_name, t_name = link["source"], link["target"]
@@ -283,15 +319,24 @@ def generate_svg(data: dict) -> str:
         tx, ty = tp["cx"], tp["cy"]
         d = make_curved_conduit(sx, sy, tx, ty, "bezier")
         parts.append(f'<path d="{d}" fill="none" stroke="{C_GOLD}" stroke-opacity="0.24" stroke-width="2.8"/>')
-        parts.append(f'<path d="{d}" fill="none" stroke="{C_GOLD}" stroke-opacity="0.7" stroke-width="1.3" class="flow-med"/>')
+        parts.append(f'<path d="{d}" fill="none" stroke="{C_GOLD}" stroke-opacity="0.72" stroke-width="1.3" class="flow-med"/>')
 
-        dur1 = seeded_float(f"link1-{s_name}-{t_name}", 2.1, 4.5)
+        dur1 = seeded_float(f"link1-{s_name}-{t_name}", 2.0, 4.3)
         dur2 = dur1 * 1.45
+        dur3 = dur1 * 1.85
         beg1 = -seeded_float(f"b1-{idx}", 0.0, dur1)
         beg2 = -seeded_float(f"b2-{idx}", 0.0, dur2)
+        beg3 = -seeded_float(f"b3-{idx}", 0.0, dur3)
         parts.append(render_particle(d, dur1, beg1, C_GOLD, 3.0))
         parts.append(render_particle(d, dur2, beg2, C_WHITE, 2.2, "rect"))
+        parts.append(render_particle(d, dur3, beg3, C_GREEN, 1.9))
 
+    # Junction nodes at busbar intersections
+    for jx, jy, jcol in [(312, 316, C_AMBER), (884, 316, C_AMBER), (312, 720, C_GOLD), (884, 720, C_GOLD), (312, 1424, C_WHITE), (884, 1424, C_WHITE)]:
+        parts.append(
+            f'<circle cx="{jx}" cy="{jy}" r="6" fill="#0b1017" stroke="{jcol}" stroke-width="1.5" filter="url(#glow-soft)"/>'
+            f'<circle cx="{jx}" cy="{jy}" r="2.4" fill="{jcol}" class="pulse-ok"/>'
+        )
     parts.append("</g>")
 
     # Layer 3: Bottom Output Network & Collector Manifolds (y: 1784..1956)
@@ -308,31 +353,31 @@ def generate_svg(data: dict) -> str:
     ]
     for mx, my, mlabel, mcol in manifolds:
         parts.append(
-            f'<rect x="{mx-122}" y="{my-26}" width="244" height="52" rx="5" fill="#0d131d" stroke="{mcol}" stroke-opacity="0.6" stroke-width="1.3"/>'
+            f'<rect x="{mx-122}" y="{my-26}" width="244" height="52" rx="5" fill="#0d131d" stroke="{mcol}" stroke-opacity="0.65" stroke-width="1.3"/>'
             f'<text x="{mx}" y="{my+5}" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="{mcol}">{mlabel}</text>'
         )
 
     trunk_paths = [
-        (312, 1740, 170, 1846, C_AMBER, 2.2),
-        (312, 1740, 456, 1846, C_GOLD, 2.8),
-        (884, 1740, 744, 1846, C_WHITE, 2.1),
-        (884, 1740, 1030, 1846, C_GREEN, 2.6),
-        (292, 1872, 334, 1872, C_GOLD, 1.7),
-        (578, 1872, 622, 1872, C_GOLD, 1.9),
-        (866, 1872, 908, 1872, C_WHITE, 1.6),
+        (312, 1740, 170, 1846, C_AMBER, 2.1),
+        (312, 1740, 456, 1846, C_GOLD, 2.7),
+        (884, 1740, 744, 1846, C_WHITE, 2.0),
+        (884, 1740, 1030, 1846, C_GREEN, 2.5),
+        (292, 1872, 334, 1872, C_GOLD, 1.6),
+        (578, 1872, 622, 1872, C_GOLD, 1.8),
+        (866, 1872, 908, 1872, C_WHITE, 1.5),
     ]
     for i, (x1, y1, x2, y2, col, dur) in enumerate(trunk_paths):
         d = make_curved_conduit(x1, y1, x2, y2, "bezier")
-        parts.append(f'<path d="{d}" fill="none" stroke="{col}" stroke-opacity="0.5" stroke-width="1.8" class="flow-fast"/>')
+        parts.append(f'<path d="{d}" fill="none" stroke="{col}" stroke-opacity="0.52" stroke-width="1.8" class="flow-fast"/>')
         parts.append(render_particle(d, dur, -i * 0.4, col, 3.0))
-        parts.append(render_particle(d, dur * 1.5, -i * 0.7, C_WHITE, 2.1))
+        parts.append(render_particle(d, dur * 1.5, -i * 0.7, C_WHITE, 2.1, "rect"))
 
     parts.append(
         f'<text x="42" y="1936" class="mono" font-size="11" fill="{C_MUTED}">SOURCE: GITHUB API ({escape(data["owner"])}) • SNAPSHOT: {escape(data["generated_at"])} • SOLID GOLD = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>'
     )
     parts.append("</g>")
 
-    # Layer 4: All 32 Project Production Units (High-legibility typography)
+    # Layer 4: All 32 Project Production Units with 4-Stage Workflow Rails
     parts.append('<g id="layer-production-units">')
     for u in units:
         name = u["name"]
@@ -343,9 +388,14 @@ def generate_svg(data: dict) -> str:
         pulse_cls = "pulse-fail" if ci == "failing" else ("pulse-warn" if ci == "warning" else "pulse-ok")
         div_accent = C_AMBER if u["division"] == "A" else (C_GOLD if u["division"] == "B" else C_WHITE)
 
-        pipe_y = y + h - 20
-        pipe_d = f"M {x+16:.1f} {pipe_y:.1f} L {x+w*0.35:.1f} {pipe_y:.1f} L {x+w*0.48:.1f} {pipe_y-9:.1f} L {x+w*0.72:.1f} {pipe_y-9:.1f} L {x+w*0.82:.1f} {pipe_y:.1f} L {x+w-16:.1f} {pipe_y:.1f}"
-        dur = seeded_float(f"unit-{name}", 1.7, 6.2)
+        pipe_y = y + h - 22
+        sx, ex = x + 16, x + w - 16
+        span = ex - sx
+        pipe_d = (
+            f"M {sx:.1f} {pipe_y:.1f} L {sx + span*0.33:.1f} {pipe_y - 7:.1f} "
+            f"L {sx + span*0.66:.1f} {pipe_y - 7:.1f} L {ex:.1f} {pipe_y:.1f}"
+        )
+        dur = seeded_float(f"unit-{name}", 1.6, 5.8)
         beg1 = -seeded_float(f"ub1-{name}", 0.0, dur)
         beg2 = -seeded_float(f"ub2-{name}", 0.0, dur)
 
@@ -381,26 +431,28 @@ def generate_svg(data: dict) -> str:
             )
 
         parts.append(
-            f'<path d="{pipe_d}" fill="none" stroke="#1e293b" stroke-width="2.4"/>'
-            f'<path d="{pipe_d}" fill="none" stroke="{div_accent}" stroke-opacity="0.52" stroke-width="1.3"/>'
-            f'<circle cx="{x+16}" cy="{pipe_y}" r="2.6" fill="{div_accent}"/>'
-            f'<circle cx="{x+w-16}" cy="{pipe_y}" r="2.6" fill="{scol}"/>'
+            f'<path d="{pipe_d}" fill="none" stroke="#1e293b" stroke-width="2.6"/>'
+            f'<path d="{pipe_d}" fill="none" stroke="{div_accent}" stroke-opacity="0.55" stroke-width="1.3"/>'
         )
         parts.append(render_particle(pipe_d, dur, beg1, div_accent, 2.7))
         parts.append(render_particle(pipe_d, dur * 1.35, beg2, scol, 2.1, "rect"))
+        parts.append(render_stage_nodes(x, y, w, h, ci, div_accent))
         parts.append("</g>")
 
     parts.append("</g>")
 
-    # Layer 5: Top Industrial Monitoring Strip (y: 16..98)
+    # Layer 5: Top Industrial Monitoring Strip (y: 16..100) with animated sweep
     ci_c = summary["ci_counts"]
     parts.append(f"""
   <g id="layer-top-monitoring-strip">
     <rect x="22" y="16" width="1156" height="84" rx="8" fill="url(#header-grad)" stroke="#243042" stroke-width="1.5"/>
+    <rect x="22" y="16" width="180" height="2" fill="url(#sweep-grad)">
+      <animate attributeName="x" values="22;998;22" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
     <circle cx="48" cy="46" r="7" fill="{C_GREEN}" class="pulse-ok" filter="url(#glow-gold)"/>
     <text x="66" y="46" class="mono" font-size="17" font-weight="700" fill="{C_WHITE}" letter-spacing="1.4">AT1URI // CONVERGENCE</text>
     <text x="66" y="68" class="mono" font-size="11.5" fill="{C_GOLD}" letter-spacing="0.7">32 AUTONOMOUS UNITS • 3 DIVISIONS • {summary['total_workflows']} GITHUB ACTIONS WORKFLOWS</text>
-    <text x="66" y="86" class="mono" font-size="10.5" fill="{C_MUTED}">LEDS = REAL GITHUB CI STATUS • PARTICLES = SIMULATED AMBIENT FABRIC MOTION</text>
+    <text x="66" y="86" class="mono" font-size="10.5" fill="{C_MUTED}">LEDS &amp; STAGES = REAL GITHUB CI • PARTICLES = SIMULATED AMBIENT MOTION</text>
 
     <g transform="translate(690, 30)">
       <rect x="0" y="0" width="110" height="54" rx="5" fill="#0b1017" stroke="{C_GREEN}" stroke-opacity="0.55"/>
