@@ -147,7 +147,7 @@ def generate_svg(data: dict) -> str:
     parts = []
     parts.append(
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" '
-        f'width="100%" height="100%" role="img" aria-label="AT1URI Living Engineering Factory">'
+        f'width="100%" height="100%" role="img" aria-label="AT1URI CONVERGENCE">'
     )
 
     parts.append(f"""
@@ -398,7 +398,7 @@ def generate_svg(data: dict) -> str:
   <g id="layer-top-monitoring-strip">
     <rect x="22" y="16" width="1156" height="84" rx="8" fill="url(#header-grad)" stroke="#243042" stroke-width="1.5"/>
     <circle cx="48" cy="46" r="7" fill="{C_GREEN}" class="pulse-ok" filter="url(#glow-gold)"/>
-    <text x="66" y="46" class="mono" font-size="17" font-weight="700" fill="{C_WHITE}" letter-spacing="1.4">AT1URI // THE LIVING ENGINEERING FACTORY</text>
+    <text x="66" y="46" class="mono" font-size="17" font-weight="700" fill="{C_WHITE}" letter-spacing="1.4">AT1URI // CONVERGENCE</text>
     <text x="66" y="68" class="mono" font-size="11.5" fill="{C_GOLD}" letter-spacing="0.7">32 AUTONOMOUS UNITS • 3 DIVISIONS • {summary['total_workflows']} GITHUB ACTIONS WORKFLOWS</text>
     <text x="66" y="86" class="mono" font-size="10.5" fill="{C_MUTED}">LEDS = REAL GITHUB CI STATUS • PARTICLES = SIMULATED AMBIENT FABRIC MOTION</text>
 
