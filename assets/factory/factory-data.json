@@ -1,6 +1,6 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-18T08:17:26Z",
+  "generated_at": "2026-12-18T16:59:08Z",
   "summary": {
     "total_units": 32,
     "divisions": {
@@ -160,7 +160,7 @@
         "Shell",
         "CSS"
       ],
-      "stars": 110,
+      "stars": 109,
       "forks": 1,
       "pushed_at": "2026-12-18T03:38:33Z",
       "default_branch": "main",
@@ -212,7 +212,7 @@
         "HCL",
         "Dockerfile"
       ],
-      "stars": 8,
+      "stars": 22,
       "forks": 0,
       "pushed_at": "2026-12-17T05:25:38Z",
       "default_branch": "main",
@@ -992,7 +992,7 @@
         }
       ],
       "ci_state": "passing",
-      "latest_release": "v0.0.1"
+      "latest_release": null
     },
     {
       "division": "B",
@@ -1118,25 +1118,25 @@
       ],
       "recent_runs": [
         {
+          "name": "Thank contributors",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-18T16:24:46Z"
+        },
+        {
           "name": "Issue to pull request",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-18T07:15:55Z"
+          "created_at": "2026-12-18T14:26:20Z"
         },
         {
-          "name": "Issue to pull request",
+          "name": "Tidy",
           "status": "completed",
           "conclusion": "success",
-          "event": "workflow_run",
-          "created_at": "2026-12-18T05:31:18Z"
-        },
-        {
-          "name": "Thank contributors",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "workflow_run",
-          "created_at": "2026-12-18T05:31:18Z"
+          "event": "schedule",
+          "created_at": "2026-12-18T13:18:14Z"
         }
       ],
       "ci_state": "passing",
