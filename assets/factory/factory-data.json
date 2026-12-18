@@ -1,0 +1,1705 @@
+{
+  "owner": "AT1URI",
+  "generated_at": "2026-12-18T07:57:26Z",
+  "summary": {
+    "total_units": 32,
+    "divisions": {
+      "A": 8,
+      "B": 14,
+      "C": 10
+    },
+    "ci_counts": {
+      "passing": 14,
+      "failing": 7,
+      "warning": 2,
+      "running": 0,
+      "configured_no_runs": 1,
+      "none": 8
+    },
+    "total_workflows": 80
+  },
+  "architectural_links": [
+    {
+      "source": "DevPlatform",
+      "target": "Runloop",
+      "relation": "orchestrates"
+    },
+    {
+      "source": "DevPlatform",
+      "target": "Eks-Slo-Platform",
+      "relation": "deploys-to"
+    },
+    {
+      "source": "Eks-Slo-Platform",
+      "target": "target-reconciliation-service",
+      "relation": "reconciles"
+    },
+    {
+      "source": "Model-Lens",
+      "target": "Eks-Slo-Platform",
+      "relation": "telemetry"
+    },
+    {
+      "source": "mcp-authz-proxy",
+      "target": "Mcp-Server-Atlas",
+      "relation": "governs"
+    },
+    {
+      "source": "Agentcore-Architecture-Harness",
+      "target": "mcp-authz-proxy",
+      "relation": "uses-mcp"
+    },
+    {
+      "source": "LLM-Hallucination-Detector",
+      "target": "EvalCore",
+      "relation": "verifies"
+    },
+    {
+      "source": "RAG-Attest",
+      "target": "Oriel",
+      "relation": "retrieves"
+    },
+    {
+      "source": "PromptTestKit",
+      "target": "EvalCore",
+      "relation": "gates"
+    },
+    {
+      "source": "Eval-Boundary-Controller",
+      "target": "EvalCore",
+      "relation": "bounds"
+    },
+    {
+      "source": "CoreMach9",
+      "target": "FrameworkFaceoff",
+      "relation": "benchmarks"
+    },
+    {
+      "source": "LoadMach9",
+      "target": "FrameworkFaceoff",
+      "relation": "benchmarks"
+    },
+    {
+      "source": "Synoptic",
+      "target": "Orbiscope",
+      "relation": "spatial-data"
+    },
+    {
+      "source": "EDWIN",
+      "target": "NeuroMirror",
+      "relation": "cv-landmarks"
+    }
+  ],
+  "units": [
+    {
+      "division": "A",
+      "name": "target-reconciliation-service",
+      "role": "K8s Reliability Control Plane",
+      "url": "https://github.com/AT1URI/target-reconciliation-service",
+      "description": "Kubernetes-native reliability control plane orchestrating policy-driven reconciliation, automated workload recovery, failure remediation, and auditable infrastructure operations.",
+      "language": "Go",
+      "languages": [
+        "Go",
+        "Python",
+        "TypeScript",
+        "Shell",
+        "CSS"
+      ],
+      "stars": 110,
+      "forks": 1,
+      "pushed_at": "2026-12-18T03:38:33Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "Build, test, and lab verification",
+          "path": ".github/workflows/ci.yml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "Build, test, and lab verification",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "push",
+          "created_at": "2026-12-18T03:38:36Z"
+        },
+        {
+          "name": "Build, test, and lab verification",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "pull_request",
+          "created_at": "2026-12-18T03:38:32Z"
+        },
+        {
+          "name": "Build, test, and lab verification",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "push",
+          "created_at": "2026-12-17T04:16:35Z"
+        }
+      ],
+      "ci_state": "failing",
+      "latest_release": null
+    },
+    {
+      "division": "A",
+      "name": "Eks-Slo-Platform",
+      "role": "AWS EKS 3-Tier SLO Platform",
+      "url": "https://github.com/AT1URI/Eks-Slo-Platform",
+      "description": "Cloud-native 3-tier Kubernetes platform on AWS EKS with OpenTofu IaC, EKS Pod Identity, Argo CD & Argo Rollouts canary gates, OpenTelemetry, Kyverno/Cosign policies, and a custom Go SLO-guard operator.",
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript",
+        "Python",
+        "Go",
+        "HCL",
+        "Dockerfile"
+      ],
+      "stars": 8,
+      "forks": 0,
+      "pushed_at": "2026-12-17T05:25:38Z",
+      "default_branch": "main",
+      "workflow_count": 2,
+      "workflows": [
+        {
+          "name": "CI - Test, Scan, Sign & Publish",
+          "path": ".github/workflows/ci.yaml",
+          "state": "active"
+        },
+        {
+          "name": "GitOps - Promote Digests to Dev Overlay",
+          "path": ".github/workflows/gitops-promote.yaml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "GitOps - Promote Digests to Dev Overlay",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "workflow_run",
+          "created_at": "2026-12-17T05:25:32Z"
+        },
+        {
+          "name": "CI - Test, Scan, Sign & Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-12-17T05:22:36Z"
+        },
+        {
+          "name": "GitOps - Promote Digests to Dev Overlay",
+          "status": "completed",
+          "conclusion": "skipped",
+          "event": "workflow_run",
+          "created_at": "2026-12-17T05:20:55Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
+      "division": "A",
+      "name": "Privatelink-Serverless-api",
+      "role": "Zero-Egress PrivateLink API",
+      "url": "https://github.com/AT1URI/Privatelink-Serverless-api",
+      "description": "Zero-egress PrivateLink AWS serverless API and SQS/DLQ worker platform (Node.js 22, Aurora Serverless v2, RDS Proxy, WAFv2) with Idempotency-Key deduplication and OpenTofu IaC.",
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript",
+        "HCL",
+        "Makefile"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-18T03:47:37Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "CI - Test, Scan & Package",
+          "path": ".github/workflows/ci.yaml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "CI - Test, Scan & Package",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-12-18T03:47:42Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
+      "division": "A",
+      "name": "Terraform-aws-ecs-blue-green",
+      "role": "ECS Canary Blue/Green IaC",
+      "url": "https://github.com/AT1URI/Terraform-aws-ecs-blue-green",
+      "description": "\ud83d\udea6 Blue/green deployments for Amazon ECS with Terraform, canary traffic shifting, health-alarm rollback, and CI/CD across dev, test, and production.",
+      "language": "HCL",
+      "languages": [
+        "HCL",
+        "Shell",
+        "JavaScript",
+        "Dockerfile",
+        "HTML"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-18T16:51:22Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "CI",
+          "path": ".github/workflows/ci.yml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-11-18T16:51:25Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
+      "division": "A",
+      "name": "Terraform-Org-Governance",
+      "role": "AWS Orgs Governance IaC",
+      "url": "https://github.com/AT1URI/Terraform-Org-Governance",
+      "description": "\ud83c\udfdb\ufe0f Govern AWS Organizations with Terraform. Manage organizational units, six policy types, AWS Control Tower controls, and delegated administration for 14 AWS services.",
+      "language": "HCL",
+      "languages": [
+        "HCL",
+        "Smarty"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-18T16:38:11Z",
+      "default_branch": "main",
+      "workflow_count": 0,
+      "workflows": [],
+      "recent_runs": [],
+      "ci_state": "none",
+      "latest_release": null
+    },
+    {
+      "division": "A",
+      "name": "Sagemaker-Vision-MLops",
+      "role": "SageMaker Vision MLOps",
+      "url": "https://github.com/AT1URI/Sagemaker-Vision-MLops",
+      "description": "\ud83d\uddbc\ufe0f Terraform-powered MLOps for binary image classification on Amazon SageMaker AI, with parallel model training, quality checks, endpoint deployment, and drift monitoring.",
+      "language": "HCL",
+      "languages": [
+        "HCL",
+        "Python",
+        "Shell",
+        "Smarty",
+        "CSS"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-18T16:44:11Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "ci",
+          "path": ".github/workflows/ci.yml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "ci",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-11-18T16:44:17Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
+      "division": "A",
+      "name": "RouteKernel",
+      "role": "Edge Reverse Proxy & TLS",
+      "url": "https://github.com/AT1URI/RouteKernel",
+      "description": "High-performance edge infrastructure for reverse proxying, TLS termination, load balancing, traffic control, and real-time observability.",
+      "language": "Python",
+      "languages": [
+        "Python",
+        "Shell",
+        "Dockerfile"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-27T12:31:59Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "Validate RouteKernel",
+          "path": ".github/workflows/validate.yml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "Validate RouteKernel",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "push",
+          "created_at": "2026-11-27T12:31:59Z"
+        },
+        {
+          "name": "Validate RouteKernel",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "pull_request",
+          "created_at": "2026-11-27T12:31:56Z"
+        },
+        {
+          "name": "Validate RouteKernel",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "push",
+          "created_at": "2026-11-27T12:31:51Z"
+        }
+      ],
+      "ci_state": "failing",
+      "latest_release": null
+    },
+    {
+      "division": "A",
+      "name": "DevPlatform",
+      "role": "AI-Native Delivery Control Plane",
+      "url": "https://github.com/AT1URI/DevPlatform",
+      "description": "\ud83e\udde0\u2699\ufe0f Engineering the control plane for AI-native software delivery. \ud83d\ude80",
+      "language": "Go",
+      "languages": [
+        "Go",
+        "TypeScript",
+        "Makefile",
+        "JavaScript",
+        "CSS"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "pushed_at": "2026-11-27T12:29:22Z",
+      "default_branch": "main",
+      "workflow_count": 2,
+      "workflows": [
+        {
+          "name": ".github/workflows/ci.yml",
+          "path": ".github/workflows/ci.yml",
+          "state": "active"
+        },
+        {
+          "name": "Dependabot Updates",
+          "path": "dynamic/dependabot/dependabot-updates",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": ".github/workflows/ci.yml",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "push",
+          "created_at": "2026-11-27T12:29:21Z"
+        },
+        {
+          "name": ".github/workflows/ci.yml",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "push",
+          "created_at": "2026-11-27T12:29:14Z"
+        },
+        {
+          "name": ".github/workflows/ci.yml",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "push",
+          "created_at": "2026-11-27T12:07:32Z"
+        }
+      ],
+      "ci_state": "failing",
+      "latest_release": null
+    },
+    {
+      "division": "B",
+      "name": "LLM-Hallucination-Detector",
+      "role": "Sub-ms Fact Verification",
+      "url": "https://github.com/AT1URI/LLM-Hallucination-Detector",
+      "description": "High-precision, sub-millisecond LLM hallucination and fact verification engine in Go. Decomposes claims, grounds against source documents, detects numeric distortions, and flags unreliable AI answers.",
+      "language": "Go",
+      "languages": [
+        "Go",
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "Dockerfile"
+      ],
+      "stars": 0,
+      "forks": 1,
+      "pushed_at": "2026-12-18T03:38:13Z",
+      "default_branch": "main",
+      "workflow_count": 3,
+      "workflows": [
+        {
+          "name": "CI / Verification Pipeline",
+          "path": ".github/workflows/ci.yml",
+          "state": "active"
+        },
+        {
+          "name": "Security Analysis",
+          "path": ".github/workflows/security.yml",
+          "state": "active"
+        },
+        {
+          "name": "Dependabot Updates",
+          "path": "dynamic/dependabot/dependabot-updates",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "CI / Verification Pipeline",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-12-18T03:38:16Z"
+        },
+        {
+          "name": "Security Analysis",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-12-18T03:38:16Z"
+        },
+        {
+          "name": "CI / Verification Pipeline",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "pull_request",
+          "created_at": "2026-12-18T03:38:12Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
+      "division": "B",
+      "name": "RAG-Attest",
+      "role": "Zig Edge RAG Attestation",
+      "url": "https://github.com/AT1URI/RAG-Attest",
+      "description": "\u26a1 Ultra-fast, zero-cloud Edge RAG evaluation & claim attestation engine powered by Zig (45k+ evals/sec) and custom RAG-L Domain-Specific Language.",
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "HTML",
+        "Zig"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-15T12:50:20Z",
+      "default_branch": "main",
+      "workflow_count": 0,
+      "workflows": [],
+      "recent_runs": [],
+      "ci_state": "none",
+      "latest_release": null
+    },
+    {
+      "division": "B",
+      "name": "mcp-authz-proxy",
+      "role": "MCP Zero-Trust Authz Proxy",
+      "url": "https://github.com/AT1URI/mcp-authz-proxy",
+      "description": "An authorization boundary for MCP tools\u2014built in Go to enforce who can execute what, isolate credentials, and make every approved action traceable.",
+      "language": "Go",
+      "languages": [
+        "Go",
+        "Python",
+        "Dockerfile",
+        "Makefile",
+        "Shell"
+      ],
+      "stars": 0,
+      "forks": 1,
+      "pushed_at": "2026-12-15T12:50:40Z",
+      "default_branch": "main",
+      "workflow_count": 3,
+      "workflows": [
+        {
+          "name": "CI",
+          "path": ".github/workflows/ci.yml",
+          "state": "active"
+        },
+        {
+          "name": "Release artifacts",
+          "path": ".github/workflows/release.yml",
+          "state": "active"
+        },
+        {
+          "name": "Dependabot Updates",
+          "path": "dynamic/dependabot/dependabot-updates",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "push",
+          "created_at": "2026-12-15T12:50:41Z"
+        },
+        {
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "pull_request",
+          "created_at": "2026-12-15T12:50:39Z"
+        },
+        {
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "push",
+          "created_at": "2026-12-15T12:50:35Z"
+        }
+      ],
+      "ci_state": "failing",
+      "latest_release": null
+    },
+    {
+      "division": "B",
+      "name": "Eval-Boundary-Controller",
+      "role": "Rust Blast-Radius Eval Gate",
+      "url": "https://github.com/AT1URI/Eval-Boundary-Controller",
+      "description": "\ud83d\udee1\ufe0f Declarative eval boundary controller in Rust \u2014 enforcing predictive blast-radius selection, 95% Wilson confidence intervals, and zero-drift release gates.",
+      "language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-11-22T11:59:17Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "Eval Boundary Controller Release Gate",
+          "path": ".github/workflows/eval-boundary-controller.yaml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "Eval Boundary Controller Release Gate",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-11-22T11:59:18Z"
+        },
+        {
+          "name": "Eval Boundary Controller Release Gate",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-11-22T11:57:29Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
+      "division": "B",
+      "name": "Model-Lens",
+      "role": "LLM & Agent Observability",
+      "url": "https://github.com/AT1URI/Model-Lens",
+      "description": "\ud83d\udd0d AI observability & tracing for LLMs and agents. \ud83e\udd16\ud83d\udcca",
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "Rust",
+        "JavaScript",
+        "Shell",
+        "CSS"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-17T07:34:27Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "Dependabot Updates",
+          "path": "dynamic/dependabot/dependabot-updates",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "cargo in /ai-gateway for flate2, opentelemetry-http, opentelemetry, opentelemetry_sdk, opentelemetry-otlp, serde_json, sha2, tokio, tracing-opentelemetry, opentelemetry-proto, prost - Update #1797591369",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "created_at": "2026-12-17T07:32:53Z"
+        },
+        {
+          "name": "cargo in /ai-gateway - Update #1797591265",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "created_at": "2026-12-17T07:32:52Z"
+        },
+        {
+          "name": "cargo in /ai-gateway for flate2, opentelemetry-http, opentelemetry, opentelemetry_sdk, opentelemetry-otlp, serde_json, sha2, tokio, tracing-opentelemetry, opentelemetry-proto, prost - Update #1775962300",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "created_at": "2026-12-10T07:33:03Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
+      "division": "B",
+      "name": "PromptTestKit",
+      "role": "Prompt Regression Gates",
+      "url": "https://github.com/AT1URI/PromptTestKit",
+      "description": "Evaluation infrastructure for prompt evolution\u2014versioned test suites, assertion-driven scoring, and granular regression gates that turn behavioral changes into auditable release decisions.",
+      "language": "Python",
+      "languages": [
+        "Python",
+        "Rust"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-15T12:51:23Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "Rust and prompt regressions",
+          "path": ".github/workflows/ci.yml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "Rust and prompt regressions",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-12-15T12:51:24Z"
+        },
+        {
+          "name": "Rust and prompt regressions",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "pull_request",
+          "created_at": "2026-12-15T12:51:19Z"
+        },
+        {
+          "name": "Rust and prompt regressions",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-12-15T12:51:14Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
+      "division": "B",
+      "name": "EvalCore",
+      "role": "LLM Quality Engineering",
+      "url": "https://github.com/AT1URI/EvalCore",
+      "description": "\u2699\ufe0f Engineering measurable quality for LLM applications through evaluation, testing, and continuous improvement.",
+      "language": "Python",
+      "languages": [
+        "Python",
+        "Jupyter Notebook",
+        "Makefile",
+        "Dockerfile",
+        "Shell"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "pushed_at": "2026-11-19T06:05:57Z",
+      "default_branch": "main",
+      "workflow_count": 8,
+      "workflows": [
+        {
+          "name": "CI",
+          "path": ".github/workflows/ci.yaml",
+          "state": "active"
+        },
+        {
+          "name": "Claude Code Review",
+          "path": ".github/workflows/claude-code-review.yml",
+          "state": "active"
+        },
+        {
+          "name": "Claude Docs Apply",
+          "path": ".github/workflows/claude-docs-apply.yml",
+          "state": "active"
+        },
+        {
+          "name": "Claude Docs Check",
+          "path": ".github/workflows/claude-docs-check.yml",
+          "state": "active"
+        },
+        {
+          "name": "Claude Code",
+          "path": ".github/workflows/claude.yml",
+          "state": "active"
+        },
+        {
+          "name": "Issue Manager",
+          "path": ".github/workflows/issue-manager.yaml",
+          "state": "active"
+        },
+        {
+          "name": "Upload ragas-examples Package",
+          "path": ".github/workflows/publish-examples.yml",
+          "state": "active"
+        },
+        {
+          "name": "Upload Python Packages",
+          "path": ".github/workflows/python-publish.yml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "Issue Manager",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-18T03:59:08Z"
+        },
+        {
+          "name": "Issue Manager",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-17T04:43:13Z"
+        },
+        {
+          "name": "Issue Manager",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-16T11:02:37Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
+      "division": "B",
+      "name": "Agentcore-Architecture-Harness",
+      "role": "Bedrock AgentCore Architect",
+      "url": "https://github.com/AT1URI/Agentcore-Architecture-Harness",
+      "description": "\u2601\ufe0f Deploy an AWS architecture agent on Amazon Bedrock AgentCore with Terraform, IAM-controlled MCP tools, architecture diagrams, and design document generation.",
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "HCL",
+        "HTML"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-27T12:37:00Z",
+      "default_branch": "main",
+      "workflow_count": 0,
+      "workflows": [],
+      "recent_runs": [],
+      "ci_state": "none",
+      "latest_release": null
+    },
+    {
+      "division": "B",
+      "name": "DiffMind",
+      "role": "AI PR Intelligence & Review",
+      "url": "https://github.com/AT1URI/DiffMind",
+      "description": "\ud83e\udde0 AI-driven PR analysis \u2022 \ud83d\udd0d Intelligent code reviews \u2022 \ud83d\ude80 Actionable engineering insights",
+      "language": "Python",
+      "languages": [
+        "Python",
+        "Shell",
+        "Dockerfile"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-14T02:59:22Z",
+      "default_branch": "main",
+      "workflow_count": 11,
+      "workflows": [
+        {
+          "name": "Build-and-test",
+          "path": ".github/workflows/build-and-test.yaml",
+          "state": "active"
+        },
+        {
+          "name": "CodeQL",
+          "path": ".github/workflows/codeql.yml",
+          "state": "active"
+        },
+        {
+          "name": "docs-ci",
+          "path": ".github/workflows/docs-ci.yaml",
+          "state": "active"
+        },
+        {
+          "name": "PR-Agent E2E tests",
+          "path": ".github/workflows/e2e_tests.yaml",
+          "state": "active"
+        },
+        {
+          "name": "PR-Agent",
+          "path": ".github/workflows/pr-agent-review.yaml",
+          "state": "active"
+        },
+        {
+          "name": "pre-commit",
+          "path": ".github/workflows/pre-commit.yml",
+          "state": "active"
+        },
+        {
+          "name": "Provider smoke",
+          "path": ".github/workflows/provider-smoke.yaml",
+          "state": "active"
+        },
+        {
+          "name": "Publish",
+          "path": ".github/workflows/publish.yml",
+          "state": "active"
+        },
+        {
+          "name": "Release Drafter",
+          "path": ".github/workflows/release-drafter.yml",
+          "state": "active"
+        },
+        {
+          "name": "Dev Environment Prebuilds",
+          "path": "dynamic/codespaces/create_codespaces_prebuilds",
+          "state": "active"
+        },
+        {
+          "name": "Dependabot Updates",
+          "path": "dynamic/dependabot/dependabot-updates",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-15T00:53:53Z"
+        },
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "pull_request",
+          "created_at": "2026-12-14T02:59:27Z"
+        },
+        {
+          "name": "Provider smoke",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "pull_request",
+          "created_at": "2026-12-14T02:59:27Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": "v0.0.1"
+    },
+    {
+      "division": "B",
+      "name": "Runloop",
+      "role": "Autonomous SWE Workflows",
+      "url": "https://github.com/AT1URI/Runloop",
+      "description": "\ud83e\udd16 Autonomous software engineering system that turns development tasks into executable workflows.",
+      "language": "Python",
+      "languages": [
+        "Python",
+        "TypeScript",
+        "C",
+        "JavaScript",
+        "Shell"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-01T20:47:06Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "Dependabot Updates",
+          "path": "dynamic/dependabot/dependabot-updates",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "uv in / for deepagents, uvicorn, httpx2, pyjwt, cryptography, langgraph-sdk, langchain, langgraph, langchain-anthropic, langsmith, langchain-openai, openai, langchain-fireworks, fireworks-ai, langchain-daytona, langchain-modal, exa-py, langchain-google-genai, slack-sdk, aiohttp, alembic, sqlalchemy[asyncio], asyncpg, langgraph-checkpoint-sqlite, ty, pytest, pytest-asyncio, ruff - Update #1745704018",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "dynamic",
+          "created_at": "2026-12-01T20:38:22Z"
+        },
+        {
+          "name": "docker in / for langchain/langgraph-api - Update #1745704015",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "created_at": "2026-12-01T20:38:22Z"
+        },
+        {
+          "name": "github_actions in /. - Update #1745703896",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "dynamic",
+          "created_at": "2026-12-01T20:38:20Z"
+        }
+      ],
+      "ci_state": "failing",
+      "latest_release": null
+    },
+    {
+      "division": "B",
+      "name": "Mcp-Server-Atlas",
+      "role": "591-Server MCP Directory",
+      "url": "https://github.com/AT1URI/Mcp-Server-Atlas",
+      "description": "\ud83e\udded Explore 591 Model Context Protocol (MCP) servers across 21 categories. \ud83d\udd0e Filter by category or language. \u2699\ufe0f Includes automated submission checks and link monitoring.",
+      "language": "Python",
+      "languages": [
+        "Python",
+        "CSS",
+        "HTML",
+        "JavaScript"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-15T12:50:55Z",
+      "default_branch": "main",
+      "workflow_count": 10,
+      "workflows": [
+        {
+          "name": "Auto merge",
+          "path": ".github/workflows/auto-merge.yml",
+          "state": "active"
+        },
+        {
+          "name": "Format comment",
+          "path": ".github/workflows/format-comment.yml",
+          "state": "active"
+        },
+        {
+          "name": "List health",
+          "path": ".github/workflows/health.yml",
+          "state": "active"
+        },
+        {
+          "name": "Issue to pull request",
+          "path": ".github/workflows/issue-to-pr.yml",
+          "state": "active"
+        },
+        {
+          "name": "Lint",
+          "path": ".github/workflows/lint.yml",
+          "state": "active"
+        },
+        {
+          "name": "Website",
+          "path": ".github/workflows/pages.yml",
+          "state": "active"
+        },
+        {
+          "name": "Star check",
+          "path": ".github/workflows/star-check.yml",
+          "state": "active"
+        },
+        {
+          "name": "Submission check",
+          "path": ".github/workflows/submission-check.yml",
+          "state": "active"
+        },
+        {
+          "name": "Thank contributors",
+          "path": ".github/workflows/thanks.yml",
+          "state": "active"
+        },
+        {
+          "name": "Tidy",
+          "path": ".github/workflows/tidy.yml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "Issue to pull request",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-18T07:15:55Z"
+        },
+        {
+          "name": "Issue to pull request",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "workflow_run",
+          "created_at": "2026-12-18T05:31:18Z"
+        },
+        {
+          "name": "Thank contributors",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "workflow_run",
+          "created_at": "2026-12-18T05:31:18Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
+      "division": "B",
+      "name": "Token-Tariff",
+      "role": "Claude Token Spend Auditor",
+      "url": "https://github.com/AT1URI/Token-Tariff",
+      "description": "\ud83d\udcb8 Audit your Claude Code setup, estimate token spend from local usage, and see which model, caching, and configuration changes could reduce costs.",
+      "language": "Python",
+      "languages": [
+        "Python",
+        "TypeScript",
+        "CSS",
+        "Shell",
+        "JavaScript"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-27T12:32:27Z",
+      "default_branch": "main",
+      "workflow_count": 5,
+      "workflows": [
+        {
+          "name": "CI",
+          "path": ".github/workflows/ci.yml",
+          "state": "active"
+        },
+        {
+          "name": "Cost Audit",
+          "path": ".github/workflows/cost-audit.yml",
+          "state": "active"
+        },
+        {
+          "name": "Deploy Site",
+          "path": ".github/workflows/deploy-site.yml",
+          "state": "active"
+        },
+        {
+          "name": "Pricing drift",
+          "path": ".github/workflows/pricing-drift.yml",
+          "state": "active"
+        },
+        {
+          "name": "Release tools",
+          "path": ".github/workflows/release-tools.yml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "Pricing drift",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "schedule",
+          "created_at": "2026-12-15T01:49:54Z"
+        },
+        {
+          "name": "Pricing drift",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "schedule",
+          "created_at": "2026-12-07T19:38:52Z"
+        },
+        {
+          "name": "Pricing drift",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-11-30T19:16:40Z"
+        }
+      ],
+      "ci_state": "failing",
+      "latest_release": null
+    },
+    {
+      "division": "B",
+      "name": "Aevora",
+      "role": "Autonomous Web Action Agent",
+      "url": "https://github.com/AT1URI/Aevora",
+      "description": "Turning web intent into autonomous action. \ud83c\udf10",
+      "language": "Python",
+      "languages": [
+        "Python",
+        "Shell",
+        "Dockerfile",
+        "HTML"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "pushed_at": "2026-11-18T05:37:59Z",
+      "default_branch": "main",
+      "workflow_count": 9,
+      "workflows": [
+        {
+          "name": "Claude Code",
+          "path": ".github/workflows/claude.yml",
+          "state": "active"
+        },
+        {
+          "name": "docker",
+          "path": ".github/workflows/docker.yml",
+          "state": "active"
+        },
+        {
+          "name": "Evaluate PR",
+          "path": ".github/workflows/eval-on-pr.yml",
+          "state": "active"
+        },
+        {
+          "name": "Test Browser Use CLI Install",
+          "path": ".github/workflows/install-script.yml",
+          "state": "active"
+        },
+        {
+          "name": "lint",
+          "path": ".github/workflows/lint.yml",
+          "state": "active"
+        },
+        {
+          "name": "package",
+          "path": ".github/workflows/package.yaml",
+          "state": "active"
+        },
+        {
+          "name": "publish",
+          "path": ".github/workflows/publish.yml",
+          "state": "active"
+        },
+        {
+          "name": "Manage stale issues and PRs",
+          "path": ".github/workflows/stale-bot.yml",
+          "state": "active"
+        },
+        {
+          "name": "test",
+          "path": ".github/workflows/test.yaml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "Manage stale issues and PRs",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-18T07:32:28Z"
+        },
+        {
+          "name": "Manage stale issues and PRs",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-17T07:55:26Z"
+        },
+        {
+          "name": "Manage stale issues and PRs",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-16T12:59:49Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
+      "division": "B",
+      "name": "GraphForge",
+      "role": "Stateful Agent Playground",
+      "url": "https://github.com/AT1URI/GraphForge",
+      "description": "\ud83d\udd25 GraphForge \u2014 A practical playground for building, experimenting with, and mastering AI agents and stateful workflows using LangGraph.",
+      "language": "Jupyter Notebook",
+      "languages": [
+        "Jupyter Notebook",
+        "Python"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "pushed_at": "2026-11-18T05:22:39Z",
+      "default_branch": "main",
+      "workflow_count": 0,
+      "workflows": [],
+      "recent_runs": [],
+      "ci_state": "none",
+      "latest_release": null
+    },
+    {
+      "division": "C",
+      "name": "Oriel",
+      "role": "Rust Semantic Search Engine",
+      "url": "https://github.com/AT1URI/Oriel",
+      "description": "\ud83e\udde0 Semantic search, built for AI",
+      "language": "Rust",
+      "languages": [
+        "Rust",
+        "Python",
+        "Shell",
+        "C",
+        "HTML"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "pushed_at": "2026-11-18T05:18:17Z",
+      "default_branch": "main",
+      "workflow_count": 0,
+      "workflows": [],
+      "recent_runs": [
+        {
+          "name": "Nightly Model Testing",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "schedule",
+          "created_at": "2026-09-12T06:56:40Z"
+        },
+        {
+          "name": "Coverage Report - dev",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "schedule",
+          "created_at": "2026-09-12T03:40:34Z"
+        },
+        {
+          "name": "Delete old container images",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-09-12T02:55:49Z"
+        }
+      ],
+      "ci_state": "failing",
+      "latest_release": null
+    },
+    {
+      "division": "C",
+      "name": "CoreMach9",
+      "role": "C++ Drogon HTTP Perf Lab",
+      "url": "https://github.com/AT1URI/CoreMach9",
+      "description": "CoreMach9 puts every core to work. A C++ HTTP performance lab built with Drogon and RapidJSON to explore how JSON processing and native concurrency shape throughput, latency, and bandwidth under load.",
+      "language": "C++",
+      "languages": [
+        "C++",
+        "C",
+        "CMake",
+        "Shell"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-19T05:50:25Z",
+      "default_branch": "main",
+      "workflow_count": 0,
+      "workflows": [],
+      "recent_runs": [],
+      "ci_state": "none",
+      "latest_release": null
+    },
+    {
+      "division": "C",
+      "name": "LoadMach9",
+      "role": "Node.js Load Benchmark Lab",
+      "url": "https://github.com/AT1URI/LoadMach9",
+      "description": "Push Node.js to its limits. Benchmark requests/sec, latency, and error rates across Express, Fastify, and Cpeak. Explore PostgreSQL tuning, Redis acceleration, and multicore scaling.",
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript",
+        "Shell"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-27T12:27:49Z",
+      "default_branch": "main",
+      "workflow_count": 0,
+      "workflows": [],
+      "recent_runs": [],
+      "ci_state": "none",
+      "latest_release": null
+    },
+    {
+      "division": "C",
+      "name": "FrameworkFaceoff",
+      "role": "Cross-Framework Benchmark",
+      "url": "https://github.com/AT1URI/FrameworkFaceoff",
+      "description": "A benchmarking platform that runs web frameworks through comparable workloads\u2014from basic HTTP requests to JSON processing, database queries, gRPC, and WebSockets. It measures throughput, response latency, CPU usage, and memory consumption to show how each framework performs under load.",
+      "language": "C#",
+      "languages": [
+        "C#",
+        "Python",
+        "Shell",
+        "Rust",
+        "Zig"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-18T05:35:31Z",
+      "default_branch": "main",
+      "workflow_count": 6,
+      "workflows": [
+        {
+          "name": "Benchmark PR",
+          "path": ".github/workflows/benchmark-pr.yml",
+          "state": "active"
+        },
+        {
+          "name": "Benchmark",
+          "path": ".github/workflows/benchmark.yml",
+          "state": "active"
+        },
+        {
+          "name": "Deploy Site",
+          "path": ".github/workflows/deploy.yml",
+          "state": "active"
+        },
+        {
+          "name": "Notify Framework Maintainers",
+          "path": ".github/workflows/notify-maintainers.yml",
+          "state": "active"
+        },
+        {
+          "name": "PR Commands",
+          "path": ".github/workflows/pr-commands.yml",
+          "state": "active"
+        },
+        {
+          "name": "Validate Framework",
+          "path": ".github/workflows/validate.yml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [],
+      "ci_state": "configured_no_runs",
+      "latest_release": null
+    },
+    {
+      "division": "C",
+      "name": "Synoptic",
+      "role": "Geospatial Intelligence",
+      "url": "https://github.com/AT1URI/Synoptic",
+      "description": "\ud83c\udf10 Real-time geospatial intelligence platform for visualizing global activity, tracking entities, and exploring live spatial data.",
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "Shell"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-17T07:58:36Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "CI",
+          "path": ".github/workflows/ci.yml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "action_required",
+          "event": "pull_request",
+          "created_at": "2026-12-17T07:58:41Z"
+        },
+        {
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "action_required",
+          "event": "pull_request",
+          "created_at": "2026-12-17T07:42:22Z"
+        },
+        {
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "action_required",
+          "event": "pull_request",
+          "created_at": "2026-12-17T07:28:58Z"
+        }
+      ],
+      "ci_state": "warning",
+      "latest_release": null
+    },
+    {
+      "division": "C",
+      "name": "Orbiscope",
+      "role": "Terrain Image Geolocation",
+      "url": "https://github.com/AT1URI/Orbiscope",
+      "description": "\ud83c\udf0d Infer where an image was captured by combining visual evidence, geographic data, terrain geometry, and computational reasoning. \ud83d\udef0\ufe0f\ud83d\udccd",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-18T05:33:24Z",
+      "default_branch": "main",
+      "workflow_count": 0,
+      "workflows": [],
+      "recent_runs": [],
+      "ci_state": "none",
+      "latest_release": null
+    },
+    {
+      "division": "C",
+      "name": "EDWIN",
+      "role": "Vision & Swarm OSINT",
+      "url": "https://github.com/AT1URI/EDWIN",
+      "description": "\ud83d\udd76\ufe0f Real-time autonomous vision & agentic swarm OSINT platform. Smart glasses biometrics to live dossier intelligence in seconds.",
+      "language": "Python",
+      "languages": [
+        "Python",
+        "TypeScript",
+        "Shell",
+        "CSS",
+        "JavaScript"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-22T11:55:50Z",
+      "default_branch": "main",
+      "workflow_count": 4,
+      "workflows": [
+        {
+          "name": "CI",
+          "path": ".github/workflows/ci.yml",
+          "state": "active"
+        },
+        {
+          "name": "CodeQL",
+          "path": ".github/workflows/codeql.yml",
+          "state": "active"
+        },
+        {
+          "name": "Dependency Review",
+          "path": ".github/workflows/dependency-review.yml",
+          "state": "active"
+        },
+        {
+          "name": "Deploy",
+          "path": ".github/workflows/deploy.yml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-15T06:17:36Z"
+        },
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-07T22:36:49Z"
+        },
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-11-30T22:07:09Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
+      "division": "C",
+      "name": "BackSeat",
+      "role": "ADAS Perception & Control",
+      "url": "https://github.com/AT1URI/BackSeat",
+      "description": "An advanced driver assistance system integrating real-time road perception, lane keeping, adaptive cruise control, and intelligent vehicle automation.",
+      "language": "Python",
+      "languages": [
+        "Python",
+        "C++",
+        "Cap'n Proto",
+        "C",
+        "Shell"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-19T05:56:31Z",
+      "default_branch": "main",
+      "workflow_count": 6,
+      "workflows": [
+        {
+          "name": "PR review",
+          "path": ".github/workflows/auto_pr_review.yaml",
+          "state": "active"
+        },
+        {
+          "name": "diff report",
+          "path": ".github/workflows/diff_report.yaml",
+          "state": "active"
+        },
+        {
+          "name": "docs",
+          "path": ".github/workflows/docs.yaml",
+          "state": "active"
+        },
+        {
+          "name": "repo maintenance",
+          "path": ".github/workflows/repo-maintenance.yaml",
+          "state": "active"
+        },
+        {
+          "name": "tests",
+          "path": ".github/workflows/tests.yaml",
+          "state": "active"
+        },
+        {
+          "name": "ui preview",
+          "path": ".github/workflows/ui_preview.yaml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "repo maintenance",
+          "status": "completed",
+          "conclusion": "skipped",
+          "event": "pull_request",
+          "created_at": "2026-11-19T05:56:30Z"
+        },
+        {
+          "name": "diff report",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "pull_request_target",
+          "created_at": "2026-11-19T05:56:26Z"
+        },
+        {
+          "name": "tests",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "pull_request",
+          "created_at": "2026-11-19T05:56:26Z"
+        }
+      ],
+      "ci_state": "warning",
+      "latest_release": null
+    },
+    {
+      "division": "C",
+      "name": "NeuroMirror",
+      "role": "WebGL 60FPS Neural X-Ray",
+      "url": "https://github.com/AT1URI/NeuroMirror",
+      "description": "Real-time webcam-driven anatomical visualization with interactive X-ray simulations of cranial, neural, and muscular structures.",
+      "language": "HTML",
+      "languages": [
+        "HTML",
+        "JavaScript"
+      ],
+      "stars": 57,
+      "forks": 0,
+      "pushed_at": "2026-11-27T12:37:24Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "pages-build-deployment",
+          "path": "dynamic/pages/pages-build-deployment",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "created_at": "2026-12-07T11:25:59Z"
+        },
+        {
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "created_at": "2026-12-07T06:44:10Z"
+        },
+        {
+          "name": "pages build and deployment",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "created_at": "2026-11-27T12:37:23Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
+      "division": "C",
+      "name": "SnapVanish",
+      "role": "Gesture Webcam CV Effects",
+      "url": "https://github.com/AT1URI/SnapVanish",
+      "description": "Real-time webcam disappearance effects powered by hand gestures, motion tracking, and virtual camera integration.",
+      "language": "Python",
+      "languages": [
+        "Python",
+        "Batchfile"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-11-18T05:13:03Z",
+      "default_branch": "main",
+      "workflow_count": 0,
+      "workflows": [],
+      "recent_runs": [],
+      "ci_state": "none",
+      "latest_release": null
+    }
+  ]
+}

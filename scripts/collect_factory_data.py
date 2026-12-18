@@ -1,0 +1,217 @@
+#!/usr/bin/env python3
+"""Collect real-time repository metadata and GitHub Actions workflow status for all 32 Living Factory units."""
+
+import concurrent.futures
+import datetime
+import json
+import os
+import subprocess
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+OWNER = "AT1URI"
+
+# Authoritative 32-project inventory across 3 engineering divisions.
+INVENTORY = [
+    # Division A — Infrastructure Foundry (Cloud, Kubernetes, IaC & Distributed Systems)
+    ("A", "target-reconciliation-service", "K8s Reliability Control Plane"),
+    ("A", "Eks-Slo-Platform", "AWS EKS 3-Tier SLO Platform"),
+    ("A", "Privatelink-Serverless-api", "Zero-Egress PrivateLink API"),
+    ("A", "Terraform-aws-ecs-blue-green", "ECS Canary Blue/Green IaC"),
+    ("A", "Terraform-Org-Governance", "AWS Orgs Governance IaC"),
+    ("A", "Sagemaker-Vision-MLops", "SageMaker Vision MLOps"),
+    ("A", "RouteKernel", "Edge Reverse Proxy & TLS"),
+    ("A", "DevPlatform", "AI-Native Delivery Control Plane"),
+    # Division B — Intelligence Laboratory (AI Engineering, LLM Evaluation, Agents & MCP)
+    ("B", "LLM-Hallucination-Detector", "Sub-ms Fact Verification"),
+    ("B", "RAG-Attest", "Zig Edge RAG Attestation"),
+    ("B", "mcp-authz-proxy", "MCP Zero-Trust Authz Proxy"),
+    ("B", "Eval-Boundary-Controller", "Rust Blast-Radius Eval Gate"),
+    ("B", "Model-Lens", "LLM & Agent Observability"),
+    ("B", "PromptTestKit", "Prompt Regression Gates"),
+    ("B", "EvalCore", "LLM Quality Engineering"),
+    ("B", "Agentcore-Architecture-Harness", "Bedrock AgentCore Architect"),
+    ("B", "DiffMind", "AI PR Intelligence & Review"),
+    ("B", "Runloop", "Autonomous SWE Workflows"),
+    ("B", "Mcp-Server-Atlas", "591-Server MCP Directory"),
+    ("B", "Token-Tariff", "Claude Token Spend Auditor"),
+    ("B", "Aevora", "Autonomous Web Action Agent"),
+    ("B", "GraphForge", "Stateful Agent Playground"),
+    # Division C — Systems Research Laboratory (Systems, Benchmarking, Geospatial & CV)
+    ("C", "Oriel", "Rust Semantic Search Engine"),
+    ("C", "CoreMach9", "C++ Drogon HTTP Perf Lab"),
+    ("C", "LoadMach9", "Node.js Load Benchmark Lab"),
+    ("C", "FrameworkFaceoff", "Cross-Framework Benchmark"),
+    ("C", "Synoptic", "Geospatial Intelligence"),
+    ("C", "Orbiscope", "Terrain Image Geolocation"),
+    ("C", "EDWIN", "Vision & Swarm OSINT"),
+    ("C", "BackSeat", "ADAS Perception & Control"),
+    ("C", "NeuroMirror", "WebGL 60FPS Neural X-Ray"),
+    ("C", "SnapVanish", "Gesture Webcam CV Effects"),
+]
+
+# Verified architectural relationships (visualized distinctly from ambient network fabric).
+ARCHITECTURAL_LINKS = [
+    ("DevPlatform", "Runloop", "orchestrates"),
+    ("DevPlatform", "Eks-Slo-Platform", "deploys-to"),
+    ("Eks-Slo-Platform", "target-reconciliation-service", "reconciles"),
+    ("Model-Lens", "Eks-Slo-Platform", "telemetry"),
+    ("mcp-authz-proxy", "Mcp-Server-Atlas", "governs"),
+    ("Agentcore-Architecture-Harness", "mcp-authz-proxy", "uses-mcp"),
+    ("LLM-Hallucination-Detector", "EvalCore", "verifies"),
+    ("RAG-Attest", "Oriel", "retrieves"),
+    ("PromptTestKit", "EvalCore", "gates"),
+    ("Eval-Boundary-Controller", "EvalCore", "bounds"),
+    ("CoreMach9", "FrameworkFaceoff", "benchmarks"),
+    ("LoadMach9", "FrameworkFaceoff", "benchmarks"),
+    ("Synoptic", "Orbiscope", "spatial-data"),
+    ("EDWIN", "NeuroMirror", "cv-landmarks"),
+]
+
+
+def gh_get(endpoint: str):
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if token:
+        url = f"https://api.github.com/{endpoint.lstrip('/')}"
+        req = urllib.request.Request(
+            url,
+            headers={
+                "Accept": "application/vnd.github+json",
+                "Authorization": f"Bearer {token}",
+                "User-Agent": "AT1URI-Living-Factory",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.URLError:
+            return None
+
+    try:
+        res = subprocess.run(
+            ["gh", "api", endpoint],
+            capture_output=True,
+            text=True,
+            timeout=15,
+        )
+        if res.returncode == 0 and res.stdout.strip():
+            return json.loads(res.stdout)
+    except Exception:
+        pass
+    return None
+
+
+def derive_ci_state(workflows: list, runs: list) -> str:
+    if not workflows and not runs:
+        return "none"
+    if not runs:
+        return "configured_no_runs"
+    latest = runs[0]
+    status = latest.get("status")
+    conclusion = latest.get("conclusion")
+    if status in ("in_progress", "queued", "waiting"):
+        return "running"
+    if conclusion == "success":
+        return "passing"
+    if conclusion in ("failure", "timed_out", "startup_failure"):
+        return "failing"
+    if conclusion in ("action_required", "cancelled", "skipped", "neutral"):
+        return "warning"
+    return "unknown"
+
+
+def collect_unit(item):
+    div, name, role = item
+    meta = gh_get(f"repos/{OWNER}/{name}") or {}
+    workflows_raw = gh_get(f"repos/{OWNER}/{name}/actions/workflows") or {}
+    runs_raw = gh_get(f"repos/{OWNER}/{name}/actions/runs?per_page=3") or {}
+    releases_raw = gh_get(f"repos/{OWNER}/{name}/releases?per_page=1") or []
+    langs_raw = gh_get(f"repos/{OWNER}/{name}/languages") or {}
+
+    workflows = [
+        {
+            "name": w.get("name"),
+            "path": w.get("path"),
+            "state": w.get("state"),
+        }
+        for w in workflows_raw.get("workflows", [])
+    ]
+    runs = [
+        {
+            "name": r.get("name"),
+            "status": r.get("status"),
+            "conclusion": r.get("conclusion"),
+            "event": r.get("event"),
+            "created_at": r.get("created_at"),
+        }
+        for r in runs_raw.get("workflow_runs", [])[:3]
+    ]
+    latest_release = (
+        releases_raw[0].get("tag_name")
+        if isinstance(releases_raw, list) and releases_raw
+        else None
+    )
+
+    return {
+        "division": div,
+        "name": name,
+        "role": role,
+        "url": f"https://github.com/{OWNER}/{name}",
+        "description": meta.get("description") or "",
+        "language": meta.get("language") or "Multi",
+        "languages": list(langs_raw.keys())[:5],
+        "stars": meta.get("stargazers_count", 0),
+        "forks": meta.get("forks_count", 0),
+        "pushed_at": meta.get("pushed_at"),
+        "default_branch": meta.get("default_branch", "main"),
+        "workflow_count": len(workflows),
+        "workflows": workflows,
+        "recent_runs": runs,
+        "ci_state": derive_ci_state(workflows, runs),
+        "latest_release": latest_release,
+    }
+
+
+def main():
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+        units = list(ex.map(collect_unit, INVENTORY))
+
+    summary = {
+        "total_units": len(units),
+        "divisions": {
+            "A": sum(1 for u in units if u["division"] == "A"),
+            "B": sum(1 for u in units if u["division"] == "B"),
+            "C": sum(1 for u in units if u["division"] == "C"),
+        },
+        "ci_counts": {
+            "passing": sum(1 for u in units if u["ci_state"] == "passing"),
+            "failing": sum(1 for u in units if u["ci_state"] == "failing"),
+            "warning": sum(1 for u in units if u["ci_state"] == "warning"),
+            "running": sum(1 for u in units if u["ci_state"] == "running"),
+            "configured_no_runs": sum(1 for u in units if u["ci_state"] == "configured_no_runs"),
+            "none": sum(1 for u in units if u["ci_state"] == "none"),
+        },
+        "total_workflows": sum(u["workflow_count"] for u in units),
+    }
+
+    payload = {
+        "owner": OWNER,
+        "generated_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "summary": summary,
+        "architectural_links": [
+            {"source": s, "target": t, "relation": rel}
+            for s, t, rel in ARCHITECTURAL_LINKS
+        ],
+        "units": units,
+    }
+
+    repo_root = Path(__file__).resolve().parent.parent
+    out_path = repo_root / "assets" / "factory" / "factory-data.json"
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+    print(f"Wrote {out_path} ({len(units)} units, summary={summary['ci_counts']})")
+
+
+if __name__ == "__main__":
+    main()

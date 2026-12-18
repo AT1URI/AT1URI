@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AT1URI // The Living Engineering Factory</title>
+  <link rel="stylesheet" href="assets/factory/factory.css" />
+</head>
+<body>
+  <main class="factory-shell">
+    <header class="control-bar">
+      <div class="control-brand">
+        <span class="led-live" aria-hidden="true"></span>
+        <span>AT1URI // LIVING ENGINEERING FACTORY [INTERACTIVE TELEMETRY]</span>
+      </div>
+      <div class="control-actions" role="group" aria-label="Division filters">
+        <button class="btn-filter active" data-filter="ALL">ALL [32]</button>
+        <button class="btn-filter" data-filter="A">DIV A: INFRA [8]</button>
+        <button class="btn-filter" data-filter="B">DIV B: AI/MCP [14]</button>
+        <button class="btn-filter" data-filter="C">DIV C: SYSTEMS/CV [10]</button>
+        <button class="btn-filter" data-filter="FAILING">CI FAILING</button>
+      </div>
+    </header>
+
+    <section class="factory-stage" aria-label="Distributed engineering factory visualization">
+      <div id="factory-svg-host" class="factory-svg-host"></div>
+      <canvas id="factory-canvas" class="factory-canvas"></canvas>
+    </section>
+  </main>
+
+  <aside id="inspector-drawer" class="inspector-drawer" aria-live="polite">
+    <div class="inspector-header">
+      <div id="inspector-title" class="inspector-title">UNIT</div>
+      <button id="inspector-close" class="inspector-close" aria-label="Close inspector">ESC</button>
+    </div>
+    <p id="inspector-desc" class="inspector-desc"></p>
+    <div id="inspector-meta" class="inspector-meta"></div>
+    <div id="inspector-workflows" class="inspector-workflows"></div>
+    <a id="inspector-link" class="inspector-link" href="#" target="_blank" rel="noopener noreferrer">OPEN REPOSITORY ON GITHUB →</a>
+  </aside>
+
+  <script src="assets/factory/factory.js"></script>
+</body>
+</html>
