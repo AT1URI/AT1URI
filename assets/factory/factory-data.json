@@ -1,22 +1,22 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-19T02:49:16Z",
+  "generated_at": "2026-12-19T05:23:42Z",
   "summary": {
-    "total_units": 32,
+    "total_units": 33,
     "divisions": {
-      "A": 8,
+      "A": 9,
       "B": 14,
       "C": 10
     },
     "ci_counts": {
-      "passing": 14,
+      "passing": 15,
       "failing": 7,
       "warning": 2,
       "running": 0,
       "configured_no_runs": 1,
       "none": 8
     },
-    "total_workflows": 80
+    "total_workflows": 82
   },
   "architectural_links": [
     {
@@ -28,6 +28,21 @@
       "source": "DevPlatform",
       "target": "Eks-Slo-Platform",
       "relation": "deploys-to"
+    },
+    {
+      "source": "Gitops-OTel-chaos-platform",
+      "target": "Eks-Slo-Platform",
+      "relation": "eks-gitops"
+    },
+    {
+      "source": "Gitops-OTel-chaos-platform",
+      "target": "target-reconciliation-service",
+      "relation": "chaos-reconcile"
+    },
+    {
+      "source": "Model-Lens",
+      "target": "Gitops-OTel-chaos-platform",
+      "relation": "otel-traces"
     },
     {
       "source": "Eks-Slo-Platform",
@@ -160,9 +175,9 @@
         "Shell",
         "CSS"
       ],
-      "stars": 109,
+      "stars": 110,
       "forks": 1,
-      "pushed_at": "2026-12-18T03:38:33Z",
+      "pushed_at": "2026-12-19T04:39:11Z",
       "default_branch": "main",
       "workflow_count": 1,
       "workflows": [
@@ -178,21 +193,21 @@
           "status": "completed",
           "conclusion": "failure",
           "event": "push",
-          "created_at": "2026-12-18T03:38:36Z"
+          "created_at": "2026-12-19T04:39:14Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "failure",
           "event": "pull_request",
-          "created_at": "2026-12-18T03:38:32Z"
+          "created_at": "2026-12-19T04:39:10Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "failure",
           "event": "push",
-          "created_at": "2026-12-17T04:16:35Z"
+          "created_at": "2026-12-18T03:38:36Z"
         }
       ],
       "ci_state": "failing",
@@ -212,7 +227,7 @@
         "HCL",
         "Dockerfile"
       ],
-      "stars": 30,
+      "stars": 32,
       "forks": 0,
       "pushed_at": "2026-12-17T05:25:38Z",
       "default_branch": "main",
@@ -496,6 +511,63 @@
       "latest_release": null
     },
     {
+      "division": "A",
+      "name": "Gitops-OTel-chaos-platform",
+      "role": "EKS GitOps & Chaos Platform",
+      "url": "https://github.com/AT1URI/Gitops-OTel-chaos-platform",
+      "description": "Production-hardened MERN + Redis platform on EKS with fail-open cache resilience, OpenTelemetry/Prometheus observability, keyless Cosign/Kyverno admission controls, Chaos Mesh validation, and Argo CD GitOps.",
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript",
+        "TypeScript",
+        "HCL",
+        "Dockerfile",
+        "HTML"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-19T05:21:28Z",
+      "default_branch": "main",
+      "workflow_count": 2,
+      "workflows": [
+        {
+          "name": "CI - Test, Scan, Sign & Publish",
+          "path": ".github/workflows/ci.yaml",
+          "state": "active"
+        },
+        {
+          "name": "GitOps - Promote Digests to Dev Overlay",
+          "path": ".github/workflows/gitops-promote.yaml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "GitOps - Promote Digests to Dev Overlay",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "workflow_run",
+          "created_at": "2026-12-19T05:21:18Z"
+        },
+        {
+          "name": "CI - Test, Scan, Sign & Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-12-19T05:19:13Z"
+        },
+        {
+          "name": "GitOps - Promote Digests to Dev Overlay",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "workflow_run",
+          "created_at": "2026-12-19T05:17:58Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
       "division": "B",
       "name": "LLM-Hallucination-Detector",
       "role": "Sub-ms Fact Verification",
@@ -511,7 +583,7 @@
       ],
       "stars": 0,
       "forks": 1,
-      "pushed_at": "2026-12-18T03:38:13Z",
+      "pushed_at": "2026-12-19T04:38:52Z",
       "default_branch": "main",
       "workflow_count": 3,
       "workflows": [
@@ -533,25 +605,25 @@
       ],
       "recent_runs": [
         {
+          "name": "Security Analysis",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-12-19T04:38:55Z"
+        },
+        {
           "name": "CI / Verification Pipeline",
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-18T03:38:16Z"
+          "created_at": "2026-12-19T04:38:55Z"
         },
         {
           "name": "Security Analysis",
           "status": "completed",
           "conclusion": "success",
-          "event": "push",
-          "created_at": "2026-12-18T03:38:16Z"
-        },
-        {
-          "name": "CI / Verification Pipeline",
-          "status": "completed",
-          "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2026-12-18T03:38:12Z"
+          "created_at": "2026-12-19T04:38:51Z"
         }
       ],
       "ci_state": "passing",
@@ -850,6 +922,13 @@
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
+          "created_at": "2026-12-19T03:55:32Z"
+        },
+        {
+          "name": "Issue Manager",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
           "created_at": "2026-12-18T03:59:08Z"
         },
         {
@@ -858,13 +937,6 @@
           "conclusion": "success",
           "event": "schedule",
           "created_at": "2026-12-17T04:43:13Z"
-        },
-        {
-          "name": "Issue Manager",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-12-16T11:02:37Z"
         }
       ],
       "ci_state": "passing",
@@ -992,7 +1064,7 @@
         }
       ],
       "ci_state": "passing",
-      "latest_release": null
+      "latest_release": "v0.0.1"
     },
     {
       "division": "B",
@@ -1118,25 +1190,25 @@
       ],
       "recent_runs": [
         {
+          "name": "Tidy",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "workflow_run",
+          "created_at": "2026-12-19T05:22:44Z"
+        },
+        {
           "name": "Issue to pull request",
           "status": "completed",
           "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-12-19T02:42:40Z"
-        },
-        {
-          "name": "Website",
-          "status": "completed",
-          "conclusion": "failure",
-          "event": "schedule",
-          "created_at": "2026-12-19T01:16:32Z"
+          "event": "workflow_run",
+          "created_at": "2026-12-19T05:22:44Z"
         },
         {
           "name": "Thank contributors",
           "status": "completed",
           "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-12-19T00:46:22Z"
+          "event": "workflow_run",
+          "created_at": "2026-12-19T05:22:44Z"
         }
       ],
       "ci_state": "passing",

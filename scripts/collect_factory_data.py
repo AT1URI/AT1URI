@@ -23,6 +23,7 @@ INVENTORY = [
     ("A", "Sagemaker-Vision-MLops", "SageMaker Vision MLOps"),
     ("A", "RouteKernel", "Edge Reverse Proxy & TLS"),
     ("A", "DevPlatform", "AI-Native Delivery Control Plane"),
+    ("A", "Gitops-OTel-chaos-platform", "EKS GitOps & Chaos Platform"),
     # Division B — Intelligence Laboratory (AI Engineering, LLM Evaluation, Agents & MCP)
     ("B", "LLM-Hallucination-Detector", "Sub-ms Fact Verification"),
     ("B", "RAG-Attest", "Zig Edge RAG Attestation"),
@@ -55,6 +56,9 @@ INVENTORY = [
 ARCHITECTURAL_LINKS = [
     ("DevPlatform", "Runloop", "orchestrates"),
     ("DevPlatform", "Eks-Slo-Platform", "deploys-to"),
+    ("Gitops-OTel-chaos-platform", "Eks-Slo-Platform", "eks-gitops"),
+    ("Gitops-OTel-chaos-platform", "target-reconciliation-service", "chaos-reconcile"),
+    ("Model-Lens", "Gitops-OTel-chaos-platform", "otel-traces"),
     ("Eks-Slo-Platform", "target-reconciliation-service", "reconciles"),
     ("Terraform-aws-ecs-blue-green", "Eks-Slo-Platform", "canary-iac"),
     ("Terraform-Org-Governance", "Privatelink-Serverless-api", "governs"),

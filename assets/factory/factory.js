@@ -1,6 +1,6 @@
 (() => {
   const SVG_W = 1200;
-  const SVG_H = 1980;
+  const SVG_H = 2130;
 
   const state = {
     data: null,

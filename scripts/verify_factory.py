@@ -13,7 +13,7 @@ def main():
     readme_text = (root / "README.md").read_text(encoding="utf-8")
 
     units = data["units"]
-    assert len(units) == 32, f"Expected 32 units, got {len(units)}"
+    assert len(units) == 33, f"Expected 33 units, got {len(units)}"
     assert {u["division"] for u in units} == {"A", "B", "C"}
 
     # Parse SVG as strict XML
