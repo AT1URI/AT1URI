@@ -170,37 +170,6 @@
       node.addEventListener("click", () => openInspector(name));
     });
 
-    const audioEl = document.getElementById("convergence-audio");
-    const playBtn = els.svgHost.querySelector("#audio-play-btn");
-    if (audioEl && playBtn) {
-      const label = playBtn.querySelectorAll("text")[1];
-      const togglePlay = () => {
-        if (audioEl.paused) {
-          audioEl.play().then(() => {
-            if (label) label.textContent = "PAUSE";
-          }).catch(() => {});
-        } else {
-          audioEl.pause();
-          if (label) label.textContent = "PLAY";
-        }
-      };
-      playBtn.addEventListener("click", togglePlay);
-
-      if (new URLSearchParams(window.location.search).get("autoplay") === "1") {
-        audioEl.play().then(() => {
-          if (label) label.textContent = "PAUSE";
-        }).catch(() => {
-          const resumeOnce = () => {
-            audioEl.play().then(() => {
-              if (label) label.textContent = "PAUSE";
-            }).catch(() => {});
-            document.removeEventListener("pointerdown", resumeOnce);
-          };
-          document.addEventListener("pointerdown", resumeOnce);
-        });
-      }
-    }
-
     els.drawerClose.addEventListener("click", () => els.drawer.classList.remove("open"));
     els.filterBtns.forEach((btn) => {
       btn.addEventListener("click", () => applyFilter(btn.dataset.filter));
