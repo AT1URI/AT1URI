@@ -170,6 +170,21 @@
       node.addEventListener("click", () => openInspector(name));
     });
 
+    const audioEl = document.getElementById("convergence-audio");
+    const playBtn = els.svgHost.querySelector("#audio-play-btn");
+    if (audioEl && playBtn) {
+      const label = playBtn.querySelectorAll("text")[1];
+      playBtn.addEventListener("click", () => {
+        if (audioEl.paused) {
+          audioEl.play().catch(() => {});
+          if (label) label.textContent = "PAUSE";
+        } else {
+          audioEl.pause();
+          if (label) label.textContent = "PLAY";
+        }
+      });
+    }
+
     els.drawerClose.addEventListener("click", () => els.drawer.classList.remove("open"));
     els.filterBtns.forEach((btn) => {
       btn.addEventListener("click", () => applyFilter(btn.dataset.filter));

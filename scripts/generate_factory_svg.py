@@ -480,6 +480,19 @@ def generate_svg(data: dict) -> str:
     <text x="66" y="68" class="mono" font-size="11.5" fill="{C_GOLD}" letter-spacing="0.7">32 AUTONOMOUS UNITS • 3 DIVISIONS • {summary['total_workflows']} GITHUB ACTIONS WORKFLOWS</text>
     <text x="66" y="86" class="mono" font-size="10.5" fill="{C_MUTED}">LEDS &amp; STAGES = REAL GITHUB CI • PARTICLES = SIMULATED AMBIENT MOTION</text>
 
+    <g transform="translate(520, 30)" id="audio-play-btn" style="cursor:pointer;">
+      <rect x="0" y="0" width="156" height="54" rx="5" fill="#0b1017" stroke="{C_GOLD}" stroke-opacity="0.72" stroke-width="1.3"/>
+      <circle cx="27" cy="27" r="16" fill="#161f2e" stroke="{C_GOLD}" stroke-width="1.3" filter="url(#glow-soft)"/>
+      <polygon points="23,19 23,35 35,27" fill="{C_GOLD}"/>
+      <text x="52" y="21" class="mono" font-size="9.5" font-weight="700" fill="{C_GREEN}">● AUDIO</text>
+      <text x="52" y="40" class="mono" font-size="13" font-weight="700" fill="{C_WHITE}">PLAY</text>
+      <rect x="104" y="26" width="4" height="16" rx="1" fill="{C_GOLD}"><animate attributeName="height" values="6;20;9;18;6" dur="0.85s" repeatCount="indefinite"/><animate attributeName="y" values="36;22;33;24;36" dur="0.85s" repeatCount="indefinite"/></rect>
+      <rect x="112" y="20" width="4" height="22" rx="1" fill="{C_WHITE}"><animate attributeName="height" values="18;7;22;10;18" dur="0.72s" repeatCount="indefinite"/><animate attributeName="y" values="24;35;20;32;24" dur="0.72s" repeatCount="indefinite"/></rect>
+      <rect x="120" y="24" width="4" height="18" rx="1" fill="{C_GOLD}"><animate attributeName="height" values="8;22;12;19;8" dur="0.95s" repeatCount="indefinite"/><animate attributeName="y" values="34;20;30;23;34" dur="0.95s" repeatCount="indefinite"/></rect>
+      <rect x="128" y="28" width="4" height="14" rx="1" fill="{C_AMBER}"><animate attributeName="height" values="14;6;19;8;14" dur="0.68s" repeatCount="indefinite"/><animate attributeName="y" values="28;36;23;34;28" dur="0.68s" repeatCount="indefinite"/></rect>
+      <rect x="136" y="22" width="4" height="20" rx="1" fill="{C_GOLD}"><animate attributeName="height" values="7;19;11;21;7" dur="0.80s" repeatCount="indefinite"/><animate attributeName="y" values="35;23;31;21;35" dur="0.80s" repeatCount="indefinite"/></rect>
+    </g>
+
     <g transform="translate(690, 30)">
       <rect x="0" y="0" width="110" height="54" rx="5" fill="#0b1017" stroke="{C_GREEN}" stroke-opacity="0.55"/>
       <text x="55" y="20" text-anchor="middle" class="mono" font-size="10" fill="{C_MUTED}">CI PASSING</text>
