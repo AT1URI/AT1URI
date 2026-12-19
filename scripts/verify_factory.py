@@ -25,8 +25,12 @@ def main():
     assert "prefers-reduced-motion" in svg_text, "SVG must respect prefers-reduced-motion"
     assert svg_text.count("<animateMotion") >= 64, "Expected >= 64 simultaneous animateMotion particles"
 
-    # Verify every unit appears in SVG and README embeds factory.svg
+    # Verify every unit appears in SVG and README embeds factory.svg + audio-module.svg
     assert "assets/factory/factory.svg" in readme_text, "README.md must embed assets/factory/factory.svg"
+    assert "assets/factory/audio-module.svg" in readme_text, "README.md must embed assets/factory/audio-module.svg"
+    audio_svg = (root / "assets" / "factory" / "audio-module.svg").read_text(encoding="utf-8")
+    ET.fromstring(audio_svg)
+    assert "<script" not in audio_svg.lower(), "audio-module.svg must not contain <script> tags"
     for u in units:
         name = u["name"]
         assert f'id="unit-{name}"' in svg_text, f"Missing unit-{name} in factory.svg"
