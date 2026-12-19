@@ -3,7 +3,7 @@
 
 from pathlib import Path
 
-AUDIO_URL = "https://github.com/AT1URI/AT1URI/raw/main/assets/factory/wake-me-up.mp3"
+AUDIO_URL = "https://at1uri.github.io/AT1URI/?autoplay=1"
 
 
 def main():
