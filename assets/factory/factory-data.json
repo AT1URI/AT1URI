@@ -1,6 +1,6 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-20T11:16:57Z",
+  "generated_at": "2026-12-20T16:24:01Z",
   "summary": {
     "total_units": 33,
     "divisions": {
@@ -10,8 +10,8 @@
     },
     "ci_counts": {
       "passing": 15,
-      "failing": 7,
-      "warning": 2,
+      "failing": 8,
+      "warning": 1,
       "running": 0,
       "configured_no_runs": 1,
       "none": 8
@@ -227,7 +227,7 @@
         "HCL",
         "Dockerfile"
       ],
-      "stars": 42,
+      "stars": 43,
       "forks": 0,
       "pushed_at": "2026-12-17T05:25:38Z",
       "default_branch": "main",
@@ -1194,21 +1194,21 @@
           "status": "completed",
           "conclusion": "failure",
           "event": "schedule",
-          "created_at": "2026-12-20T10:49:51Z"
+          "created_at": "2026-12-20T16:08:31Z"
         },
         {
           "name": "Issue to pull request",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-20T07:06:56Z"
+          "created_at": "2026-12-20T13:48:56Z"
         },
         {
           "name": "Thank contributors",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-20T06:48:18Z"
+          "created_at": "2026-12-20T13:37:02Z"
         }
       ],
       "ci_state": "failing",
@@ -1558,7 +1558,7 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-17T07:58:36Z",
+      "pushed_at": "2026-12-20T16:01:01Z",
       "default_branch": "main",
       "workflow_count": 1,
       "workflows": [
@@ -1572,26 +1572,26 @@
         {
           "name": "CI",
           "status": "completed",
-          "conclusion": "action_required",
+          "conclusion": "failure",
+          "event": "push",
+          "created_at": "2026-12-20T16:01:04Z"
+        },
+        {
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "event": "push",
+          "created_at": "2026-12-20T16:00:28Z"
+        },
+        {
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "failure",
           "event": "pull_request",
           "created_at": "2026-12-17T07:58:41Z"
-        },
-        {
-          "name": "CI",
-          "status": "completed",
-          "conclusion": "action_required",
-          "event": "pull_request",
-          "created_at": "2026-12-17T07:42:22Z"
-        },
-        {
-          "name": "CI",
-          "status": "completed",
-          "conclusion": "action_required",
-          "event": "pull_request",
-          "created_at": "2026-12-17T07:28:58Z"
         }
       ],
-      "ci_state": "warning",
+      "ci_state": "failing",
       "latest_release": null
     },
     {
