@@ -462,7 +462,7 @@
 <path d="M 866.0 2022.0 C 882.0 2022.0, 892.0 2022.0, 908.0 2022.0" fill="none" stroke="#e6edf3" stroke-opacity="0.52" stroke-width="1.8" class="flow-fast"/>
 <circle r="3.0" fill="#e6edf3" opacity="0.94"><animateMotion dur="1.50s" begin="-2.40s" repeatCount="indefinite" path="M 866.0 2022.0 C 882.0 2022.0, 892.0 2022.0, 908.0 2022.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#e6edf3" opacity="0.94"><animateMotion dur="2.25s" begin="-4.20s" repeatCount="indefinite" path="M 866.0 2022.0 C 882.0 2022.0, 892.0 2022.0, 908.0 2022.0" rotate="auto"/></rect>
-<text x="42" y="2086" class="mono" font-size="11" fill="#9ba3ae">SOURCE: GITHUB API (AT1URI) • SNAPSHOT: 2026-12-20T16:24:01Z • SOLID GOLD = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>
+<text x="42" y="2086" class="mono" font-size="11" fill="#9ba3ae">SOURCE: GITHUB API (AT1URI) • SNAPSHOT: 2026-12-20T20:49:44Z • SOLID GOLD = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>
 </g>
 <g id="layer-production-units">
 <g id="unit-target-reconciliation-service">
