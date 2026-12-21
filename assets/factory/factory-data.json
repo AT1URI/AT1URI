@@ -1,6 +1,6 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-20T20:49:44Z",
+  "generated_at": "2026-12-21T02:50:09Z",
   "summary": {
     "total_units": 33,
     "divisions": {
@@ -9,8 +9,8 @@
       "C": 10
     },
     "ci_counts": {
-      "passing": 15,
-      "failing": 8,
+      "passing": 16,
+      "failing": 7,
       "warning": 1,
       "running": 0,
       "configured_no_runs": 1,
@@ -1190,28 +1190,28 @@
       ],
       "recent_runs": [
         {
-          "name": "Website",
-          "status": "completed",
-          "conclusion": "failure",
-          "event": "schedule",
-          "created_at": "2026-12-20T20:04:37Z"
-        },
-        {
           "name": "Issue to pull request",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-20T18:52:37Z"
+          "created_at": "2026-12-21T02:42:25Z"
         },
         {
           "name": "Thank contributors",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-20T18:41:08Z"
+          "created_at": "2026-12-21T02:25:11Z"
+        },
+        {
+          "name": "Website",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "schedule",
+          "created_at": "2026-12-20T23:33:35Z"
         }
       ],
-      "ci_state": "failing",
+      "ci_state": "passing",
       "latest_release": null
     },
     {
