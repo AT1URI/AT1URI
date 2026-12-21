@@ -1,6 +1,6 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-21T13:38:44Z",
+  "generated_at": "2026-12-21T23:52:28Z",
   "summary": {
     "total_units": 33,
     "divisions": {
@@ -9,8 +9,8 @@
       "C": 10
     },
     "ci_counts": {
-      "passing": 16,
-      "failing": 7,
+      "passing": 15,
+      "failing": 8,
       "warning": 1,
       "running": 0,
       "configured_no_runs": 1,
@@ -227,7 +227,7 @@
         "HCL",
         "Dockerfile"
       ],
-      "stars": 48,
+      "stars": 49,
       "forks": 0,
       "pushed_at": "2026-12-17T05:25:38Z",
       "default_branch": "main",
@@ -605,6 +605,13 @@
       ],
       "recent_runs": [
         {
+          "name": "Security Analysis",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-21T14:35:27Z"
+        },
+        {
           "name": "go_modules in /. - Update #1802875892",
           "status": "completed",
           "conclusion": "success",
@@ -617,13 +624,6 @@
           "conclusion": "success",
           "event": "dynamic",
           "created_at": "2026-12-19T13:21:29Z"
-        },
-        {
-          "name": "Security Analysis",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "push",
-          "created_at": "2026-12-19T04:38:55Z"
         }
       ],
       "ci_state": "passing",
@@ -1045,18 +1045,18 @@
           "name": "CodeQL",
           "status": "completed",
           "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-21T14:32:10Z"
+        },
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
           "event": "pull_request",
           "created_at": "2026-12-21T02:59:08Z"
         },
         {
           "name": "pre-commit",
-          "status": "completed",
-          "conclusion": "failure",
-          "event": "pull_request",
-          "created_at": "2026-12-21T02:59:07Z"
-        },
-        {
-          "name": "Build-and-test",
           "status": "completed",
           "conclusion": "failure",
           "event": "pull_request",
@@ -1190,28 +1190,28 @@
       ],
       "recent_runs": [
         {
+          "name": "Website",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "schedule",
+          "created_at": "2026-12-21T22:39:38Z"
+        },
+        {
           "name": "Issue to pull request",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-21T09:44:40Z"
+          "created_at": "2026-12-21T19:30:30Z"
         },
         {
           "name": "Thank contributors",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-21T09:26:45Z"
-        },
-        {
-          "name": "Issue to pull request",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "workflow_run",
-          "created_at": "2026-12-21T05:48:59Z"
+          "created_at": "2026-12-21T19:21:27Z"
         }
       ],
-      "ci_state": "passing",
+      "ci_state": "failing",
       "latest_release": null
     },
     {
@@ -1266,6 +1266,13 @@
           "status": "completed",
           "conclusion": "failure",
           "event": "schedule",
+          "created_at": "2026-12-21T15:27:25Z"
+        },
+        {
+          "name": "Pricing drift",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "schedule",
           "created_at": "2026-12-15T01:49:54Z"
         },
         {
@@ -1274,13 +1281,6 @@
           "conclusion": "failure",
           "event": "schedule",
           "created_at": "2026-12-07T19:38:52Z"
-        },
-        {
-          "name": "Pricing drift",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-11-30T19:16:40Z"
         }
       ],
       "ci_state": "failing",
@@ -1661,6 +1661,13 @@
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
+          "created_at": "2026-12-21T18:42:34Z"
+        },
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
           "created_at": "2026-12-15T06:17:36Z"
         },
         {
@@ -1669,13 +1676,6 @@
           "conclusion": "success",
           "event": "schedule",
           "created_at": "2026-12-07T22:36:49Z"
-        },
-        {
-          "name": "CodeQL",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-11-30T22:07:09Z"
         }
       ],
       "ci_state": "passing",

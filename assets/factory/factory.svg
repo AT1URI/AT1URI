@@ -462,7 +462,7 @@
 <path d="M 866.0 2022.0 C 882.0 2022.0, 892.0 2022.0, 908.0 2022.0" fill="none" stroke="#e6edf3" stroke-opacity="0.52" stroke-width="1.8" class="flow-fast"/>
 <circle r="3.0" fill="#e6edf3" opacity="0.94"><animateMotion dur="1.50s" begin="-2.40s" repeatCount="indefinite" path="M 866.0 2022.0 C 882.0 2022.0, 892.0 2022.0, 908.0 2022.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#e6edf3" opacity="0.94"><animateMotion dur="2.25s" begin="-4.20s" repeatCount="indefinite" path="M 866.0 2022.0 C 882.0 2022.0, 892.0 2022.0, 908.0 2022.0" rotate="auto"/></rect>
-<text x="42" y="2086" class="mono" font-size="11" fill="#9ba3ae">SOURCE: GITHUB API (AT1URI) • SNAPSHOT: 2026-12-21T13:38:44Z • SOLID GOLD = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>
+<text x="42" y="2086" class="mono" font-size="11" fill="#9ba3ae">SOURCE: GITHUB API (AT1URI) • SNAPSHOT: 2026-12-21T23:52:28Z • SOLID GOLD = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>
 </g>
 <g id="layer-production-units">
 <g id="unit-target-reconciliation-service">
@@ -483,7 +483,7 @@
 <rect x="326" y="186" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="186" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="344" cy="208" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="356" y="213" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Eks-Slo-Platform</text>
 <text x="342" y="235" class="sans" font-size="11.5" fill="#9ba3ae">AWS EKS 3-Tier SLO Platform</text><text x="342" y="256" class="mono" font-size="11" font-weight="600" fill="#b87333">JavaScript</text><text x="576" y="256" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (2)</text>
-<text x="576" y="235" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★48</text>
+<text x="576" y="235" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★49</text>
 <path d="M 342.0 292.0 L 418.6 285.0 L 495.1 285.0 L 574.0 292.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 342.0 292.0 L 418.6 285.0 L 495.1 285.0 L 574.0 292.0" fill="none" stroke="#b87333" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#b87333" opacity="0.94"><animateMotion dur="2.45s" begin="-0.17s" repeatCount="indefinite" path="M 342.0 292.0 L 418.6 285.0 L 495.1 285.0 L 574.0 292.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="3.30s" begin="-1.60s" repeatCount="indefinite" path="M 342.0 292.0 L 418.6 285.0 L 495.1 285.0 L 574.0 292.0" rotate="auto"/></rect>
@@ -703,16 +703,17 @@
 <circle cx="1142.0" cy="1146.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="1142.0" cy="1146.0" r="1.8" fill="#586069"/><text x="1142.0" y="1157.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
 <g id="unit-Mcp-Server-Atlas">
-<rect x="42" y="1182" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="1182" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
-<circle cx="60" cy="1204" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="72" y="1209" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Mcp-Server-Atlas</text>
-<text x="58" y="1231" class="sans" font-size="11.5" fill="#9ba3ae">591-Server MCP Directory</text><text x="58" y="1252" class="mono" font-size="11" font-weight="600" fill="#d4a843">Python</text><text x="292" y="1252" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (10)</text>
+<rect x="42" y="1182" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="1182" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
+<rect x="40.5" y="1180.5" width="267" height="131" rx="7" fill="none" stroke="#d94848" stroke-width="1.2" class="pulse-fail"/>
+<circle cx="60" cy="1204" r="5" fill="#d94848" class="pulse-fail" filter="url(#glow-soft)"/><text x="72" y="1209" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Mcp-Server-Atlas</text>
+<text x="58" y="1231" class="sans" font-size="11.5" fill="#9ba3ae">591-Server MCP Directory</text><text x="58" y="1252" class="mono" font-size="11" font-weight="600" fill="#d4a843">Python</text><text x="292" y="1252" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (10)</text>
 <path d="M 58.0 1288.0 L 134.6 1281.0 L 211.1 1281.0 L 290.0 1288.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 58.0 1288.0 L 134.6 1281.0 L 211.1 1281.0 L 290.0 1288.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#d4a843" opacity="0.94"><animateMotion dur="1.79s" begin="-0.68s" repeatCount="indefinite" path="M 58.0 1288.0 L 134.6 1281.0 L 211.1 1281.0 L 290.0 1288.0"/></circle>
-<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="2.41s" begin="-0.85s" repeatCount="indefinite" path="M 58.0 1288.0 L 134.6 1281.0 L 211.1 1281.0 L 290.0 1288.0" rotate="auto"/></rect>
+<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#d94848" opacity="0.94"><animateMotion dur="2.41s" begin="-0.85s" repeatCount="indefinite" path="M 58.0 1288.0 L 134.6 1281.0 L 211.1 1281.0 L 290.0 1288.0" rotate="auto"/></rect>
 <circle cx="58.0" cy="1288.0" r="4.2" fill="#0b1017" stroke="#d4a843" stroke-width="1.4"/><circle cx="58.0" cy="1288.0" r="1.8" fill="#d4a843"/><text x="58.0" y="1299.0" text-anchor="middle" class="mono" font-size="7" fill="#d4a843" opacity="0.9">SRC</text>
 <circle cx="134.6" cy="1281.0" r="4.2" fill="#0b1017" stroke="#d4a843" stroke-width="1.4"/><circle cx="134.6" cy="1281.0" r="1.8" fill="#d4a843"/><text x="134.6" y="1292.0" text-anchor="middle" class="mono" font-size="7" fill="#d4a843" opacity="0.9">BLD</text>
-<circle cx="211.1" cy="1281.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="211.1" cy="1281.0" r="1.8" fill="#3fb950"/><text x="211.1" y="1292.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
-<circle cx="290.0" cy="1288.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="290.0" cy="1288.0" r="1.8" fill="#3fb950"/><text x="290.0" y="1299.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
+<circle cx="211.1" cy="1281.0" r="4.2" fill="#0b1017" stroke="#d94848" stroke-width="1.4" class="pulse-fail"/><circle cx="211.1" cy="1281.0" r="1.8" fill="#d94848"/><text x="211.1" y="1292.0" text-anchor="middle" class="mono" font-size="7" fill="#d94848" opacity="0.9">TST</text>
+<circle cx="290.0" cy="1288.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="290.0" cy="1288.0" r="1.8" fill="#586069"/><text x="290.0" y="1299.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
 <g id="unit-Token-Tariff">
 <rect x="326" y="1190" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="1190" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
@@ -892,11 +893,11 @@
     <g transform="translate(690, 30)">
       <rect x="0" y="0" width="110" height="54" rx="5" fill="#0b1017" stroke="#3fb950" stroke-opacity="0.55"/>
       <text x="55" y="20" text-anchor="middle" class="mono" font-size="10" fill="#9ba3ae">CI PASSING</text>
-      <text x="55" y="43" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#3fb950">16</text>
+      <text x="55" y="43" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#3fb950">15</text>
 
       <rect x="120" y="0" width="110" height="54" rx="5" fill="#0b1017" stroke="#d94848" stroke-opacity="0.55"/>
       <text x="175" y="20" text-anchor="middle" class="mono" font-size="10" fill="#9ba3ae">CI FAILING</text>
-      <text x="175" y="43" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#d94848">7</text>
+      <text x="175" y="43" text-anchor="middle" class="mono" font-size="18" font-weight="700" fill="#d94848">8</text>
 
       <rect x="240" y="0" width="110" height="54" rx="5" fill="#0b1017" stroke="#d29922" stroke-opacity="0.55"/>
       <text x="295" y="20" text-anchor="middle" class="mono" font-size="10" fill="#9ba3ae">WARN / SKIP</text>
