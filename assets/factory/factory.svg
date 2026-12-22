@@ -43,6 +43,8 @@
     .pulse-warn { animation: pulseWarn 2.0s ease-in-out infinite; }
     .hub-spin { transform-origin: 600px 952px; animation: spinSlow 24s linear infinite; }
     .hub-spin-rev { transform-origin: 600px 952px; animation: spinRev 16s linear infinite; }
+    .unit-link { cursor: pointer; text-decoration: none; }
+    .unit-link:hover .unit-shell { stroke: #d4a843; stroke-width: 2; }
     @keyframes flowDash { to { stroke-dashoffset: -64; } }
     @keyframes flowDashRev { to { stroke-dashoffset: 64; } }
     @keyframes pulseOk { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
@@ -487,8 +489,10 @@
 <text x="42" y="2086" class="mono" font-size="11" fill="#9ba3ae">SOURCE: GITHUB API (AT1URI) • SNAPSHOT: 2026-12-22T15:23:07Z • SOLID GOLD = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>
 </g>
 <g id="layer-production-units">
+<a href="https://github.com/AT1URI/target-reconciliation-service" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>target-reconciliation-service — Open repository on GitHub</title>
 <g id="unit-target-reconciliation-service">
-<rect x="42" y="178" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="178" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
+<rect class="unit-shell" x="42" y="178" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="178" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
 <rect x="40.5" y="176.5" width="267" height="131" rx="7" fill="none" stroke="#d94848" stroke-width="1.2" class="pulse-fail"/>
 <circle cx="60" cy="200" r="5" fill="#d94848" class="pulse-fail" filter="url(#glow-soft)"/><text x="72" y="205" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">target-reconciliation-..</text>
 <text x="58" y="227" class="sans" font-size="11.5" fill="#9ba3ae">K8s Reliability Control Plane</text><text x="58" y="248" class="mono" font-size="11" font-weight="600" fill="#b87333">Go</text><text x="292" y="248" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (1)</text>
@@ -501,8 +505,11 @@
 <circle cx="211.1" cy="277.0" r="4.2" fill="#0b1017" stroke="#d94848" stroke-width="1.4" class="pulse-fail"/><circle cx="211.1" cy="277.0" r="1.8" fill="#d94848"/><text x="211.1" y="288.0" text-anchor="middle" class="mono" font-size="7" fill="#d94848" opacity="0.9">TST</text>
 <circle cx="290.0" cy="284.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="290.0" cy="284.0" r="1.8" fill="#586069"/><text x="290.0" y="295.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/Eks-Slo-Platform" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Eks-Slo-Platform — Open repository on GitHub</title>
 <g id="unit-Eks-Slo-Platform">
-<rect x="326" y="186" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="186" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
+<rect class="unit-shell" x="326" y="186" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="186" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="344" cy="208" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="356" y="213" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Eks-Slo-Platform</text>
 <text x="342" y="235" class="sans" font-size="11.5" fill="#9ba3ae">AWS EKS 3-Tier SLO Platform</text><text x="342" y="256" class="mono" font-size="11" font-weight="600" fill="#b87333">JavaScript</text><text x="576" y="256" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (2)</text>
 <text x="576" y="235" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★51</text>
@@ -514,8 +521,11 @@
 <circle cx="495.1" cy="285.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="495.1" cy="285.0" r="1.8" fill="#3fb950"/><text x="495.1" y="296.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
 <circle cx="574.0" cy="292.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="574.0" cy="292.0" r="1.8" fill="#3fb950"/><text x="574.0" y="303.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/Privatelink-Serverless-api" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Privatelink-Serverless-api — Open repository on GitHub</title>
 <g id="unit-Privatelink-Serverless-api">
-<rect x="610" y="178" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="178" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
+<rect class="unit-shell" x="610" y="178" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="178" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="628" cy="200" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="640" y="205" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Privatelink-Serverless..</text>
 <text x="626" y="227" class="sans" font-size="11.5" fill="#9ba3ae">Zero-Egress PrivateLink API</text><text x="626" y="248" class="mono" font-size="11" font-weight="600" fill="#b87333">JavaScript</text><text x="860" y="248" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
 <path d="M 626.0 284.0 L 702.6 277.0 L 779.1 277.0 L 858.0 284.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 626.0 284.0 L 702.6 277.0 L 779.1 277.0 L 858.0 284.0" fill="none" stroke="#b87333" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -526,8 +536,11 @@
 <circle cx="779.1" cy="277.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="779.1" cy="277.0" r="1.8" fill="#3fb950"/><text x="779.1" y="288.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
 <circle cx="858.0" cy="284.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="858.0" cy="284.0" r="1.8" fill="#3fb950"/><text x="858.0" y="295.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/Terraform-aws-ecs-blue-green" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Terraform-aws-ecs-blue-green — Open repository on GitHub</title>
 <g id="unit-Terraform-aws-ecs-blue-green">
-<rect x="894" y="186" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="186" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
+<rect class="unit-shell" x="894" y="186" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="186" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="912" cy="208" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="924" y="213" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Terraform-aws-ecs-blue..</text>
 <text x="910" y="235" class="sans" font-size="11.5" fill="#9ba3ae">ECS Canary Blue/Green IaC</text><text x="910" y="256" class="mono" font-size="11" font-weight="600" fill="#b87333">HCL</text><text x="1144" y="256" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
 <path d="M 910.0 292.0 L 986.6 285.0 L 1063.1 285.0 L 1142.0 292.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 910.0 292.0 L 986.6 285.0 L 1063.1 285.0 L 1142.0 292.0" fill="none" stroke="#b87333" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -538,8 +551,11 @@
 <circle cx="1063.1" cy="285.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="1063.1" cy="285.0" r="1.8" fill="#3fb950"/><text x="1063.1" y="296.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
 <circle cx="1142.0" cy="292.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="1142.0" cy="292.0" r="1.8" fill="#3fb950"/><text x="1142.0" y="303.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/Terraform-Org-Governance" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Terraform-Org-Governance — Open repository on GitHub</title>
 <g id="unit-Terraform-Org-Governance">
-<rect x="42" y="328" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="328" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
+<rect class="unit-shell" x="42" y="328" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="328" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
 <circle cx="60" cy="350" r="5" fill="#586069" class="pulse-ok" filter="url(#glow-soft)"/><text x="72" y="355" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Terraform-Org-Governance</text>
 <text x="58" y="377" class="sans" font-size="11.5" fill="#9ba3ae">AWS Orgs Governance IaC</text><text x="58" y="398" class="mono" font-size="11" font-weight="600" fill="#b87333">HCL</text><text x="292" y="398" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
 <path d="M 58.0 434.0 L 134.6 427.0 L 211.1 427.0 L 290.0 434.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 58.0 434.0 L 134.6 427.0 L 211.1 427.0 L 290.0 434.0" fill="none" stroke="#b87333" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -550,8 +566,11 @@
 <circle cx="211.1" cy="427.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="211.1" cy="427.0" r="1.8" fill="#586069"/><text x="211.1" y="438.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">TST</text>
 <circle cx="290.0" cy="434.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="290.0" cy="434.0" r="1.8" fill="#586069"/><text x="290.0" y="445.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/Sagemaker-Vision-MLops" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Sagemaker-Vision-MLops — Open repository on GitHub</title>
 <g id="unit-Sagemaker-Vision-MLops">
-<rect x="326" y="336" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="336" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
+<rect class="unit-shell" x="326" y="336" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="336" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="344" cy="358" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="356" y="363" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Sagemaker-Vision-MLops</text>
 <text x="342" y="385" class="sans" font-size="11.5" fill="#9ba3ae">SageMaker Vision MLOps</text><text x="342" y="406" class="mono" font-size="11" font-weight="600" fill="#b87333">HCL</text><text x="576" y="406" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
 <path d="M 342.0 442.0 L 418.6 435.0 L 495.1 435.0 L 574.0 442.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 342.0 442.0 L 418.6 435.0 L 495.1 435.0 L 574.0 442.0" fill="none" stroke="#b87333" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -562,8 +581,11 @@
 <circle cx="495.1" cy="435.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="495.1" cy="435.0" r="1.8" fill="#3fb950"/><text x="495.1" y="446.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
 <circle cx="574.0" cy="442.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="574.0" cy="442.0" r="1.8" fill="#3fb950"/><text x="574.0" y="453.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/RouteKernel" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>RouteKernel — Open repository on GitHub</title>
 <g id="unit-RouteKernel">
-<rect x="610" y="328" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="328" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
+<rect class="unit-shell" x="610" y="328" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="328" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
 <rect x="608.5" y="326.5" width="267" height="131" rx="7" fill="none" stroke="#d94848" stroke-width="1.2" class="pulse-fail"/>
 <circle cx="628" cy="350" r="5" fill="#d94848" class="pulse-fail" filter="url(#glow-soft)"/><text x="640" y="355" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">RouteKernel</text>
 <text x="626" y="377" class="sans" font-size="11.5" fill="#9ba3ae">Edge Reverse Proxy &amp; TLS</text><text x="626" y="398" class="mono" font-size="11" font-weight="600" fill="#b87333">Python</text><text x="860" y="398" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (1)</text>
@@ -575,8 +597,11 @@
 <circle cx="779.1" cy="427.0" r="4.2" fill="#0b1017" stroke="#d94848" stroke-width="1.4" class="pulse-fail"/><circle cx="779.1" cy="427.0" r="1.8" fill="#d94848"/><text x="779.1" y="438.0" text-anchor="middle" class="mono" font-size="7" fill="#d94848" opacity="0.9">TST</text>
 <circle cx="858.0" cy="434.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="858.0" cy="434.0" r="1.8" fill="#586069"/><text x="858.0" y="445.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/DevPlatform" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>DevPlatform — Open repository on GitHub</title>
 <g id="unit-DevPlatform">
-<rect x="894" y="336" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="336" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
+<rect class="unit-shell" x="894" y="336" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="336" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
 <rect x="892.5" y="334.5" width="267" height="131" rx="7" fill="none" stroke="#d94848" stroke-width="1.2" class="pulse-fail"/>
 <circle cx="912" cy="358" r="5" fill="#d94848" class="pulse-fail" filter="url(#glow-soft)"/><text x="924" y="363" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">DevPlatform</text>
 <text x="910" y="385" class="sans" font-size="11.5" fill="#9ba3ae">AI-Native Delivery Control Pla</text><text x="910" y="406" class="mono" font-size="11" font-weight="600" fill="#b87333">Go</text><text x="1144" y="406" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (2)</text>
@@ -589,8 +614,11 @@
 <circle cx="1063.1" cy="435.0" r="4.2" fill="#0b1017" stroke="#d94848" stroke-width="1.4" class="pulse-fail"/><circle cx="1063.1" cy="435.0" r="1.8" fill="#d94848"/><text x="1063.1" y="446.0" text-anchor="middle" class="mono" font-size="7" fill="#d94848" opacity="0.9">TST</text>
 <circle cx="1142.0" cy="442.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="1142.0" cy="442.0" r="1.8" fill="#586069"/><text x="1142.0" y="453.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/Gitops-OTel-chaos-platform" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Gitops-OTel-chaos-platform — Open repository on GitHub</title>
 <g id="unit-Gitops-OTel-chaos-platform">
-<rect x="326" y="486" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="486" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
+<rect class="unit-shell" x="326" y="486" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="486" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="344" cy="508" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="356" y="513" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Gitops-OTel-chaos-plat..</text>
 <text x="342" y="535" class="sans" font-size="11.5" fill="#9ba3ae">EKS GitOps &amp; Chaos Platform</text><text x="342" y="556" class="mono" font-size="11" font-weight="600" fill="#b87333">JavaScript</text><text x="576" y="556" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (2)</text>
 <text x="576" y="535" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★1</text>
@@ -602,8 +630,11 @@
 <circle cx="495.1" cy="585.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="495.1" cy="585.0" r="1.8" fill="#3fb950"/><text x="495.1" y="596.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
 <circle cx="574.0" cy="592.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="574.0" cy="592.0" r="1.8" fill="#3fb950"/><text x="574.0" y="603.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/Azure-Zero-Trust-Aks" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Azure-Zero-Trust-Aks — Open repository on GitHub</title>
 <g id="unit-Azure-Zero-Trust-Aks">
-<rect x="610" y="478" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="478" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
+<rect class="unit-shell" x="610" y="478" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="478" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="628" cy="500" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="640" y="505" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Azure-Zero-Trust-Aks</text>
 <text x="626" y="527" class="sans" font-size="11.5" fill="#9ba3ae">Zero-Trust Azure AKS Platform</text><text x="626" y="548" class="mono" font-size="11" font-weight="600" fill="#b87333">Rust</text><text x="860" y="548" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (2)</text>
 <path d="M 626.0 584.0 L 702.6 577.0 L 779.1 577.0 L 858.0 584.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 626.0 584.0 L 702.6 577.0 L 779.1 577.0 L 858.0 584.0" fill="none" stroke="#b87333" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -614,8 +645,11 @@
 <circle cx="779.1" cy="577.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="779.1" cy="577.0" r="1.8" fill="#3fb950"/><text x="779.1" y="588.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
 <circle cx="858.0" cy="584.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="858.0" cy="584.0" r="1.8" fill="#3fb950"/><text x="858.0" y="595.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/LLM-Hallucination-Detector" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>LLM-Hallucination-Detector — Open repository on GitHub</title>
 <g id="unit-LLM-Hallucination-Detector">
-<rect x="42" y="732" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="732" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
+<rect class="unit-shell" x="42" y="732" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="732" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="60" cy="754" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="72" y="759" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">LLM-Hallucination-Dete..</text>
 <text x="58" y="781" class="sans" font-size="11.5" fill="#9ba3ae">Sub-ms Fact Verification</text><text x="58" y="802" class="mono" font-size="11" font-weight="600" fill="#d4a843">Go</text><text x="292" y="802" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (3)</text>
 <path d="M 58.0 838.0 L 134.6 831.0 L 211.1 831.0 L 290.0 838.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 58.0 838.0 L 134.6 831.0 L 211.1 831.0 L 290.0 838.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -626,8 +660,11 @@
 <circle cx="211.1" cy="831.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="211.1" cy="831.0" r="1.8" fill="#3fb950"/><text x="211.1" y="842.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
 <circle cx="290.0" cy="838.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="290.0" cy="838.0" r="1.8" fill="#3fb950"/><text x="290.0" y="849.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/RAG-Attest" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>RAG-Attest — Open repository on GitHub</title>
 <g id="unit-RAG-Attest">
-<rect x="326" y="740" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="740" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
+<rect class="unit-shell" x="326" y="740" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="740" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
 <circle cx="344" cy="762" r="5" fill="#586069" class="pulse-ok" filter="url(#glow-soft)"/><text x="356" y="767" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">RAG-Attest</text>
 <text x="342" y="789" class="sans" font-size="11.5" fill="#9ba3ae">Zig Edge RAG Attestation</text><text x="342" y="810" class="mono" font-size="11" font-weight="600" fill="#d4a843">TypeScript</text><text x="576" y="810" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
 <path d="M 342.0 846.0 L 418.6 839.0 L 495.1 839.0 L 574.0 846.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 342.0 846.0 L 418.6 839.0 L 495.1 839.0 L 574.0 846.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -638,8 +675,11 @@
 <circle cx="495.1" cy="839.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="495.1" cy="839.0" r="1.8" fill="#586069"/><text x="495.1" y="850.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">TST</text>
 <circle cx="574.0" cy="846.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="574.0" cy="846.0" r="1.8" fill="#586069"/><text x="574.0" y="857.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/mcp-authz-proxy" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>mcp-authz-proxy — Open repository on GitHub</title>
 <g id="unit-mcp-authz-proxy">
-<rect x="610" y="732" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="732" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
+<rect class="unit-shell" x="610" y="732" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="732" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="628" cy="754" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="640" y="759" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">mcp-authz-proxy</text>
 <text x="626" y="781" class="sans" font-size="11.5" fill="#9ba3ae">MCP Zero-Trust Authz Proxy</text><text x="626" y="802" class="mono" font-size="11" font-weight="600" fill="#d4a843">Go</text><text x="860" y="802" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (3)</text>
 <path d="M 626.0 838.0 L 702.6 831.0 L 779.1 831.0 L 858.0 838.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 626.0 838.0 L 702.6 831.0 L 779.1 831.0 L 858.0 838.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -650,8 +690,11 @@
 <circle cx="779.1" cy="831.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="779.1" cy="831.0" r="1.8" fill="#3fb950"/><text x="779.1" y="842.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
 <circle cx="858.0" cy="838.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="858.0" cy="838.0" r="1.8" fill="#3fb950"/><text x="858.0" y="849.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/Eval-Boundary-Controller" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Eval-Boundary-Controller — Open repository on GitHub</title>
 <g id="unit-Eval-Boundary-Controller">
-<rect x="894" y="740" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="740" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
+<rect class="unit-shell" x="894" y="740" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="740" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="912" cy="762" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="924" y="767" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Eval-Boundary-Controller</text>
 <text x="910" y="789" class="sans" font-size="11.5" fill="#9ba3ae">Rust Blast-Radius Eval Gate</text><text x="910" y="810" class="mono" font-size="11" font-weight="600" fill="#d4a843">Rust</text><text x="1144" y="810" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
 <text x="1144" y="789" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★1</text>
@@ -663,8 +706,11 @@
 <circle cx="1063.1" cy="839.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="1063.1" cy="839.0" r="1.8" fill="#3fb950"/><text x="1063.1" y="850.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
 <circle cx="1142.0" cy="846.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="1142.0" cy="846.0" r="1.8" fill="#3fb950"/><text x="1142.0" y="857.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/Model-Lens" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Model-Lens — Open repository on GitHub</title>
 <g id="unit-Model-Lens">
-<rect x="42" y="882" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="882" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
+<rect class="unit-shell" x="42" y="882" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="882" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="60" cy="904" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="72" y="909" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Model-Lens</text>
 <text x="58" y="931" class="sans" font-size="11.5" fill="#9ba3ae">LLM &amp; Agent Observability</text><text x="58" y="952" class="mono" font-size="11" font-weight="600" fill="#d4a843">TypeScript</text><text x="292" y="952" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
 <path d="M 58.0 988.0 L 134.6 981.0 L 211.1 981.0 L 290.0 988.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 58.0 988.0 L 134.6 981.0 L 211.1 981.0 L 290.0 988.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -675,8 +721,11 @@
 <circle cx="211.1" cy="981.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="211.1" cy="981.0" r="1.8" fill="#3fb950"/><text x="211.1" y="992.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
 <circle cx="290.0" cy="988.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="290.0" cy="988.0" r="1.8" fill="#3fb950"/><text x="290.0" y="999.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/PromptTestKit" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>PromptTestKit — Open repository on GitHub</title>
 <g id="unit-PromptTestKit">
-<rect x="894" y="890" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="890" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
+<rect class="unit-shell" x="894" y="890" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="890" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="912" cy="912" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="924" y="917" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">PromptTestKit</text>
 <text x="910" y="939" class="sans" font-size="11.5" fill="#9ba3ae">Prompt Regression Gates</text><text x="910" y="960" class="mono" font-size="11" font-weight="600" fill="#d4a843">Python</text><text x="1144" y="960" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
 <path d="M 910.0 996.0 L 986.6 989.0 L 1063.1 989.0 L 1142.0 996.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 910.0 996.0 L 986.6 989.0 L 1063.1 989.0 L 1142.0 996.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -687,8 +736,11 @@
 <circle cx="1063.1" cy="989.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="1063.1" cy="989.0" r="1.8" fill="#3fb950"/><text x="1063.1" y="1000.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
 <circle cx="1142.0" cy="996.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="1142.0" cy="996.0" r="1.8" fill="#3fb950"/><text x="1142.0" y="1007.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/EvalCore" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>EvalCore — Open repository on GitHub</title>
 <g id="unit-EvalCore">
-<rect x="42" y="1032" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="1032" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
+<rect class="unit-shell" x="42" y="1032" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="1032" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="60" cy="1054" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="72" y="1059" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">EvalCore</text>
 <text x="58" y="1081" class="sans" font-size="11.5" fill="#9ba3ae">LLM Quality Engineering</text><text x="58" y="1102" class="mono" font-size="11" font-weight="600" fill="#d4a843">Python</text><text x="292" y="1102" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (8)</text>
 <text x="292" y="1081" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★2</text>
@@ -700,8 +752,11 @@
 <circle cx="211.1" cy="1131.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="211.1" cy="1131.0" r="1.8" fill="#3fb950"/><text x="211.1" y="1142.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
 <circle cx="290.0" cy="1138.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="290.0" cy="1138.0" r="1.8" fill="#3fb950"/><text x="290.0" y="1149.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/Agentcore-Architecture-Harness" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Agentcore-Architecture-Harness — Open repository on GitHub</title>
 <g id="unit-Agentcore-Architecture-Harness">
-<rect x="326" y="1040" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="1040" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
+<rect class="unit-shell" x="326" y="1040" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="1040" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
 <circle cx="344" cy="1062" r="5" fill="#586069" class="pulse-ok" filter="url(#glow-soft)"/><text x="356" y="1067" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Agentcore-Architecture..</text>
 <text x="342" y="1089" class="sans" font-size="11.5" fill="#9ba3ae">Bedrock AgentCore Architect</text><text x="342" y="1110" class="mono" font-size="11" font-weight="600" fill="#d4a843">TypeScript</text><text x="576" y="1110" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
 <path d="M 342.0 1146.0 L 418.6 1139.0 L 495.1 1139.0 L 574.0 1146.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 342.0 1146.0 L 418.6 1139.0 L 495.1 1139.0 L 574.0 1146.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -712,8 +767,11 @@
 <circle cx="495.1" cy="1139.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="495.1" cy="1139.0" r="1.8" fill="#586069"/><text x="495.1" y="1150.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">TST</text>
 <circle cx="574.0" cy="1146.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="574.0" cy="1146.0" r="1.8" fill="#586069"/><text x="574.0" y="1157.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/DiffMind" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>DiffMind — Open repository on GitHub</title>
 <g id="unit-DiffMind">
-<rect x="610" y="1032" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="1032" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
+<rect class="unit-shell" x="610" y="1032" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="1032" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="628" cy="1054" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="640" y="1059" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">DiffMind</text>
 <text x="626" y="1081" class="sans" font-size="11.5" fill="#9ba3ae">AI PR Intelligence &amp; Review</text><text x="626" y="1102" class="mono" font-size="11" font-weight="600" fill="#d4a843">Python • v0.0.1</text><text x="860" y="1102" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (11)</text>
 <path d="M 626.0 1138.0 L 702.6 1131.0 L 779.1 1131.0 L 858.0 1138.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 626.0 1138.0 L 702.6 1131.0 L 779.1 1131.0 L 858.0 1138.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -724,8 +782,11 @@
 <circle cx="779.1" cy="1131.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="779.1" cy="1131.0" r="1.8" fill="#3fb950"/><text x="779.1" y="1142.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
 <circle cx="858.0" cy="1138.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="858.0" cy="1138.0" r="1.8" fill="#3fb950"/><text x="858.0" y="1149.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/Runloop" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Runloop — Open repository on GitHub</title>
 <g id="unit-Runloop">
-<rect x="894" y="1040" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="1040" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
+<rect class="unit-shell" x="894" y="1040" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="1040" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
 <rect x="892.5" y="1038.5" width="267" height="131" rx="7" fill="none" stroke="#d94848" stroke-width="1.2" class="pulse-fail"/>
 <circle cx="912" cy="1062" r="5" fill="#d94848" class="pulse-fail" filter="url(#glow-soft)"/><text x="924" y="1067" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Runloop</text>
 <text x="910" y="1089" class="sans" font-size="11.5" fill="#9ba3ae">Autonomous SWE Workflows</text><text x="910" y="1110" class="mono" font-size="11" font-weight="600" fill="#d4a843">Python</text><text x="1144" y="1110" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (1)</text>
@@ -737,8 +798,11 @@
 <circle cx="1063.1" cy="1139.0" r="4.2" fill="#0b1017" stroke="#d94848" stroke-width="1.4" class="pulse-fail"/><circle cx="1063.1" cy="1139.0" r="1.8" fill="#d94848"/><text x="1063.1" y="1150.0" text-anchor="middle" class="mono" font-size="7" fill="#d94848" opacity="0.9">TST</text>
 <circle cx="1142.0" cy="1146.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="1142.0" cy="1146.0" r="1.8" fill="#586069"/><text x="1142.0" y="1157.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/Mcp-Server-Atlas" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Mcp-Server-Atlas — Open repository on GitHub</title>
 <g id="unit-Mcp-Server-Atlas">
-<rect x="42" y="1182" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="1182" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
+<rect class="unit-shell" x="42" y="1182" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="1182" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="60" cy="1204" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="72" y="1209" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Mcp-Server-Atlas</text>
 <text x="58" y="1231" class="sans" font-size="11.5" fill="#9ba3ae">591-Server MCP Directory</text><text x="58" y="1252" class="mono" font-size="11" font-weight="600" fill="#d4a843">Python</text><text x="292" y="1252" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (10)</text>
 <path d="M 58.0 1288.0 L 134.6 1281.0 L 211.1 1281.0 L 290.0 1288.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 58.0 1288.0 L 134.6 1281.0 L 211.1 1281.0 L 290.0 1288.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -749,8 +813,11 @@
 <circle cx="211.1" cy="1281.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="211.1" cy="1281.0" r="1.8" fill="#3fb950"/><text x="211.1" y="1292.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
 <circle cx="290.0" cy="1288.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="290.0" cy="1288.0" r="1.8" fill="#3fb950"/><text x="290.0" y="1299.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/Token-Tariff" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Token-Tariff — Open repository on GitHub</title>
 <g id="unit-Token-Tariff">
-<rect x="326" y="1190" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="1190" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
+<rect class="unit-shell" x="326" y="1190" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="1190" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
 <rect x="324.5" y="1188.5" width="267" height="131" rx="7" fill="none" stroke="#d94848" stroke-width="1.2" class="pulse-fail"/>
 <circle cx="344" cy="1212" r="5" fill="#d94848" class="pulse-fail" filter="url(#glow-soft)"/><text x="356" y="1217" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Token-Tariff</text>
 <text x="342" y="1239" class="sans" font-size="11.5" fill="#9ba3ae">Claude Token Spend Auditor</text><text x="342" y="1260" class="mono" font-size="11" font-weight="600" fill="#d4a843">Python</text><text x="576" y="1260" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (5)</text>
@@ -762,8 +829,11 @@
 <circle cx="495.1" cy="1289.0" r="4.2" fill="#0b1017" stroke="#d94848" stroke-width="1.4" class="pulse-fail"/><circle cx="495.1" cy="1289.0" r="1.8" fill="#d94848"/><text x="495.1" y="1300.0" text-anchor="middle" class="mono" font-size="7" fill="#d94848" opacity="0.9">TST</text>
 <circle cx="574.0" cy="1296.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="574.0" cy="1296.0" r="1.8" fill="#586069"/><text x="574.0" y="1307.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/Aevora" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Aevora — Open repository on GitHub</title>
 <g id="unit-Aevora">
-<rect x="610" y="1182" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="1182" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
+<rect class="unit-shell" x="610" y="1182" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="1182" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="628" cy="1204" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="640" y="1209" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Aevora</text>
 <text x="626" y="1231" class="sans" font-size="11.5" fill="#9ba3ae">Autonomous Web Action Agent</text><text x="626" y="1252" class="mono" font-size="11" font-weight="600" fill="#d4a843">Python</text><text x="860" y="1252" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (9)</text>
 <text x="860" y="1231" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★2</text>
@@ -775,8 +845,11 @@
 <circle cx="779.1" cy="1281.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="779.1" cy="1281.0" r="1.8" fill="#3fb950"/><text x="779.1" y="1292.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
 <circle cx="858.0" cy="1288.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="858.0" cy="1288.0" r="1.8" fill="#3fb950"/><text x="858.0" y="1299.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/GraphForge" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>GraphForge — Open repository on GitHub</title>
 <g id="unit-GraphForge">
-<rect x="894" y="1190" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="1190" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
+<rect class="unit-shell" x="894" y="1190" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="1190" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
 <circle cx="912" cy="1212" r="5" fill="#586069" class="pulse-ok" filter="url(#glow-soft)"/><text x="924" y="1217" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">GraphForge</text>
 <text x="910" y="1239" class="sans" font-size="11.5" fill="#9ba3ae">Stateful Agent Playground</text><text x="910" y="1260" class="mono" font-size="11" font-weight="600" fill="#d4a843">Jupyter Notebook</text><text x="1144" y="1260" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
 <text x="1144" y="1239" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★2</text>
@@ -788,8 +861,11 @@
 <circle cx="1063.1" cy="1289.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="1063.1" cy="1289.0" r="1.8" fill="#586069"/><text x="1063.1" y="1300.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">TST</text>
 <circle cx="1142.0" cy="1296.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="1142.0" cy="1296.0" r="1.8" fill="#586069"/><text x="1142.0" y="1307.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/Oriel" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Oriel — Open repository on GitHub</title>
 <g id="unit-Oriel">
-<rect x="42" y="1436" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="1436" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
+<rect class="unit-shell" x="42" y="1436" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="1436" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
 <rect x="40.5" y="1434.5" width="267" height="131" rx="7" fill="none" stroke="#d94848" stroke-width="1.2" class="pulse-fail"/>
 <circle cx="60" cy="1458" r="5" fill="#d94848" class="pulse-fail" filter="url(#glow-soft)"/><text x="72" y="1463" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Oriel</text>
 <text x="58" y="1485" class="sans" font-size="11.5" fill="#9ba3ae">Rust Semantic Search Engine</text><text x="58" y="1506" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Rust</text><text x="292" y="1506" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (0)</text>
@@ -802,8 +878,11 @@
 <circle cx="211.1" cy="1535.0" r="4.2" fill="#0b1017" stroke="#d94848" stroke-width="1.4" class="pulse-fail"/><circle cx="211.1" cy="1535.0" r="1.8" fill="#d94848"/><text x="211.1" y="1546.0" text-anchor="middle" class="mono" font-size="7" fill="#d94848" opacity="0.9">TST</text>
 <circle cx="290.0" cy="1542.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="290.0" cy="1542.0" r="1.8" fill="#586069"/><text x="290.0" y="1553.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/CoreMach9" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>CoreMach9 — Open repository on GitHub</title>
 <g id="unit-CoreMach9">
-<rect x="326" y="1444" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="1444" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
+<rect class="unit-shell" x="326" y="1444" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="1444" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
 <circle cx="344" cy="1466" r="5" fill="#586069" class="pulse-ok" filter="url(#glow-soft)"/><text x="356" y="1471" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">CoreMach9</text>
 <text x="342" y="1493" class="sans" font-size="11.5" fill="#9ba3ae">C++ Drogon HTTP Perf Lab</text><text x="342" y="1514" class="mono" font-size="11" font-weight="600" fill="#e6edf3">C++</text><text x="576" y="1514" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
 <path d="M 342.0 1550.0 L 418.6 1543.0 L 495.1 1543.0 L 574.0 1550.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 342.0 1550.0 L 418.6 1543.0 L 495.1 1543.0 L 574.0 1550.0" fill="none" stroke="#e6edf3" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -814,8 +893,11 @@
 <circle cx="495.1" cy="1543.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="495.1" cy="1543.0" r="1.8" fill="#586069"/><text x="495.1" y="1554.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">TST</text>
 <circle cx="574.0" cy="1550.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="574.0" cy="1550.0" r="1.8" fill="#586069"/><text x="574.0" y="1561.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/LoadMach9" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>LoadMach9 — Open repository on GitHub</title>
 <g id="unit-LoadMach9">
-<rect x="610" y="1436" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="1436" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
+<rect class="unit-shell" x="610" y="1436" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="1436" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
 <circle cx="628" cy="1458" r="5" fill="#586069" class="pulse-ok" filter="url(#glow-soft)"/><text x="640" y="1463" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">LoadMach9</text>
 <text x="626" y="1485" class="sans" font-size="11.5" fill="#9ba3ae">Node.js Load Benchmark Lab</text><text x="626" y="1506" class="mono" font-size="11" font-weight="600" fill="#e6edf3">JavaScript</text><text x="860" y="1506" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
 <path d="M 626.0 1542.0 L 702.6 1535.0 L 779.1 1535.0 L 858.0 1542.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 626.0 1542.0 L 702.6 1535.0 L 779.1 1535.0 L 858.0 1542.0" fill="none" stroke="#e6edf3" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -826,8 +908,11 @@
 <circle cx="779.1" cy="1535.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="779.1" cy="1535.0" r="1.8" fill="#586069"/><text x="779.1" y="1546.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">TST</text>
 <circle cx="858.0" cy="1542.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="858.0" cy="1542.0" r="1.8" fill="#586069"/><text x="858.0" y="1553.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/FrameworkFaceoff" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>FrameworkFaceoff — Open repository on GitHub</title>
 <g id="unit-FrameworkFaceoff">
-<rect x="894" y="1444" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="1444" width="4.5" height="128" rx="2" fill="#9ba3ae" opacity="0.9"/>
+<rect class="unit-shell" x="894" y="1444" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="1444" width="4.5" height="128" rx="2" fill="#9ba3ae" opacity="0.9"/>
 <circle cx="912" cy="1466" r="5" fill="#9ba3ae" class="pulse-ok" filter="url(#glow-soft)"/><text x="924" y="1471" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">FrameworkFaceoff</text>
 <text x="910" y="1493" class="sans" font-size="11.5" fill="#9ba3ae">Cross-Framework Benchmark</text><text x="910" y="1514" class="mono" font-size="11" font-weight="600" fill="#e6edf3">C#</text><text x="1144" y="1514" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#9ba3ae">CI:IDLE (6)</text>
 <path d="M 910.0 1550.0 L 986.6 1543.0 L 1063.1 1543.0 L 1142.0 1550.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 910.0 1550.0 L 986.6 1543.0 L 1063.1 1543.0 L 1142.0 1550.0" fill="none" stroke="#e6edf3" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -838,8 +923,11 @@
 <circle cx="1063.1" cy="1543.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="1063.1" cy="1543.0" r="1.8" fill="#586069"/><text x="1063.1" y="1554.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">TST</text>
 <circle cx="1142.0" cy="1550.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="1142.0" cy="1550.0" r="1.8" fill="#586069"/><text x="1142.0" y="1561.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/Synoptic" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Synoptic — Open repository on GitHub</title>
 <g id="unit-Synoptic">
-<rect x="42" y="1586" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="1586" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
+<rect class="unit-shell" x="42" y="1586" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="1586" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
 <rect x="40.5" y="1584.5" width="267" height="131" rx="7" fill="none" stroke="#d94848" stroke-width="1.2" class="pulse-fail"/>
 <circle cx="60" cy="1608" r="5" fill="#d94848" class="pulse-fail" filter="url(#glow-soft)"/><text x="72" y="1613" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Synoptic</text>
 <text x="58" y="1635" class="sans" font-size="11.5" fill="#9ba3ae">Geospatial Intelligence</text><text x="58" y="1656" class="mono" font-size="11" font-weight="600" fill="#e6edf3">JavaScript</text><text x="292" y="1656" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (1)</text>
@@ -851,8 +939,11 @@
 <circle cx="211.1" cy="1685.0" r="4.2" fill="#0b1017" stroke="#d94848" stroke-width="1.4" class="pulse-fail"/><circle cx="211.1" cy="1685.0" r="1.8" fill="#d94848"/><text x="211.1" y="1696.0" text-anchor="middle" class="mono" font-size="7" fill="#d94848" opacity="0.9">TST</text>
 <circle cx="290.0" cy="1692.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="290.0" cy="1692.0" r="1.8" fill="#586069"/><text x="290.0" y="1703.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/Orbiscope" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Orbiscope — Open repository on GitHub</title>
 <g id="unit-Orbiscope">
-<rect x="326" y="1594" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="1594" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
+<rect class="unit-shell" x="326" y="1594" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="1594" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
 <circle cx="344" cy="1616" r="5" fill="#586069" class="pulse-ok" filter="url(#glow-soft)"/><text x="356" y="1621" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Orbiscope</text>
 <text x="342" y="1643" class="sans" font-size="11.5" fill="#9ba3ae">Terrain Image Geolocation</text><text x="342" y="1664" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Python</text><text x="576" y="1664" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
 <path d="M 342.0 1700.0 L 418.6 1693.0 L 495.1 1693.0 L 574.0 1700.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 342.0 1700.0 L 418.6 1693.0 L 495.1 1693.0 L 574.0 1700.0" fill="none" stroke="#e6edf3" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -863,8 +954,11 @@
 <circle cx="495.1" cy="1693.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="495.1" cy="1693.0" r="1.8" fill="#586069"/><text x="495.1" y="1704.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">TST</text>
 <circle cx="574.0" cy="1700.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="574.0" cy="1700.0" r="1.8" fill="#586069"/><text x="574.0" y="1711.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/EDWIN" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>EDWIN — Open repository on GitHub</title>
 <g id="unit-EDWIN">
-<rect x="610" y="1586" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="1586" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
+<rect class="unit-shell" x="610" y="1586" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="1586" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="628" cy="1608" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="640" y="1613" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">EDWIN</text>
 <text x="626" y="1635" class="sans" font-size="11.5" fill="#9ba3ae">Vision &amp; Swarm OSINT</text><text x="626" y="1656" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Python</text><text x="860" y="1656" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (4)</text>
 <path d="M 626.0 1692.0 L 702.6 1685.0 L 779.1 1685.0 L 858.0 1692.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 626.0 1692.0 L 702.6 1685.0 L 779.1 1685.0 L 858.0 1692.0" fill="none" stroke="#e6edf3" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -875,8 +969,11 @@
 <circle cx="779.1" cy="1685.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="779.1" cy="1685.0" r="1.8" fill="#3fb950"/><text x="779.1" y="1696.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
 <circle cx="858.0" cy="1692.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="858.0" cy="1692.0" r="1.8" fill="#3fb950"/><text x="858.0" y="1703.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/BackSeat" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>BackSeat — Open repository on GitHub</title>
 <g id="unit-BackSeat">
-<rect x="894" y="1594" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="1594" width="4.5" height="128" rx="2" fill="#d29922" opacity="0.9"/>
+<rect class="unit-shell" x="894" y="1594" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="1594" width="4.5" height="128" rx="2" fill="#d29922" opacity="0.9"/>
 <circle cx="912" cy="1616" r="5" fill="#d29922" class="pulse-warn" filter="url(#glow-soft)"/><text x="924" y="1621" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">BackSeat</text>
 <text x="910" y="1643" class="sans" font-size="11.5" fill="#9ba3ae">ADAS Perception &amp; Control</text><text x="910" y="1664" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Python</text><text x="1144" y="1664" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d29922">CI:WARN (6)</text>
 <path d="M 910.0 1700.0 L 986.6 1693.0 L 1063.1 1693.0 L 1142.0 1700.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 910.0 1700.0 L 986.6 1693.0 L 1063.1 1693.0 L 1142.0 1700.0" fill="none" stroke="#e6edf3" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -887,8 +984,11 @@
 <circle cx="1063.1" cy="1693.0" r="4.2" fill="#0b1017" stroke="#d29922" stroke-width="1.4"/><circle cx="1063.1" cy="1693.0" r="1.8" fill="#d29922"/><text x="1063.1" y="1704.0" text-anchor="middle" class="mono" font-size="7" fill="#d29922" opacity="0.9">TST</text>
 <circle cx="1142.0" cy="1700.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="1142.0" cy="1700.0" r="1.8" fill="#586069"/><text x="1142.0" y="1711.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/NeuroMirror" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>NeuroMirror — Open repository on GitHub</title>
 <g id="unit-NeuroMirror">
-<rect x="326" y="1744" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="1744" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
+<rect class="unit-shell" x="326" y="1744" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="1744" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="344" cy="1766" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="356" y="1771" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">NeuroMirror</text>
 <text x="342" y="1793" class="sans" font-size="11.5" fill="#9ba3ae">WebGL 60FPS Neural X-Ray</text><text x="342" y="1814" class="mono" font-size="11" font-weight="600" fill="#e6edf3">HTML</text><text x="576" y="1814" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
 <text x="576" y="1793" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★59</text>
@@ -900,8 +1000,11 @@
 <circle cx="495.1" cy="1843.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="495.1" cy="1843.0" r="1.8" fill="#3fb950"/><text x="495.1" y="1854.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">TST</text>
 <circle cx="574.0" cy="1850.0" r="4.2" fill="#0b1017" stroke="#3fb950" stroke-width="1.4" class="pulse-ok"/><circle cx="574.0" cy="1850.0" r="1.8" fill="#3fb950"/><text x="574.0" y="1861.0" text-anchor="middle" class="mono" font-size="7" fill="#3fb950" opacity="0.9">OPS</text>
 </g>
+</a>
+<a href="https://github.com/AT1URI/SnapVanish" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>SnapVanish — Open repository on GitHub</title>
 <g id="unit-SnapVanish">
-<rect x="610" y="1736" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="1736" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
+<rect class="unit-shell" x="610" y="1736" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="1736" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
 <circle cx="628" cy="1758" r="5" fill="#586069" class="pulse-ok" filter="url(#glow-soft)"/><text x="640" y="1763" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">SnapVanish</text>
 <text x="626" y="1785" class="sans" font-size="11.5" fill="#9ba3ae">Gesture Webcam CV Effects</text><text x="626" y="1806" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Python</text><text x="860" y="1806" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
 <path d="M 626.0 1842.0 L 702.6 1835.0 L 779.1 1835.0 L 858.0 1842.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 626.0 1842.0 L 702.6 1835.0 L 779.1 1835.0 L 858.0 1842.0" fill="none" stroke="#e6edf3" stroke-opacity="0.55" stroke-width="1.3"/>
@@ -912,6 +1015,7 @@
 <circle cx="779.1" cy="1835.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="779.1" cy="1835.0" r="1.8" fill="#586069"/><text x="779.1" y="1846.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">TST</text>
 <circle cx="858.0" cy="1842.0" r="4.2" fill="#0b1017" stroke="#586069" stroke-width="1.4"/><circle cx="858.0" cy="1842.0" r="1.8" fill="#586069"/><text x="858.0" y="1853.0" text-anchor="middle" class="mono" font-size="7" fill="#586069" opacity="0.9">OPS</text>
 </g>
+</a>
 </g>
 
   <g id="layer-top-monitoring-strip">

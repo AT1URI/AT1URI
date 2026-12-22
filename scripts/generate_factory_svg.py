@@ -229,6 +229,8 @@ def generate_svg(data: dict) -> str:
     .pulse-warn {{ animation: pulseWarn 2.0s ease-in-out infinite; }}
     .hub-spin {{ transform-origin: 600px 952px; animation: spinSlow 24s linear infinite; }}
     .hub-spin-rev {{ transform-origin: 600px 952px; animation: spinRev 16s linear infinite; }}
+    .unit-link {{ cursor: pointer; text-decoration: none; }}
+    .unit-link:hover .unit-shell {{ stroke: {C_GOLD}; stroke-width: 2; }}
     @keyframes flowDash {{ to {{ stroke-dashoffset: -64; }} }}
     @keyframes flowDashRev {{ to {{ stroke-dashoffset: 64; }} }}
     @keyframes pulseOk {{ 0%, 100% {{ opacity: 0.6; }} 50% {{ opacity: 1; }} }}
@@ -436,9 +438,12 @@ def generate_svg(data: dict) -> str:
         rel_txt = f" • {u['latest_release']}" if u.get("latest_release") else ""
         stars_txt = f"★{u['stars']}" if u["stars"] > 0 else ""
 
+        unit_url = escape(u.get("url") or f"https://github.com/{data['owner']}/{name}")
+        parts.append(f'<a href="{unit_url}" target="_blank" rel="noopener noreferrer" class="unit-link">')
+        parts.append(f'<title>{escape(name)} — Open repository on GitHub</title>')
         parts.append(f'<g id="unit-{escape(name)}">')
         parts.append(
-            f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="6" fill="{C_UNIT_BG}" stroke="{C_UNIT_BORDER}" stroke-width="1.4"/>'
+            f'<rect class="unit-shell" x="{x}" y="{y}" width="{w}" height="{h}" rx="6" fill="{C_UNIT_BG}" stroke="{C_UNIT_BORDER}" stroke-width="1.4"/>'
             f'<rect x="{x}" y="{y}" width="4.5" height="{h}" rx="2" fill="{scol}" opacity="0.9"/>'
         )
         if ci == "failing":
@@ -468,6 +473,7 @@ def generate_svg(data: dict) -> str:
         parts.append(render_particle(pipe_d, dur * 1.35, beg2, scol, 2.1, "rect"))
         parts.append(render_stage_nodes(x, y, w, h, ci, div_accent))
         parts.append("</g>")
+        parts.append("</a>")
 
     parts.append("</g>")
 

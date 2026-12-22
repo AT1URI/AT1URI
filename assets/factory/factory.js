@@ -165,9 +165,16 @@
     }
     els.svgHost.innerHTML = await svgRes.text();
 
-    els.svgHost.querySelectorAll('g[id^="unit-"]').forEach((node) => {
+    els.svgHost.querySelectorAll('a.unit-link').forEach((link) => {
+      const node = link.querySelector('g[id^="unit-"]');
+      if (!node) return;
       const name = node.id.replace(/^unit-/, "");
-      node.addEventListener("click", () => openInspector(name));
+      link.addEventListener("click", (e) => {
+        if (e.shiftKey) {
+          e.preventDefault();
+          openInspector(name);
+        }
+      });
     });
 
     els.drawerClose.addEventListener("click", () => els.drawer.classList.remove("open"));

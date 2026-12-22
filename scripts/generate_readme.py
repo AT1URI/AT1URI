@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Generate README.md displaying only the AT1URI // CONVERGENCE SVG with cache-busting."""
+"""Generate README.md displaying only the AT1URI // CONVERGENCE SVG with cache-busting and interactive link."""
 
 import json
 import re
 from pathlib import Path
+
+INTERACTIVE_URL = "https://at1uri.github.io/AT1URI/"
 
 
 def main():
@@ -15,12 +17,14 @@ def main():
 
     content = (
         '<div align="center">\n\n'
-        f'<img src="{svg_url}" width="100%" '
-        f'alt="AT1URI // CONVERGENCE — {total_units} Autonomous Production Units across 3 Engineering Divisions"/>\n\n'
+        f'<a href="{INTERACTIVE_URL}">\n'
+        f'  <img src="{svg_url}" width="100%" '
+        f'alt="AT1URI // CONVERGENCE — {total_units} Autonomous Production Units (Click to open interactive clickable map)"/>\n'
+        '</a>\n\n'
         '</div>\n'
     )
     (root / "README.md").write_text(content, encoding="utf-8")
-    print(f"Generated README.md ({total_units} units, v={version_tag})")
+    print(f"Generated README.md ({total_units} units, v={version_tag}, link={INTERACTIVE_URL})")
 
 
 if __name__ == "__main__":
