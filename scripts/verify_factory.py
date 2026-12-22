@@ -13,7 +13,7 @@ def main():
     readme_text = (root / "README.md").read_text(encoding="utf-8")
 
     units = data["units"]
-    assert len(units) == 33, f"Expected 33 units, got {len(units)}"
+    assert len(units) == 34, f"Expected 34 units, got {len(units)}"
     assert {u["division"] for u in units} == {"A", "B", "C"}
 
     # Parse SVG as strict XML
@@ -35,7 +35,7 @@ def main():
     for rel in ("index.html", "assets/factory/factory.css", "assets/factory/factory.js", ".github/workflows/update-factory.yml"):
         assert (root / rel).exists(), f"Missing {rel}"
 
-    print(f"ALL CHECKS PASSED: 32 units verified, {svg_text.count('<animateMotion')} animateMotion streams, SVG XML valid.")
+    print(f"ALL CHECKS PASSED: {len(units)} units verified, {svg_text.count('<animateMotion')} animateMotion streams, SVG XML valid.")
 
 
 if __name__ == "__main__":
