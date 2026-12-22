@@ -112,6 +112,8 @@ def gh_get(endpoint: str):
             ["gh", "api", endpoint],
             capture_output=True,
             text=True,
+            encoding="utf-8",
+            errors="replace",
             timeout=15,
         )
         if res.returncode == 0 and res.stdout.strip():

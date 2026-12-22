@@ -16,6 +16,10 @@ def main():
     assert len(units) == 34, f"Expected 34 units, got {len(units)}"
     assert {u["division"] for u in units} == {"A", "B", "C"}
 
+    # Ensure metadata collection actually populated primary languages (catches UTF-8 decode issues)
+    multi_count = sum(1 for u in units if u.get("language") == "Multi")
+    assert multi_count < len(units) // 2, f"Too many units missing language metadata ({multi_count}/{len(units)} Multi)"
+
     # Parse SVG as strict XML
     ET.fromstring(svg_text)
 

@@ -484,14 +484,15 @@
 <path d="M 866.0 2022.0 C 882.0 2022.0, 892.0 2022.0, 908.0 2022.0" fill="none" stroke="#e6edf3" stroke-opacity="0.52" stroke-width="1.8" class="flow-fast"/>
 <circle r="3.0" fill="#e6edf3" opacity="0.94"><animateMotion dur="1.50s" begin="-2.40s" repeatCount="indefinite" path="M 866.0 2022.0 C 882.0 2022.0, 892.0 2022.0, 908.0 2022.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#e6edf3" opacity="0.94"><animateMotion dur="2.25s" begin="-4.20s" repeatCount="indefinite" path="M 866.0 2022.0 C 882.0 2022.0, 892.0 2022.0, 908.0 2022.0" rotate="auto"/></rect>
-<text x="42" y="2086" class="mono" font-size="11" fill="#9ba3ae">SOURCE: GITHUB API (AT1URI) • SNAPSHOT: 2026-12-22T15:17:32Z • SOLID GOLD = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>
+<text x="42" y="2086" class="mono" font-size="11" fill="#9ba3ae">SOURCE: GITHUB API (AT1URI) • SNAPSHOT: 2026-12-22T15:23:07Z • SOLID GOLD = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>
 </g>
 <g id="layer-production-units">
 <g id="unit-target-reconciliation-service">
 <rect x="42" y="178" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="178" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
 <rect x="40.5" y="176.5" width="267" height="131" rx="7" fill="none" stroke="#d94848" stroke-width="1.2" class="pulse-fail"/>
 <circle cx="60" cy="200" r="5" fill="#d94848" class="pulse-fail" filter="url(#glow-soft)"/><text x="72" y="205" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">target-reconciliation-..</text>
-<text x="58" y="227" class="sans" font-size="11.5" fill="#9ba3ae">K8s Reliability Control Plane</text><text x="58" y="248" class="mono" font-size="11" font-weight="600" fill="#b87333">Multi</text><text x="292" y="248" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (1)</text>
+<text x="58" y="227" class="sans" font-size="11.5" fill="#9ba3ae">K8s Reliability Control Plane</text><text x="58" y="248" class="mono" font-size="11" font-weight="600" fill="#b87333">Go</text><text x="292" y="248" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (1)</text>
+<text x="292" y="227" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★109</text>
 <path d="M 58.0 284.0 L 134.6 277.0 L 211.1 277.0 L 290.0 284.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 58.0 284.0 L 134.6 277.0 L 211.1 277.0 L 290.0 284.0" fill="none" stroke="#b87333" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#b87333" opacity="0.94"><animateMotion dur="2.56s" begin="-1.07s" repeatCount="indefinite" path="M 58.0 284.0 L 134.6 277.0 L 211.1 277.0 L 290.0 284.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#d94848" opacity="0.94"><animateMotion dur="3.46s" begin="-0.71s" repeatCount="indefinite" path="M 58.0 284.0 L 134.6 277.0 L 211.1 277.0 L 290.0 284.0" rotate="auto"/></rect>
@@ -503,7 +504,8 @@
 <g id="unit-Eks-Slo-Platform">
 <rect x="326" y="186" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="186" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="344" cy="208" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="356" y="213" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Eks-Slo-Platform</text>
-<text x="342" y="235" class="sans" font-size="11.5" fill="#9ba3ae">AWS EKS 3-Tier SLO Platform</text><text x="342" y="256" class="mono" font-size="11" font-weight="600" fill="#b87333">Multi</text><text x="576" y="256" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (2)</text>
+<text x="342" y="235" class="sans" font-size="11.5" fill="#9ba3ae">AWS EKS 3-Tier SLO Platform</text><text x="342" y="256" class="mono" font-size="11" font-weight="600" fill="#b87333">JavaScript</text><text x="576" y="256" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (2)</text>
+<text x="576" y="235" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★51</text>
 <path d="M 342.0 292.0 L 418.6 285.0 L 495.1 285.0 L 574.0 292.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 342.0 292.0 L 418.6 285.0 L 495.1 285.0 L 574.0 292.0" fill="none" stroke="#b87333" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#b87333" opacity="0.94"><animateMotion dur="2.45s" begin="-0.17s" repeatCount="indefinite" path="M 342.0 292.0 L 418.6 285.0 L 495.1 285.0 L 574.0 292.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="3.30s" begin="-1.60s" repeatCount="indefinite" path="M 342.0 292.0 L 418.6 285.0 L 495.1 285.0 L 574.0 292.0" rotate="auto"/></rect>
@@ -515,7 +517,7 @@
 <g id="unit-Privatelink-Serverless-api">
 <rect x="610" y="178" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="178" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="628" cy="200" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="640" y="205" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Privatelink-Serverless..</text>
-<text x="626" y="227" class="sans" font-size="11.5" fill="#9ba3ae">Zero-Egress PrivateLink API</text><text x="626" y="248" class="mono" font-size="11" font-weight="600" fill="#b87333">Multi</text><text x="860" y="248" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
+<text x="626" y="227" class="sans" font-size="11.5" fill="#9ba3ae">Zero-Egress PrivateLink API</text><text x="626" y="248" class="mono" font-size="11" font-weight="600" fill="#b87333">JavaScript</text><text x="860" y="248" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
 <path d="M 626.0 284.0 L 702.6 277.0 L 779.1 277.0 L 858.0 284.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 626.0 284.0 L 702.6 277.0 L 779.1 277.0 L 858.0 284.0" fill="none" stroke="#b87333" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#b87333" opacity="0.94"><animateMotion dur="3.81s" begin="-0.69s" repeatCount="indefinite" path="M 626.0 284.0 L 702.6 277.0 L 779.1 277.0 L 858.0 284.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="5.15s" begin="-0.85s" repeatCount="indefinite" path="M 626.0 284.0 L 702.6 277.0 L 779.1 277.0 L 858.0 284.0" rotate="auto"/></rect>
@@ -527,7 +529,7 @@
 <g id="unit-Terraform-aws-ecs-blue-green">
 <rect x="894" y="186" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="186" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="912" cy="208" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="924" y="213" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Terraform-aws-ecs-blue..</text>
-<text x="910" y="235" class="sans" font-size="11.5" fill="#9ba3ae">ECS Canary Blue/Green IaC</text><text x="910" y="256" class="mono" font-size="11" font-weight="600" fill="#b87333">Multi</text><text x="1144" y="256" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
+<text x="910" y="235" class="sans" font-size="11.5" fill="#9ba3ae">ECS Canary Blue/Green IaC</text><text x="910" y="256" class="mono" font-size="11" font-weight="600" fill="#b87333">HCL</text><text x="1144" y="256" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
 <path d="M 910.0 292.0 L 986.6 285.0 L 1063.1 285.0 L 1142.0 292.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 910.0 292.0 L 986.6 285.0 L 1063.1 285.0 L 1142.0 292.0" fill="none" stroke="#b87333" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#b87333" opacity="0.94"><animateMotion dur="2.69s" begin="-1.34s" repeatCount="indefinite" path="M 910.0 292.0 L 986.6 285.0 L 1063.1 285.0 L 1142.0 292.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="3.63s" begin="-0.50s" repeatCount="indefinite" path="M 910.0 292.0 L 986.6 285.0 L 1063.1 285.0 L 1142.0 292.0" rotate="auto"/></rect>
@@ -539,7 +541,7 @@
 <g id="unit-Terraform-Org-Governance">
 <rect x="42" y="328" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="328" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
 <circle cx="60" cy="350" r="5" fill="#586069" class="pulse-ok" filter="url(#glow-soft)"/><text x="72" y="355" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Terraform-Org-Governance</text>
-<text x="58" y="377" class="sans" font-size="11.5" fill="#9ba3ae">AWS Orgs Governance IaC</text><text x="58" y="398" class="mono" font-size="11" font-weight="600" fill="#b87333">Multi</text><text x="292" y="398" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
+<text x="58" y="377" class="sans" font-size="11.5" fill="#9ba3ae">AWS Orgs Governance IaC</text><text x="58" y="398" class="mono" font-size="11" font-weight="600" fill="#b87333">HCL</text><text x="292" y="398" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
 <path d="M 58.0 434.0 L 134.6 427.0 L 211.1 427.0 L 290.0 434.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 58.0 434.0 L 134.6 427.0 L 211.1 427.0 L 290.0 434.0" fill="none" stroke="#b87333" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#b87333" opacity="0.94"><animateMotion dur="3.63s" begin="-2.16s" repeatCount="indefinite" path="M 58.0 434.0 L 134.6 427.0 L 211.1 427.0 L 290.0 434.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#586069" opacity="0.94"><animateMotion dur="4.90s" begin="-0.58s" repeatCount="indefinite" path="M 58.0 434.0 L 134.6 427.0 L 211.1 427.0 L 290.0 434.0" rotate="auto"/></rect>
@@ -551,7 +553,7 @@
 <g id="unit-Sagemaker-Vision-MLops">
 <rect x="326" y="336" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="336" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="344" cy="358" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="356" y="363" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Sagemaker-Vision-MLops</text>
-<text x="342" y="385" class="sans" font-size="11.5" fill="#9ba3ae">SageMaker Vision MLOps</text><text x="342" y="406" class="mono" font-size="11" font-weight="600" fill="#b87333">Multi</text><text x="576" y="406" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
+<text x="342" y="385" class="sans" font-size="11.5" fill="#9ba3ae">SageMaker Vision MLOps</text><text x="342" y="406" class="mono" font-size="11" font-weight="600" fill="#b87333">HCL</text><text x="576" y="406" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
 <path d="M 342.0 442.0 L 418.6 435.0 L 495.1 435.0 L 574.0 442.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 342.0 442.0 L 418.6 435.0 L 495.1 435.0 L 574.0 442.0" fill="none" stroke="#b87333" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#b87333" opacity="0.94"><animateMotion dur="4.58s" begin="-4.15s" repeatCount="indefinite" path="M 342.0 442.0 L 418.6 435.0 L 495.1 435.0 L 574.0 442.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="6.19s" begin="-0.20s" repeatCount="indefinite" path="M 342.0 442.0 L 418.6 435.0 L 495.1 435.0 L 574.0 442.0" rotate="auto"/></rect>
@@ -564,7 +566,7 @@
 <rect x="610" y="328" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="328" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
 <rect x="608.5" y="326.5" width="267" height="131" rx="7" fill="none" stroke="#d94848" stroke-width="1.2" class="pulse-fail"/>
 <circle cx="628" cy="350" r="5" fill="#d94848" class="pulse-fail" filter="url(#glow-soft)"/><text x="640" y="355" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">RouteKernel</text>
-<text x="626" y="377" class="sans" font-size="11.5" fill="#9ba3ae">Edge Reverse Proxy &amp; TLS</text><text x="626" y="398" class="mono" font-size="11" font-weight="600" fill="#b87333">Multi</text><text x="860" y="398" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (1)</text>
+<text x="626" y="377" class="sans" font-size="11.5" fill="#9ba3ae">Edge Reverse Proxy &amp; TLS</text><text x="626" y="398" class="mono" font-size="11" font-weight="600" fill="#b87333">Python</text><text x="860" y="398" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (1)</text>
 <path d="M 626.0 434.0 L 702.6 427.0 L 779.1 427.0 L 858.0 434.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 626.0 434.0 L 702.6 427.0 L 779.1 427.0 L 858.0 434.0" fill="none" stroke="#b87333" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#b87333" opacity="0.94"><animateMotion dur="2.71s" begin="-0.32s" repeatCount="indefinite" path="M 626.0 434.0 L 702.6 427.0 L 779.1 427.0 L 858.0 434.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#d94848" opacity="0.94"><animateMotion dur="3.66s" begin="-1.20s" repeatCount="indefinite" path="M 626.0 434.0 L 702.6 427.0 L 779.1 427.0 L 858.0 434.0" rotate="auto"/></rect>
@@ -577,7 +579,8 @@
 <rect x="894" y="336" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="336" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
 <rect x="892.5" y="334.5" width="267" height="131" rx="7" fill="none" stroke="#d94848" stroke-width="1.2" class="pulse-fail"/>
 <circle cx="912" cy="358" r="5" fill="#d94848" class="pulse-fail" filter="url(#glow-soft)"/><text x="924" y="363" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">DevPlatform</text>
-<text x="910" y="385" class="sans" font-size="11.5" fill="#9ba3ae">AI-Native Delivery Control Pla</text><text x="910" y="406" class="mono" font-size="11" font-weight="600" fill="#b87333">Multi</text><text x="1144" y="406" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (2)</text>
+<text x="910" y="385" class="sans" font-size="11.5" fill="#9ba3ae">AI-Native Delivery Control Pla</text><text x="910" y="406" class="mono" font-size="11" font-weight="600" fill="#b87333">Go</text><text x="1144" y="406" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (2)</text>
+<text x="1144" y="385" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★2</text>
 <path d="M 910.0 442.0 L 986.6 435.0 L 1063.1 435.0 L 1142.0 442.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 910.0 442.0 L 986.6 435.0 L 1063.1 435.0 L 1142.0 442.0" fill="none" stroke="#b87333" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#b87333" opacity="0.94"><animateMotion dur="2.26s" begin="-0.43s" repeatCount="indefinite" path="M 910.0 442.0 L 986.6 435.0 L 1063.1 435.0 L 1142.0 442.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#d94848" opacity="0.94"><animateMotion dur="3.04s" begin="-1.96s" repeatCount="indefinite" path="M 910.0 442.0 L 986.6 435.0 L 1063.1 435.0 L 1142.0 442.0" rotate="auto"/></rect>
@@ -589,7 +592,8 @@
 <g id="unit-Gitops-OTel-chaos-platform">
 <rect x="326" y="486" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="486" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="344" cy="508" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="356" y="513" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Gitops-OTel-chaos-plat..</text>
-<text x="342" y="535" class="sans" font-size="11.5" fill="#9ba3ae">EKS GitOps &amp; Chaos Platform</text><text x="342" y="556" class="mono" font-size="11" font-weight="600" fill="#b87333">Multi</text><text x="576" y="556" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (2)</text>
+<text x="342" y="535" class="sans" font-size="11.5" fill="#9ba3ae">EKS GitOps &amp; Chaos Platform</text><text x="342" y="556" class="mono" font-size="11" font-weight="600" fill="#b87333">JavaScript</text><text x="576" y="556" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (2)</text>
+<text x="576" y="535" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★1</text>
 <path d="M 342.0 592.0 L 418.6 585.0 L 495.1 585.0 L 574.0 592.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 342.0 592.0 L 418.6 585.0 L 495.1 585.0 L 574.0 592.0" fill="none" stroke="#b87333" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#b87333" opacity="0.94"><animateMotion dur="4.51s" begin="-4.20s" repeatCount="indefinite" path="M 342.0 592.0 L 418.6 585.0 L 495.1 585.0 L 574.0 592.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="6.09s" begin="-0.08s" repeatCount="indefinite" path="M 342.0 592.0 L 418.6 585.0 L 495.1 585.0 L 574.0 592.0" rotate="auto"/></rect>
@@ -601,7 +605,7 @@
 <g id="unit-Azure-Zero-Trust-Aks">
 <rect x="610" y="478" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="478" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="628" cy="500" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="640" y="505" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Azure-Zero-Trust-Aks</text>
-<text x="626" y="527" class="sans" font-size="11.5" fill="#9ba3ae">Zero-Trust Azure AKS Platform</text><text x="626" y="548" class="mono" font-size="11" font-weight="600" fill="#b87333">Multi</text><text x="860" y="548" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (2)</text>
+<text x="626" y="527" class="sans" font-size="11.5" fill="#9ba3ae">Zero-Trust Azure AKS Platform</text><text x="626" y="548" class="mono" font-size="11" font-weight="600" fill="#b87333">Rust</text><text x="860" y="548" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (2)</text>
 <path d="M 626.0 584.0 L 702.6 577.0 L 779.1 577.0 L 858.0 584.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 626.0 584.0 L 702.6 577.0 L 779.1 577.0 L 858.0 584.0" fill="none" stroke="#b87333" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#b87333" opacity="0.94"><animateMotion dur="1.99s" begin="-0.80s" repeatCount="indefinite" path="M 626.0 584.0 L 702.6 577.0 L 779.1 577.0 L 858.0 584.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="2.68s" begin="-0.75s" repeatCount="indefinite" path="M 626.0 584.0 L 702.6 577.0 L 779.1 577.0 L 858.0 584.0" rotate="auto"/></rect>
@@ -613,7 +617,7 @@
 <g id="unit-LLM-Hallucination-Detector">
 <rect x="42" y="732" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="732" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="60" cy="754" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="72" y="759" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">LLM-Hallucination-Dete..</text>
-<text x="58" y="781" class="sans" font-size="11.5" fill="#9ba3ae">Sub-ms Fact Verification</text><text x="58" y="802" class="mono" font-size="11" font-weight="600" fill="#d4a843">Multi</text><text x="292" y="802" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (3)</text>
+<text x="58" y="781" class="sans" font-size="11.5" fill="#9ba3ae">Sub-ms Fact Verification</text><text x="58" y="802" class="mono" font-size="11" font-weight="600" fill="#d4a843">Go</text><text x="292" y="802" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (3)</text>
 <path d="M 58.0 838.0 L 134.6 831.0 L 211.1 831.0 L 290.0 838.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 58.0 838.0 L 134.6 831.0 L 211.1 831.0 L 290.0 838.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#d4a843" opacity="0.94"><animateMotion dur="4.32s" begin="-3.96s" repeatCount="indefinite" path="M 58.0 838.0 L 134.6 831.0 L 211.1 831.0 L 290.0 838.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="5.84s" begin="-3.49s" repeatCount="indefinite" path="M 58.0 838.0 L 134.6 831.0 L 211.1 831.0 L 290.0 838.0" rotate="auto"/></rect>
@@ -625,7 +629,7 @@
 <g id="unit-RAG-Attest">
 <rect x="326" y="740" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="740" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
 <circle cx="344" cy="762" r="5" fill="#586069" class="pulse-ok" filter="url(#glow-soft)"/><text x="356" y="767" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">RAG-Attest</text>
-<text x="342" y="789" class="sans" font-size="11.5" fill="#9ba3ae">Zig Edge RAG Attestation</text><text x="342" y="810" class="mono" font-size="11" font-weight="600" fill="#d4a843">Multi</text><text x="576" y="810" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
+<text x="342" y="789" class="sans" font-size="11.5" fill="#9ba3ae">Zig Edge RAG Attestation</text><text x="342" y="810" class="mono" font-size="11" font-weight="600" fill="#d4a843">TypeScript</text><text x="576" y="810" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
 <path d="M 342.0 846.0 L 418.6 839.0 L 495.1 839.0 L 574.0 846.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 342.0 846.0 L 418.6 839.0 L 495.1 839.0 L 574.0 846.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#d4a843" opacity="0.94"><animateMotion dur="5.24s" begin="-4.76s" repeatCount="indefinite" path="M 342.0 846.0 L 418.6 839.0 L 495.1 839.0 L 574.0 846.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#586069" opacity="0.94"><animateMotion dur="7.07s" begin="-1.69s" repeatCount="indefinite" path="M 342.0 846.0 L 418.6 839.0 L 495.1 839.0 L 574.0 846.0" rotate="auto"/></rect>
@@ -637,7 +641,7 @@
 <g id="unit-mcp-authz-proxy">
 <rect x="610" y="732" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="732" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="628" cy="754" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="640" y="759" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">mcp-authz-proxy</text>
-<text x="626" y="781" class="sans" font-size="11.5" fill="#9ba3ae">MCP Zero-Trust Authz Proxy</text><text x="626" y="802" class="mono" font-size="11" font-weight="600" fill="#d4a843">Multi</text><text x="860" y="802" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (3)</text>
+<text x="626" y="781" class="sans" font-size="11.5" fill="#9ba3ae">MCP Zero-Trust Authz Proxy</text><text x="626" y="802" class="mono" font-size="11" font-weight="600" fill="#d4a843">Go</text><text x="860" y="802" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (3)</text>
 <path d="M 626.0 838.0 L 702.6 831.0 L 779.1 831.0 L 858.0 838.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 626.0 838.0 L 702.6 831.0 L 779.1 831.0 L 858.0 838.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#d4a843" opacity="0.94"><animateMotion dur="5.77s" begin="-3.17s" repeatCount="indefinite" path="M 626.0 838.0 L 702.6 831.0 L 779.1 831.0 L 858.0 838.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="7.79s" begin="-1.82s" repeatCount="indefinite" path="M 626.0 838.0 L 702.6 831.0 L 779.1 831.0 L 858.0 838.0" rotate="auto"/></rect>
@@ -649,7 +653,8 @@
 <g id="unit-Eval-Boundary-Controller">
 <rect x="894" y="740" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="740" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="912" cy="762" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="924" y="767" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Eval-Boundary-Controller</text>
-<text x="910" y="789" class="sans" font-size="11.5" fill="#9ba3ae">Rust Blast-Radius Eval Gate</text><text x="910" y="810" class="mono" font-size="11" font-weight="600" fill="#d4a843">Multi</text><text x="1144" y="810" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
+<text x="910" y="789" class="sans" font-size="11.5" fill="#9ba3ae">Rust Blast-Radius Eval Gate</text><text x="910" y="810" class="mono" font-size="11" font-weight="600" fill="#d4a843">Rust</text><text x="1144" y="810" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
+<text x="1144" y="789" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★1</text>
 <path d="M 910.0 846.0 L 986.6 839.0 L 1063.1 839.0 L 1142.0 846.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 910.0 846.0 L 986.6 839.0 L 1063.1 839.0 L 1142.0 846.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#d4a843" opacity="0.94"><animateMotion dur="4.61s" begin="-0.98s" repeatCount="indefinite" path="M 910.0 846.0 L 986.6 839.0 L 1063.1 839.0 L 1142.0 846.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="6.22s" begin="-0.06s" repeatCount="indefinite" path="M 910.0 846.0 L 986.6 839.0 L 1063.1 839.0 L 1142.0 846.0" rotate="auto"/></rect>
@@ -661,7 +666,7 @@
 <g id="unit-Model-Lens">
 <rect x="42" y="882" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="882" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="60" cy="904" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="72" y="909" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Model-Lens</text>
-<text x="58" y="931" class="sans" font-size="11.5" fill="#9ba3ae">LLM &amp; Agent Observability</text><text x="58" y="952" class="mono" font-size="11" font-weight="600" fill="#d4a843">Multi</text><text x="292" y="952" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
+<text x="58" y="931" class="sans" font-size="11.5" fill="#9ba3ae">LLM &amp; Agent Observability</text><text x="58" y="952" class="mono" font-size="11" font-weight="600" fill="#d4a843">TypeScript</text><text x="292" y="952" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
 <path d="M 58.0 988.0 L 134.6 981.0 L 211.1 981.0 L 290.0 988.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 58.0 988.0 L 134.6 981.0 L 211.1 981.0 L 290.0 988.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#d4a843" opacity="0.94"><animateMotion dur="4.78s" begin="-1.80s" repeatCount="indefinite" path="M 58.0 988.0 L 134.6 981.0 L 211.1 981.0 L 290.0 988.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="6.45s" begin="-1.84s" repeatCount="indefinite" path="M 58.0 988.0 L 134.6 981.0 L 211.1 981.0 L 290.0 988.0" rotate="auto"/></rect>
@@ -673,7 +678,7 @@
 <g id="unit-PromptTestKit">
 <rect x="894" y="890" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="890" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="912" cy="912" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="924" y="917" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">PromptTestKit</text>
-<text x="910" y="939" class="sans" font-size="11.5" fill="#9ba3ae">Prompt Regression Gates</text><text x="910" y="960" class="mono" font-size="11" font-weight="600" fill="#d4a843">Multi</text><text x="1144" y="960" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
+<text x="910" y="939" class="sans" font-size="11.5" fill="#9ba3ae">Prompt Regression Gates</text><text x="910" y="960" class="mono" font-size="11" font-weight="600" fill="#d4a843">Python</text><text x="1144" y="960" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
 <path d="M 910.0 996.0 L 986.6 989.0 L 1063.1 989.0 L 1142.0 996.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 910.0 996.0 L 986.6 989.0 L 1063.1 989.0 L 1142.0 996.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#d4a843" opacity="0.94"><animateMotion dur="3.20s" begin="-2.02s" repeatCount="indefinite" path="M 910.0 996.0 L 986.6 989.0 L 1063.1 989.0 L 1142.0 996.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="4.33s" begin="-0.41s" repeatCount="indefinite" path="M 910.0 996.0 L 986.6 989.0 L 1063.1 989.0 L 1142.0 996.0" rotate="auto"/></rect>
@@ -685,7 +690,8 @@
 <g id="unit-EvalCore">
 <rect x="42" y="1032" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="1032" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="60" cy="1054" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="72" y="1059" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">EvalCore</text>
-<text x="58" y="1081" class="sans" font-size="11.5" fill="#9ba3ae">LLM Quality Engineering</text><text x="58" y="1102" class="mono" font-size="11" font-weight="600" fill="#d4a843">Multi</text><text x="292" y="1102" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (8)</text>
+<text x="58" y="1081" class="sans" font-size="11.5" fill="#9ba3ae">LLM Quality Engineering</text><text x="58" y="1102" class="mono" font-size="11" font-weight="600" fill="#d4a843">Python</text><text x="292" y="1102" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (8)</text>
+<text x="292" y="1081" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★2</text>
 <path d="M 58.0 1138.0 L 134.6 1131.0 L 211.1 1131.0 L 290.0 1138.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 58.0 1138.0 L 134.6 1131.0 L 211.1 1131.0 L 290.0 1138.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#d4a843" opacity="0.94"><animateMotion dur="4.22s" begin="-0.34s" repeatCount="indefinite" path="M 58.0 1138.0 L 134.6 1131.0 L 211.1 1131.0 L 290.0 1138.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="5.70s" begin="-3.51s" repeatCount="indefinite" path="M 58.0 1138.0 L 134.6 1131.0 L 211.1 1131.0 L 290.0 1138.0" rotate="auto"/></rect>
@@ -697,7 +703,7 @@
 <g id="unit-Agentcore-Architecture-Harness">
 <rect x="326" y="1040" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="1040" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
 <circle cx="344" cy="1062" r="5" fill="#586069" class="pulse-ok" filter="url(#glow-soft)"/><text x="356" y="1067" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Agentcore-Architecture..</text>
-<text x="342" y="1089" class="sans" font-size="11.5" fill="#9ba3ae">Bedrock AgentCore Architect</text><text x="342" y="1110" class="mono" font-size="11" font-weight="600" fill="#d4a843">Multi</text><text x="576" y="1110" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
+<text x="342" y="1089" class="sans" font-size="11.5" fill="#9ba3ae">Bedrock AgentCore Architect</text><text x="342" y="1110" class="mono" font-size="11" font-weight="600" fill="#d4a843">TypeScript</text><text x="576" y="1110" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
 <path d="M 342.0 1146.0 L 418.6 1139.0 L 495.1 1139.0 L 574.0 1146.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 342.0 1146.0 L 418.6 1139.0 L 495.1 1139.0 L 574.0 1146.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#d4a843" opacity="0.94"><animateMotion dur="5.28s" begin="-1.31s" repeatCount="indefinite" path="M 342.0 1146.0 L 418.6 1139.0 L 495.1 1139.0 L 574.0 1146.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#586069" opacity="0.94"><animateMotion dur="7.13s" begin="-0.80s" repeatCount="indefinite" path="M 342.0 1146.0 L 418.6 1139.0 L 495.1 1139.0 L 574.0 1146.0" rotate="auto"/></rect>
@@ -709,7 +715,7 @@
 <g id="unit-DiffMind">
 <rect x="610" y="1032" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="1032" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="628" cy="1054" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="640" y="1059" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">DiffMind</text>
-<text x="626" y="1081" class="sans" font-size="11.5" fill="#9ba3ae">AI PR Intelligence &amp; Review</text><text x="626" y="1102" class="mono" font-size="11" font-weight="600" fill="#d4a843">Multi • v0.0.1</text><text x="860" y="1102" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (11)</text>
+<text x="626" y="1081" class="sans" font-size="11.5" fill="#9ba3ae">AI PR Intelligence &amp; Review</text><text x="626" y="1102" class="mono" font-size="11" font-weight="600" fill="#d4a843">Python • v0.0.1</text><text x="860" y="1102" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (11)</text>
 <path d="M 626.0 1138.0 L 702.6 1131.0 L 779.1 1131.0 L 858.0 1138.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 626.0 1138.0 L 702.6 1131.0 L 779.1 1131.0 L 858.0 1138.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#d4a843" opacity="0.94"><animateMotion dur="2.52s" begin="-1.60s" repeatCount="indefinite" path="M 626.0 1138.0 L 702.6 1131.0 L 779.1 1131.0 L 858.0 1138.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="3.40s" begin="-0.49s" repeatCount="indefinite" path="M 626.0 1138.0 L 702.6 1131.0 L 779.1 1131.0 L 858.0 1138.0" rotate="auto"/></rect>
@@ -722,7 +728,7 @@
 <rect x="894" y="1040" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="1040" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
 <rect x="892.5" y="1038.5" width="267" height="131" rx="7" fill="none" stroke="#d94848" stroke-width="1.2" class="pulse-fail"/>
 <circle cx="912" cy="1062" r="5" fill="#d94848" class="pulse-fail" filter="url(#glow-soft)"/><text x="924" y="1067" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Runloop</text>
-<text x="910" y="1089" class="sans" font-size="11.5" fill="#9ba3ae">Autonomous SWE Workflows</text><text x="910" y="1110" class="mono" font-size="11" font-weight="600" fill="#d4a843">Multi</text><text x="1144" y="1110" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (1)</text>
+<text x="910" y="1089" class="sans" font-size="11.5" fill="#9ba3ae">Autonomous SWE Workflows</text><text x="910" y="1110" class="mono" font-size="11" font-weight="600" fill="#d4a843">Python</text><text x="1144" y="1110" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (1)</text>
 <path d="M 910.0 1146.0 L 986.6 1139.0 L 1063.1 1139.0 L 1142.0 1146.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 910.0 1146.0 L 986.6 1139.0 L 1063.1 1139.0 L 1142.0 1146.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#d4a843" opacity="0.94"><animateMotion dur="3.56s" begin="-1.45s" repeatCount="indefinite" path="M 910.0 1146.0 L 986.6 1139.0 L 1063.1 1139.0 L 1142.0 1146.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#d94848" opacity="0.94"><animateMotion dur="4.80s" begin="-0.59s" repeatCount="indefinite" path="M 910.0 1146.0 L 986.6 1139.0 L 1063.1 1139.0 L 1142.0 1146.0" rotate="auto"/></rect>
@@ -734,7 +740,7 @@
 <g id="unit-Mcp-Server-Atlas">
 <rect x="42" y="1182" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="1182" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="60" cy="1204" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="72" y="1209" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Mcp-Server-Atlas</text>
-<text x="58" y="1231" class="sans" font-size="11.5" fill="#9ba3ae">591-Server MCP Directory</text><text x="58" y="1252" class="mono" font-size="11" font-weight="600" fill="#d4a843">Multi</text><text x="292" y="1252" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (10)</text>
+<text x="58" y="1231" class="sans" font-size="11.5" fill="#9ba3ae">591-Server MCP Directory</text><text x="58" y="1252" class="mono" font-size="11" font-weight="600" fill="#d4a843">Python</text><text x="292" y="1252" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (10)</text>
 <path d="M 58.0 1288.0 L 134.6 1281.0 L 211.1 1281.0 L 290.0 1288.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 58.0 1288.0 L 134.6 1281.0 L 211.1 1281.0 L 290.0 1288.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#d4a843" opacity="0.94"><animateMotion dur="1.79s" begin="-0.68s" repeatCount="indefinite" path="M 58.0 1288.0 L 134.6 1281.0 L 211.1 1281.0 L 290.0 1288.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="2.41s" begin="-0.85s" repeatCount="indefinite" path="M 58.0 1288.0 L 134.6 1281.0 L 211.1 1281.0 L 290.0 1288.0" rotate="auto"/></rect>
@@ -747,7 +753,7 @@
 <rect x="326" y="1190" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="1190" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
 <rect x="324.5" y="1188.5" width="267" height="131" rx="7" fill="none" stroke="#d94848" stroke-width="1.2" class="pulse-fail"/>
 <circle cx="344" cy="1212" r="5" fill="#d94848" class="pulse-fail" filter="url(#glow-soft)"/><text x="356" y="1217" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Token-Tariff</text>
-<text x="342" y="1239" class="sans" font-size="11.5" fill="#9ba3ae">Claude Token Spend Auditor</text><text x="342" y="1260" class="mono" font-size="11" font-weight="600" fill="#d4a843">Multi</text><text x="576" y="1260" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (5)</text>
+<text x="342" y="1239" class="sans" font-size="11.5" fill="#9ba3ae">Claude Token Spend Auditor</text><text x="342" y="1260" class="mono" font-size="11" font-weight="600" fill="#d4a843">Python</text><text x="576" y="1260" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (5)</text>
 <path d="M 342.0 1296.0 L 418.6 1289.0 L 495.1 1289.0 L 574.0 1296.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 342.0 1296.0 L 418.6 1289.0 L 495.1 1289.0 L 574.0 1296.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#d4a843" opacity="0.94"><animateMotion dur="1.99s" begin="-0.11s" repeatCount="indefinite" path="M 342.0 1296.0 L 418.6 1289.0 L 495.1 1289.0 L 574.0 1296.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#d94848" opacity="0.94"><animateMotion dur="2.69s" begin="-0.96s" repeatCount="indefinite" path="M 342.0 1296.0 L 418.6 1289.0 L 495.1 1289.0 L 574.0 1296.0" rotate="auto"/></rect>
@@ -759,7 +765,8 @@
 <g id="unit-Aevora">
 <rect x="610" y="1182" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="1182" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="628" cy="1204" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="640" y="1209" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Aevora</text>
-<text x="626" y="1231" class="sans" font-size="11.5" fill="#9ba3ae">Autonomous Web Action Agent</text><text x="626" y="1252" class="mono" font-size="11" font-weight="600" fill="#d4a843">Multi</text><text x="860" y="1252" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (9)</text>
+<text x="626" y="1231" class="sans" font-size="11.5" fill="#9ba3ae">Autonomous Web Action Agent</text><text x="626" y="1252" class="mono" font-size="11" font-weight="600" fill="#d4a843">Python</text><text x="860" y="1252" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (9)</text>
+<text x="860" y="1231" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★2</text>
 <path d="M 626.0 1288.0 L 702.6 1281.0 L 779.1 1281.0 L 858.0 1288.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 626.0 1288.0 L 702.6 1281.0 L 779.1 1281.0 L 858.0 1288.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#d4a843" opacity="0.94"><animateMotion dur="3.02s" begin="-1.32s" repeatCount="indefinite" path="M 626.0 1288.0 L 702.6 1281.0 L 779.1 1281.0 L 858.0 1288.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="4.07s" begin="-0.13s" repeatCount="indefinite" path="M 626.0 1288.0 L 702.6 1281.0 L 779.1 1281.0 L 858.0 1288.0" rotate="auto"/></rect>
@@ -771,7 +778,8 @@
 <g id="unit-GraphForge">
 <rect x="894" y="1190" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="1190" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
 <circle cx="912" cy="1212" r="5" fill="#586069" class="pulse-ok" filter="url(#glow-soft)"/><text x="924" y="1217" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">GraphForge</text>
-<text x="910" y="1239" class="sans" font-size="11.5" fill="#9ba3ae">Stateful Agent Playground</text><text x="910" y="1260" class="mono" font-size="11" font-weight="600" fill="#d4a843">Multi</text><text x="1144" y="1260" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
+<text x="910" y="1239" class="sans" font-size="11.5" fill="#9ba3ae">Stateful Agent Playground</text><text x="910" y="1260" class="mono" font-size="11" font-weight="600" fill="#d4a843">Jupyter Notebook</text><text x="1144" y="1260" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
+<text x="1144" y="1239" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★2</text>
 <path d="M 910.0 1296.0 L 986.6 1289.0 L 1063.1 1289.0 L 1142.0 1296.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 910.0 1296.0 L 986.6 1289.0 L 1063.1 1289.0 L 1142.0 1296.0" fill="none" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#d4a843" opacity="0.94"><animateMotion dur="3.58s" begin="-2.24s" repeatCount="indefinite" path="M 910.0 1296.0 L 986.6 1289.0 L 1063.1 1289.0 L 1142.0 1296.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#586069" opacity="0.94"><animateMotion dur="4.83s" begin="-1.29s" repeatCount="indefinite" path="M 910.0 1296.0 L 986.6 1289.0 L 1063.1 1289.0 L 1142.0 1296.0" rotate="auto"/></rect>
@@ -784,7 +792,8 @@
 <rect x="42" y="1436" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="1436" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
 <rect x="40.5" y="1434.5" width="267" height="131" rx="7" fill="none" stroke="#d94848" stroke-width="1.2" class="pulse-fail"/>
 <circle cx="60" cy="1458" r="5" fill="#d94848" class="pulse-fail" filter="url(#glow-soft)"/><text x="72" y="1463" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Oriel</text>
-<text x="58" y="1485" class="sans" font-size="11.5" fill="#9ba3ae">Rust Semantic Search Engine</text><text x="58" y="1506" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Multi</text><text x="292" y="1506" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (0)</text>
+<text x="58" y="1485" class="sans" font-size="11.5" fill="#9ba3ae">Rust Semantic Search Engine</text><text x="58" y="1506" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Rust</text><text x="292" y="1506" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (0)</text>
+<text x="292" y="1485" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★2</text>
 <path d="M 58.0 1542.0 L 134.6 1535.0 L 211.1 1535.0 L 290.0 1542.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 58.0 1542.0 L 134.6 1535.0 L 211.1 1535.0 L 290.0 1542.0" fill="none" stroke="#e6edf3" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#e6edf3" opacity="0.94"><animateMotion dur="2.18s" begin="-0.00s" repeatCount="indefinite" path="M 58.0 1542.0 L 134.6 1535.0 L 211.1 1535.0 L 290.0 1542.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#d94848" opacity="0.94"><animateMotion dur="2.95s" begin="-0.72s" repeatCount="indefinite" path="M 58.0 1542.0 L 134.6 1535.0 L 211.1 1535.0 L 290.0 1542.0" rotate="auto"/></rect>
@@ -796,7 +805,7 @@
 <g id="unit-CoreMach9">
 <rect x="326" y="1444" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="1444" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
 <circle cx="344" cy="1466" r="5" fill="#586069" class="pulse-ok" filter="url(#glow-soft)"/><text x="356" y="1471" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">CoreMach9</text>
-<text x="342" y="1493" class="sans" font-size="11.5" fill="#9ba3ae">C++ Drogon HTTP Perf Lab</text><text x="342" y="1514" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Multi</text><text x="576" y="1514" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
+<text x="342" y="1493" class="sans" font-size="11.5" fill="#9ba3ae">C++ Drogon HTTP Perf Lab</text><text x="342" y="1514" class="mono" font-size="11" font-weight="600" fill="#e6edf3">C++</text><text x="576" y="1514" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
 <path d="M 342.0 1550.0 L 418.6 1543.0 L 495.1 1543.0 L 574.0 1550.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 342.0 1550.0 L 418.6 1543.0 L 495.1 1543.0 L 574.0 1550.0" fill="none" stroke="#e6edf3" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#e6edf3" opacity="0.94"><animateMotion dur="5.03s" begin="-3.85s" repeatCount="indefinite" path="M 342.0 1550.0 L 418.6 1543.0 L 495.1 1543.0 L 574.0 1550.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#586069" opacity="0.94"><animateMotion dur="6.79s" begin="-0.08s" repeatCount="indefinite" path="M 342.0 1550.0 L 418.6 1543.0 L 495.1 1543.0 L 574.0 1550.0" rotate="auto"/></rect>
@@ -808,7 +817,7 @@
 <g id="unit-LoadMach9">
 <rect x="610" y="1436" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="1436" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
 <circle cx="628" cy="1458" r="5" fill="#586069" class="pulse-ok" filter="url(#glow-soft)"/><text x="640" y="1463" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">LoadMach9</text>
-<text x="626" y="1485" class="sans" font-size="11.5" fill="#9ba3ae">Node.js Load Benchmark Lab</text><text x="626" y="1506" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Multi</text><text x="860" y="1506" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
+<text x="626" y="1485" class="sans" font-size="11.5" fill="#9ba3ae">Node.js Load Benchmark Lab</text><text x="626" y="1506" class="mono" font-size="11" font-weight="600" fill="#e6edf3">JavaScript</text><text x="860" y="1506" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
 <path d="M 626.0 1542.0 L 702.6 1535.0 L 779.1 1535.0 L 858.0 1542.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 626.0 1542.0 L 702.6 1535.0 L 779.1 1535.0 L 858.0 1542.0" fill="none" stroke="#e6edf3" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#e6edf3" opacity="0.94"><animateMotion dur="5.20s" begin="-0.30s" repeatCount="indefinite" path="M 626.0 1542.0 L 702.6 1535.0 L 779.1 1535.0 L 858.0 1542.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#586069" opacity="0.94"><animateMotion dur="7.02s" begin="-2.86s" repeatCount="indefinite" path="M 626.0 1542.0 L 702.6 1535.0 L 779.1 1535.0 L 858.0 1542.0" rotate="auto"/></rect>
@@ -820,7 +829,7 @@
 <g id="unit-FrameworkFaceoff">
 <rect x="894" y="1444" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="1444" width="4.5" height="128" rx="2" fill="#9ba3ae" opacity="0.9"/>
 <circle cx="912" cy="1466" r="5" fill="#9ba3ae" class="pulse-ok" filter="url(#glow-soft)"/><text x="924" y="1471" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">FrameworkFaceoff</text>
-<text x="910" y="1493" class="sans" font-size="11.5" fill="#9ba3ae">Cross-Framework Benchmark</text><text x="910" y="1514" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Multi</text><text x="1144" y="1514" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#9ba3ae">CI:IDLE (6)</text>
+<text x="910" y="1493" class="sans" font-size="11.5" fill="#9ba3ae">Cross-Framework Benchmark</text><text x="910" y="1514" class="mono" font-size="11" font-weight="600" fill="#e6edf3">C#</text><text x="1144" y="1514" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#9ba3ae">CI:IDLE (6)</text>
 <path d="M 910.0 1550.0 L 986.6 1543.0 L 1063.1 1543.0 L 1142.0 1550.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 910.0 1550.0 L 986.6 1543.0 L 1063.1 1543.0 L 1142.0 1550.0" fill="none" stroke="#e6edf3" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#e6edf3" opacity="0.94"><animateMotion dur="3.60s" begin="-2.11s" repeatCount="indefinite" path="M 910.0 1550.0 L 986.6 1543.0 L 1063.1 1543.0 L 1142.0 1550.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#9ba3ae" opacity="0.94"><animateMotion dur="4.86s" begin="-1.07s" repeatCount="indefinite" path="M 910.0 1550.0 L 986.6 1543.0 L 1063.1 1543.0 L 1142.0 1550.0" rotate="auto"/></rect>
@@ -833,7 +842,7 @@
 <rect x="42" y="1586" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="42" y="1586" width="4.5" height="128" rx="2" fill="#d94848" opacity="0.9"/>
 <rect x="40.5" y="1584.5" width="267" height="131" rx="7" fill="none" stroke="#d94848" stroke-width="1.2" class="pulse-fail"/>
 <circle cx="60" cy="1608" r="5" fill="#d94848" class="pulse-fail" filter="url(#glow-soft)"/><text x="72" y="1613" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Synoptic</text>
-<text x="58" y="1635" class="sans" font-size="11.5" fill="#9ba3ae">Geospatial Intelligence</text><text x="58" y="1656" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Multi</text><text x="292" y="1656" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (1)</text>
+<text x="58" y="1635" class="sans" font-size="11.5" fill="#9ba3ae">Geospatial Intelligence</text><text x="58" y="1656" class="mono" font-size="11" font-weight="600" fill="#e6edf3">JavaScript</text><text x="292" y="1656" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d94848">CI:FAIL (1)</text>
 <path d="M 58.0 1692.0 L 134.6 1685.0 L 211.1 1685.0 L 290.0 1692.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 58.0 1692.0 L 134.6 1685.0 L 211.1 1685.0 L 290.0 1692.0" fill="none" stroke="#e6edf3" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#e6edf3" opacity="0.94"><animateMotion dur="5.52s" begin="-0.91s" repeatCount="indefinite" path="M 58.0 1692.0 L 134.6 1685.0 L 211.1 1685.0 L 290.0 1692.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#d94848" opacity="0.94"><animateMotion dur="7.45s" begin="-0.14s" repeatCount="indefinite" path="M 58.0 1692.0 L 134.6 1685.0 L 211.1 1685.0 L 290.0 1692.0" rotate="auto"/></rect>
@@ -845,7 +854,7 @@
 <g id="unit-Orbiscope">
 <rect x="326" y="1594" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="1594" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
 <circle cx="344" cy="1616" r="5" fill="#586069" class="pulse-ok" filter="url(#glow-soft)"/><text x="356" y="1621" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">Orbiscope</text>
-<text x="342" y="1643" class="sans" font-size="11.5" fill="#9ba3ae">Terrain Image Geolocation</text><text x="342" y="1664" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Multi</text><text x="576" y="1664" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
+<text x="342" y="1643" class="sans" font-size="11.5" fill="#9ba3ae">Terrain Image Geolocation</text><text x="342" y="1664" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Python</text><text x="576" y="1664" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
 <path d="M 342.0 1700.0 L 418.6 1693.0 L 495.1 1693.0 L 574.0 1700.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 342.0 1700.0 L 418.6 1693.0 L 495.1 1693.0 L 574.0 1700.0" fill="none" stroke="#e6edf3" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#e6edf3" opacity="0.94"><animateMotion dur="5.02s" begin="-4.33s" repeatCount="indefinite" path="M 342.0 1700.0 L 418.6 1693.0 L 495.1 1693.0 L 574.0 1700.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#586069" opacity="0.94"><animateMotion dur="6.78s" begin="-4.86s" repeatCount="indefinite" path="M 342.0 1700.0 L 418.6 1693.0 L 495.1 1693.0 L 574.0 1700.0" rotate="auto"/></rect>
@@ -857,7 +866,7 @@
 <g id="unit-EDWIN">
 <rect x="610" y="1586" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="1586" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="628" cy="1608" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="640" y="1613" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">EDWIN</text>
-<text x="626" y="1635" class="sans" font-size="11.5" fill="#9ba3ae">Vision &amp; Swarm OSINT</text><text x="626" y="1656" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Multi</text><text x="860" y="1656" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (4)</text>
+<text x="626" y="1635" class="sans" font-size="11.5" fill="#9ba3ae">Vision &amp; Swarm OSINT</text><text x="626" y="1656" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Python</text><text x="860" y="1656" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (4)</text>
 <path d="M 626.0 1692.0 L 702.6 1685.0 L 779.1 1685.0 L 858.0 1692.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 626.0 1692.0 L 702.6 1685.0 L 779.1 1685.0 L 858.0 1692.0" fill="none" stroke="#e6edf3" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#e6edf3" opacity="0.94"><animateMotion dur="5.39s" begin="-1.10s" repeatCount="indefinite" path="M 626.0 1692.0 L 702.6 1685.0 L 779.1 1685.0 L 858.0 1692.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="7.28s" begin="-2.70s" repeatCount="indefinite" path="M 626.0 1692.0 L 702.6 1685.0 L 779.1 1685.0 L 858.0 1692.0" rotate="auto"/></rect>
@@ -869,7 +878,7 @@
 <g id="unit-BackSeat">
 <rect x="894" y="1594" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="894" y="1594" width="4.5" height="128" rx="2" fill="#d29922" opacity="0.9"/>
 <circle cx="912" cy="1616" r="5" fill="#d29922" class="pulse-warn" filter="url(#glow-soft)"/><text x="924" y="1621" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">BackSeat</text>
-<text x="910" y="1643" class="sans" font-size="11.5" fill="#9ba3ae">ADAS Perception &amp; Control</text><text x="910" y="1664" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Multi</text><text x="1144" y="1664" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d29922">CI:WARN (6)</text>
+<text x="910" y="1643" class="sans" font-size="11.5" fill="#9ba3ae">ADAS Perception &amp; Control</text><text x="910" y="1664" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Python</text><text x="1144" y="1664" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#d29922">CI:WARN (6)</text>
 <path d="M 910.0 1700.0 L 986.6 1693.0 L 1063.1 1693.0 L 1142.0 1700.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 910.0 1700.0 L 986.6 1693.0 L 1063.1 1693.0 L 1142.0 1700.0" fill="none" stroke="#e6edf3" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#e6edf3" opacity="0.94"><animateMotion dur="5.78s" begin="-4.78s" repeatCount="indefinite" path="M 910.0 1700.0 L 986.6 1693.0 L 1063.1 1693.0 L 1142.0 1700.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#d29922" opacity="0.94"><animateMotion dur="7.80s" begin="-1.46s" repeatCount="indefinite" path="M 910.0 1700.0 L 986.6 1693.0 L 1063.1 1693.0 L 1142.0 1700.0" rotate="auto"/></rect>
@@ -881,7 +890,8 @@
 <g id="unit-NeuroMirror">
 <rect x="326" y="1744" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="326" y="1744" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.9"/>
 <circle cx="344" cy="1766" r="5" fill="#3fb950" class="pulse-ok" filter="url(#glow-soft)"/><text x="356" y="1771" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">NeuroMirror</text>
-<text x="342" y="1793" class="sans" font-size="11.5" fill="#9ba3ae">WebGL 60FPS Neural X-Ray</text><text x="342" y="1814" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Multi</text><text x="576" y="1814" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
+<text x="342" y="1793" class="sans" font-size="11.5" fill="#9ba3ae">WebGL 60FPS Neural X-Ray</text><text x="342" y="1814" class="mono" font-size="11" font-weight="600" fill="#e6edf3">HTML</text><text x="576" y="1814" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#3fb950">CI:PASS (1)</text>
+<text x="576" y="1793" text-anchor="end" class="mono" font-size="10.5" fill="#d4a843">★59</text>
 <path d="M 342.0 1850.0 L 418.6 1843.0 L 495.1 1843.0 L 574.0 1850.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 342.0 1850.0 L 418.6 1843.0 L 495.1 1843.0 L 574.0 1850.0" fill="none" stroke="#e6edf3" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#e6edf3" opacity="0.94"><animateMotion dur="5.48s" begin="-2.98s" repeatCount="indefinite" path="M 342.0 1850.0 L 418.6 1843.0 L 495.1 1843.0 L 574.0 1850.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.94"><animateMotion dur="7.39s" begin="-4.61s" repeatCount="indefinite" path="M 342.0 1850.0 L 418.6 1843.0 L 495.1 1843.0 L 574.0 1850.0" rotate="auto"/></rect>
@@ -893,7 +903,7 @@
 <g id="unit-SnapVanish">
 <rect x="610" y="1736" width="264" height="128" rx="6" fill="#111722" stroke="#243042" stroke-width="1.4"/><rect x="610" y="1736" width="4.5" height="128" rx="2" fill="#586069" opacity="0.9"/>
 <circle cx="628" cy="1758" r="5" fill="#586069" class="pulse-ok" filter="url(#glow-soft)"/><text x="640" y="1763" class="mono" font-size="13.5" font-weight="700" fill="#e6edf3">SnapVanish</text>
-<text x="626" y="1785" class="sans" font-size="11.5" fill="#9ba3ae">Gesture Webcam CV Effects</text><text x="626" y="1806" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Multi</text><text x="860" y="1806" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
+<text x="626" y="1785" class="sans" font-size="11.5" fill="#9ba3ae">Gesture Webcam CV Effects</text><text x="626" y="1806" class="mono" font-size="11" font-weight="600" fill="#e6edf3">Python</text><text x="860" y="1806" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#586069">NO-CI</text>
 <path d="M 626.0 1842.0 L 702.6 1835.0 L 779.1 1835.0 L 858.0 1842.0" fill="none" stroke="#1e293b" stroke-width="2.6"/><path d="M 626.0 1842.0 L 702.6 1835.0 L 779.1 1835.0 L 858.0 1842.0" fill="none" stroke="#e6edf3" stroke-opacity="0.55" stroke-width="1.3"/>
 <circle r="2.7" fill="#e6edf3" opacity="0.94"><animateMotion dur="2.82s" begin="-1.48s" repeatCount="indefinite" path="M 626.0 1842.0 L 702.6 1835.0 L 779.1 1835.0 L 858.0 1842.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#586069" opacity="0.94"><animateMotion dur="3.80s" begin="-0.41s" repeatCount="indefinite" path="M 626.0 1842.0 L 702.6 1835.0 L 779.1 1835.0 L 858.0 1842.0" rotate="auto"/></rect>
