@@ -25,6 +25,7 @@ INVENTORY = [
     ("A", "DevPlatform", "AI-Native Delivery Control Plane"),
     ("A", "Gitops-OTel-chaos-platform", "EKS GitOps & Chaos Platform"),
     ("A", "Azure-Zero-Trust-Aks", "Zero-Trust Azure AKS Platform"),
+    ("A", "immutable-edge-to-rds", "Zero-SSH AWS 3-Tier Go/RDS"),
     # Division B — Intelligence Laboratory (AI Engineering, LLM Evaluation, Agents & MCP)
     ("B", "LLM-Hallucination-Detector", "Sub-ms Fact Verification"),
     ("B", "RAG-Attest", "Zig Edge RAG Attestation"),
@@ -62,6 +63,9 @@ ARCHITECTURAL_LINKS = [
     ("Azure-Zero-Trust-Aks", "Eks-Slo-Platform", "multi-cloud-k8s"),
     ("Azure-Zero-Trust-Aks", "Gitops-OTel-chaos-platform", "kyverno-cosign"),
     ("Azure-Zero-Trust-Aks", "target-reconciliation-service", "zero-trust-k8s"),
+    ("immutable-edge-to-rds", "Privatelink-Serverless-api", "aws-zero-trust"),
+    ("immutable-edge-to-rds", "Terraform-aws-ecs-blue-green", "immutable-deploy"),
+    ("Terraform-Org-Governance", "immutable-edge-to-rds", "kms-org-guardrails"),
     ("Model-Lens", "Gitops-OTel-chaos-platform", "otel-traces"),
     ("Eks-Slo-Platform", "target-reconciliation-service", "reconciles"),
     ("Terraform-aws-ecs-blue-green", "Eks-Slo-Platform", "canary-iac"),
