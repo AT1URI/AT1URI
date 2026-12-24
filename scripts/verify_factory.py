@@ -13,7 +13,7 @@ def main():
     readme_text = (root / "README.md").read_text(encoding="utf-8")
 
     units = data["units"]
-    assert len(units) == 35, f"Expected 35 units, got {len(units)}"
+    assert len(units) == 36, f"Expected 36 units, got {len(units)}"
     assert {u["division"] for u in units} == {"A", "B", "C"}
 
     # Ensure metadata collection actually populated primary languages (catches UTF-8 decode issues)

@@ -66,13 +66,11 @@ def compute_unit_positions(units: list) -> dict:
     card_h = 128
 
     div_a = [u for u in units if u["division"] == "A"]
-    a_positions = [
-        (cols[0], 178), (cols[1], 186), (cols[2], 178), (cols[3], 186),
-        (cols[0], 328), (cols[1], 336), (cols[2], 328), (cols[3], 336),
-        (184, 478),     (468, 486),     (752, 478),
-    ]
     for idx, u in enumerate(div_a):
-        x, y = a_positions[idx]
+        col = idx % 4
+        row = idx // 4
+        x = cols[col]
+        y = 178 + row * 150 + (8 if col % 2 == 1 else 0)
         pos[u["name"]] = {"x": x, "y": y, "w": card_w, "h": card_h, "cx": x + card_w / 2, "cy": y + card_h / 2}
 
     div_b = [u for u in units if u["division"] == "B"]
