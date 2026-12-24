@@ -1,6 +1,6 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-24T03:52:32Z",
+  "generated_at": "2026-12-24T12:52:17Z",
   "summary": {
     "total_units": 36,
     "divisions": {
@@ -272,7 +272,7 @@
         "HCL",
         "Dockerfile"
       ],
-      "stars": 58,
+      "stars": 57,
       "forks": 0,
       "pushed_at": "2026-12-17T05:25:38Z",
       "default_branch": "main",
@@ -569,7 +569,7 @@
         "Dockerfile",
         "HTML"
       ],
-      "stars": 29,
+      "stars": 35,
       "forks": 0,
       "pushed_at": "2026-12-19T05:21:28Z",
       "default_branch": "main",
@@ -947,7 +947,7 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-17T07:34:27Z",
+      "pushed_at": "2026-12-24T07:34:29Z",
       "default_branch": "main",
       "workflow_count": 1,
       "workflows": [
@@ -959,25 +959,25 @@
       ],
       "recent_runs": [
         {
+          "name": "cargo in /ai-gateway for flate2, opentelemetry-http, opentelemetry, opentelemetry_sdk, opentelemetry-otlp, serde, serde_json, sha2, tokio, tracing-opentelemetry, opentelemetry-proto, prost - Update #1820297097",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "created_at": "2026-12-24T07:32:43Z"
+        },
+        {
+          "name": "cargo in /ai-gateway - Update #1820296961",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "created_at": "2026-12-24T07:32:42Z"
+        },
+        {
           "name": "cargo in /ai-gateway for flate2, opentelemetry-http, opentelemetry, opentelemetry_sdk, opentelemetry-otlp, serde_json, sha2, tokio, tracing-opentelemetry, opentelemetry-proto, prost - Update #1797591369",
           "status": "completed",
           "conclusion": "success",
           "event": "dynamic",
           "created_at": "2026-12-17T07:32:53Z"
-        },
-        {
-          "name": "cargo in /ai-gateway - Update #1797591265",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "dynamic",
-          "created_at": "2026-12-17T07:32:52Z"
-        },
-        {
-          "name": "cargo in /ai-gateway for flate2, opentelemetry-http, opentelemetry, opentelemetry_sdk, opentelemetry-otlp, serde_json, sha2, tokio, tracing-opentelemetry, opentelemetry-proto, prost - Update #1775962300",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "dynamic",
-          "created_at": "2026-12-10T07:33:03Z"
         }
       ],
       "ci_state": "passing",
@@ -1099,6 +1099,13 @@
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
+          "created_at": "2026-12-24T04:56:33Z"
+        },
+        {
+          "name": "Issue Manager",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
           "created_at": "2026-12-23T04:51:27Z"
         },
         {
@@ -1107,13 +1114,6 @@
           "conclusion": "success",
           "event": "schedule",
           "created_at": "2026-12-22T05:38:19Z"
-        },
-        {
-          "name": "Issue Manager",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-12-21T04:01:25Z"
         }
       ],
       "ci_state": "passing",
@@ -1241,7 +1241,7 @@
         }
       ],
       "ci_state": "passing",
-      "latest_release": "v0.0.1"
+      "latest_release": null
     },
     {
       "division": "B",
@@ -1367,25 +1367,25 @@
       ],
       "recent_runs": [
         {
-          "name": "Issue to pull request",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-12-24T03:43:39Z"
-        },
-        {
           "name": "Thank contributors",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-24T03:33:16Z"
+          "created_at": "2026-12-24T11:48:07Z"
+        },
+        {
+          "name": "Issue to pull request",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-24T10:57:34Z"
         },
         {
           "name": "Website",
           "status": "completed",
           "conclusion": "failure",
           "event": "schedule",
-          "created_at": "2026-12-24T01:27:41Z"
+          "created_at": "2026-12-24T08:50:28Z"
         }
       ],
       "ci_state": "passing",
@@ -1534,6 +1534,13 @@
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
+          "created_at": "2026-12-24T08:03:00Z"
+        },
+        {
+          "name": "Manage stale issues and PRs",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
           "created_at": "2026-12-23T08:03:27Z"
         },
         {
@@ -1542,13 +1549,6 @@
           "conclusion": "success",
           "event": "schedule",
           "created_at": "2026-12-22T08:13:54Z"
-        },
-        {
-          "name": "Manage stale issues and PRs",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-12-21T08:07:37Z"
         }
       ],
       "ci_state": "passing",
