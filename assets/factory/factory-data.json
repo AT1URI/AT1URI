@@ -1,22 +1,22 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-25T03:33:48Z",
+  "generated_at": "2026-12-25T04:20:04Z",
   "summary": {
-    "total_units": 36,
+    "total_units": 37,
     "divisions": {
       "A": 12,
-      "B": 14,
+      "B": 15,
       "C": 10
     },
     "ci_counts": {
-      "passing": 20,
+      "passing": 21,
       "failing": 6,
       "warning": 1,
       "running": 0,
       "configured_no_runs": 1,
       "none": 8
     },
-    "total_workflows": 86
+    "total_workflows": 87
   },
   "architectural_links": [
     {
@@ -175,6 +175,31 @@
       "relation": "agent-graph"
     },
     {
+      "source": "llm-gateway-guardrails",
+      "target": "Eks-Slo-Platform",
+      "relation": "distroless-eks"
+    },
+    {
+      "source": "llm-gateway-guardrails",
+      "target": "mcp-authz-proxy",
+      "relation": "zero-trust-ai"
+    },
+    {
+      "source": "llm-gateway-guardrails",
+      "target": "Model-Lens",
+      "relation": "token-telemetry"
+    },
+    {
+      "source": "llm-gateway-guardrails",
+      "target": "LLM-Hallucination-Detector",
+      "relation": "pre-egress-guard"
+    },
+    {
+      "source": "llm-gateway-guardrails",
+      "target": "Token-Tariff",
+      "relation": "rpm-tpm-budget"
+    },
+    {
       "source": "CoreMach9",
       "target": "FrameworkFaceoff",
       "relation": "benchmarks"
@@ -222,7 +247,7 @@
       ],
       "stars": 109,
       "forks": 1,
-      "pushed_at": "2026-12-24T03:27:42Z",
+      "pushed_at": "2026-12-25T04:07:49Z",
       "default_branch": "main",
       "workflow_count": 1,
       "workflows": [
@@ -238,21 +263,21 @@
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-24T03:27:46Z"
+          "created_at": "2026-12-25T04:07:52Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2026-12-24T03:27:39Z"
+          "created_at": "2026-12-25T04:07:49Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-23T08:30:36Z"
+          "created_at": "2026-12-24T03:27:46Z"
         }
       ],
       "ci_state": "passing",
@@ -760,7 +785,7 @@
       ],
       "stars": 0,
       "forks": 1,
-      "pushed_at": "2026-12-24T03:27:03Z",
+      "pushed_at": "2026-12-25T04:07:22Z",
       "default_branch": "main",
       "workflow_count": 3,
       "workflows": [
@@ -782,25 +807,25 @@
       ],
       "recent_runs": [
         {
-          "name": "CI / Verification Pipeline",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "push",
-          "created_at": "2026-12-24T03:27:06Z"
-        },
-        {
           "name": "Security Analysis",
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-24T03:27:06Z"
+          "created_at": "2026-12-25T04:07:24Z"
+        },
+        {
+          "name": "CI / Verification Pipeline",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-12-25T04:07:24Z"
         },
         {
           "name": "Security Analysis",
           "status": "completed",
           "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2026-12-24T03:27:03Z"
+          "created_at": "2026-12-25T04:07:21Z"
         }
       ],
       "ci_state": "passing",
@@ -1241,7 +1266,7 @@
         }
       ],
       "ci_state": "passing",
-      "latest_release": null
+      "latest_release": "v0.0.1"
     },
     {
       "division": "B",
@@ -1573,6 +1598,51 @@
       "workflows": [],
       "recent_runs": [],
       "ci_state": "none",
+      "latest_release": null
+    },
+    {
+      "division": "B",
+      "name": "llm-gateway-guardrails",
+      "role": "Zero-Trust AI Inference Gateway",
+      "url": "https://github.com/AT1URI/llm-gateway-guardrails",
+      "description": "Zero-trust AI inference control plane \u2014 scrubs leaked keys and PII before prompts leave the VPC, enforces token-bucket RPM/TPM budgets, trips circuit breakers across LLM providers, and ships as a signed Distroless EKS workload.",
+      "language": "Rust",
+      "languages": [
+        "Rust",
+        "HCL",
+        "JavaScript",
+        "Dockerfile",
+        "Makefile"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-25T04:12:59Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "CI - LLM Gateway Tests, Trivy IaC & Signed Distroless Build",
+          "path": ".github/workflows/ci.yaml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "CI - LLM Gateway Tests, Trivy IaC & Signed Distroless Build",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-12-25T04:13:01Z"
+        },
+        {
+          "name": "CI - LLM Gateway Tests, Trivy IaC & Signed Distroless Build",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "push",
+          "created_at": "2026-12-25T04:11:17Z"
+        }
+      ],
+      "ci_state": "passing",
       "latest_release": null
     },
     {
