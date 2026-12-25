@@ -1,6 +1,6 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-24T22:15:43Z",
+  "generated_at": "2026-12-25T03:33:48Z",
   "summary": {
     "total_units": 36,
     "divisions": {
@@ -9,8 +9,8 @@
       "C": 10
     },
     "ci_counts": {
-      "passing": 19,
-      "failing": 7,
+      "passing": 20,
+      "failing": 6,
       "warning": 1,
       "running": 0,
       "configured_no_runs": 1,
@@ -272,7 +272,7 @@
         "HCL",
         "Dockerfile"
       ],
-      "stars": 57,
+      "stars": 59,
       "forks": 0,
       "pushed_at": "2026-12-17T05:25:38Z",
       "default_branch": "main",
@@ -569,7 +569,7 @@
         "Dockerfile",
         "HTML"
       ],
-      "stars": 37,
+      "stars": 36,
       "forks": 0,
       "pushed_at": "2026-12-19T05:21:28Z",
       "default_branch": "main",
@@ -1367,28 +1367,28 @@
       ],
       "recent_runs": [
         {
+          "name": "Issue to pull request",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-25T03:24:42Z"
+        },
+        {
           "name": "Website",
           "status": "completed",
           "conclusion": "failure",
           "event": "schedule",
-          "created_at": "2026-12-24T21:58:41Z"
+          "created_at": "2026-12-25T02:34:13Z"
         },
         {
           "name": "Thank contributors",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-24T19:03:05Z"
-        },
-        {
-          "name": "Issue to pull request",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-12-24T17:56:36Z"
+          "created_at": "2026-12-24T23:39:04Z"
         }
       ],
-      "ci_state": "failing",
+      "ci_state": "passing",
       "latest_release": null
     },
     {
