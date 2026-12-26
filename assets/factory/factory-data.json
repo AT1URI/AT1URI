@@ -1,6 +1,6 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-26T02:49:38Z",
+  "generated_at": "2026-12-26T03:30:45Z",
   "summary": {
     "total_units": 38,
     "divisions": {
@@ -9,14 +9,14 @@
       "C": 10
     },
     "ci_counts": {
-      "passing": 22,
-      "failing": 6,
+      "passing": 20,
+      "failing": 7,
       "warning": 1,
-      "running": 0,
+      "running": 1,
       "configured_no_runs": 1,
       "none": 8
     },
-    "total_workflows": 88
+    "total_workflows": 90
   },
   "architectural_links": [
     {
@@ -272,7 +272,7 @@
       ],
       "stars": 109,
       "forks": 1,
-      "pushed_at": "2026-12-26T02:21:42Z",
+      "pushed_at": "2026-12-26T03:13:14Z",
       "default_branch": "main",
       "workflow_count": 1,
       "workflows": [
@@ -288,21 +288,21 @@
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-26T02:21:45Z"
+          "created_at": "2026-12-26T03:13:17Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2026-12-26T02:21:33Z"
+          "created_at": "2026-12-26T03:05:25Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-25T04:07:52Z"
+          "created_at": "2026-12-26T03:05:06Z"
         }
       ],
       "ci_state": "passing",
@@ -324,9 +324,9 @@
       ],
       "stars": 65,
       "forks": 0,
-      "pushed_at": "2026-12-17T05:25:38Z",
+      "pushed_at": "2026-12-26T03:29:57Z",
       "default_branch": "main",
-      "workflow_count": 2,
+      "workflow_count": 3,
       "workflows": [
         {
           "name": "CI - Test, Scan, Sign & Publish",
@@ -337,32 +337,37 @@
           "name": "GitOps - Promote Digests to Dev Overlay",
           "path": ".github/workflows/gitops-promote.yaml",
           "state": "active"
+        },
+        {
+          "name": "Dependabot Updates",
+          "path": "dynamic/dependabot/dependabot-updates",
+          "state": "active"
         }
       ],
       "recent_runs": [
         {
-          "name": "GitOps - Promote Digests to Dev Overlay",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "workflow_run",
-          "created_at": "2026-12-17T05:25:32Z"
+          "name": "npm_and_yarn in /apps/frontend for react - Update #1824802000",
+          "status": "in_progress",
+          "conclusion": null,
+          "event": "dynamic",
+          "created_at": "2026-12-26T03:30:22Z"
         },
         {
-          "name": "CI - Test, Scan, Sign & Publish",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "push",
-          "created_at": "2026-12-17T05:22:36Z"
+          "name": "pip in /apps/backend for pytest - Update #1824801889",
+          "status": "in_progress",
+          "conclusion": null,
+          "event": "dynamic",
+          "created_at": "2026-12-26T03:30:13Z"
         },
         {
-          "name": "GitOps - Promote Digests to Dev Overlay",
-          "status": "completed",
-          "conclusion": "skipped",
-          "event": "workflow_run",
-          "created_at": "2026-12-17T05:20:55Z"
+          "name": "pip in /apps/backend for gunicorn - Update #1824801825",
+          "status": "in_progress",
+          "conclusion": null,
+          "event": "dynamic",
+          "created_at": "2026-12-26T03:30:10Z"
         }
       ],
-      "ci_state": "passing",
+      "ci_state": "running",
       "latest_release": null
     },
     {
@@ -564,7 +569,7 @@
       ],
       "stars": 2,
       "forks": 0,
-      "pushed_at": "2026-11-27T12:29:22Z",
+      "pushed_at": "2026-12-26T03:22:17Z",
       "default_branch": "main",
       "workflow_count": 2,
       "workflows": [
@@ -585,21 +590,21 @@
           "status": "completed",
           "conclusion": "failure",
           "event": "push",
-          "created_at": "2026-11-27T12:29:21Z"
+          "created_at": "2026-12-26T03:22:13Z"
         },
         {
           "name": ".github/workflows/ci.yml",
           "status": "completed",
           "conclusion": "failure",
           "event": "push",
-          "created_at": "2026-11-27T12:29:14Z"
+          "created_at": "2026-12-26T03:19:34Z"
         },
         {
           "name": ".github/workflows/ci.yml",
           "status": "completed",
           "conclusion": "failure",
           "event": "push",
-          "created_at": "2026-11-27T12:07:32Z"
+          "created_at": "2026-12-26T03:17:26Z"
         }
       ],
       "ci_state": "failing",
@@ -854,7 +859,7 @@
       ],
       "stars": 0,
       "forks": 1,
-      "pushed_at": "2026-12-26T02:20:28Z",
+      "pushed_at": "2026-12-26T03:13:22Z",
       "default_branch": "main",
       "workflow_count": 3,
       "workflows": [
@@ -880,21 +885,21 @@
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-26T02:20:31Z"
+          "created_at": "2026-12-26T03:13:18Z"
         },
         {
           "name": "Security Analysis",
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-26T02:20:31Z"
+          "created_at": "2026-12-26T03:13:18Z"
         },
         {
           "name": "CI / Verification Pipeline",
           "status": "completed",
           "conclusion": "success",
-          "event": "pull_request",
-          "created_at": "2026-12-26T02:20:23Z"
+          "event": "push",
+          "created_at": "2026-12-26T03:12:33Z"
         }
       ],
       "ci_state": "passing",
@@ -938,7 +943,7 @@
       ],
       "stars": 0,
       "forks": 1,
-      "pushed_at": "2026-12-15T12:50:40Z",
+      "pushed_at": "2026-12-26T03:20:32Z",
       "default_branch": "main",
       "workflow_count": 3,
       "workflows": [
@@ -960,28 +965,28 @@
       ],
       "recent_runs": [
         {
-          "name": "github_actions in /. - Update #1803760983",
+          "name": "CI",
           "status": "completed",
-          "conclusion": "success",
-          "event": "dynamic",
-          "created_at": "2026-12-20T06:02:22Z"
+          "conclusion": "failure",
+          "event": "pull_request",
+          "created_at": "2026-12-26T03:20:29Z"
         },
         {
-          "name": "docker in /. - Update #1803760970",
+          "name": "CI",
           "status": "completed",
-          "conclusion": "success",
-          "event": "dynamic",
-          "created_at": "2026-12-20T06:02:22Z"
+          "conclusion": "failure",
+          "event": "pull_request",
+          "created_at": "2026-12-26T03:20:26Z"
         },
         {
-          "name": "go_modules in /. - Update #1803760988",
+          "name": "CI",
           "status": "completed",
-          "conclusion": "success",
-          "event": "dynamic",
-          "created_at": "2026-12-20T06:02:22Z"
+          "conclusion": "failure",
+          "event": "push",
+          "created_at": "2026-12-26T03:20:26Z"
         }
       ],
-      "ci_state": "passing",
+      "ci_state": "failing",
       "latest_release": null
     },
     {
@@ -1041,7 +1046,7 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-24T07:34:29Z",
+      "pushed_at": "2026-12-26T03:26:07Z",
       "default_branch": "main",
       "workflow_count": 1,
       "workflows": [
@@ -1053,25 +1058,25 @@
       ],
       "recent_runs": [
         {
+          "name": "cargo in /ai-gateway for chrono, flate2, opentelemetry-http, opentelemetry, opentelemetry_sdk, opentelemetry-otlp, serde, serde_json, sha2, tokio, tracing-opentelemetry, tracing-subscriber, opentelemetry-proto, prost - Update #1824794457",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "created_at": "2026-12-26T03:21:57Z"
+        },
+        {
+          "name": "cargo in /ai-gateway - Update #1824794431",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "created_at": "2026-12-26T03:21:57Z"
+        },
+        {
           "name": "cargo in /ai-gateway for flate2, opentelemetry-http, opentelemetry, opentelemetry_sdk, opentelemetry-otlp, serde, serde_json, sha2, tokio, tracing-opentelemetry, opentelemetry-proto, prost - Update #1820297097",
           "status": "completed",
           "conclusion": "success",
           "event": "dynamic",
           "created_at": "2026-12-24T07:32:43Z"
-        },
-        {
-          "name": "cargo in /ai-gateway - Update #1820296961",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "dynamic",
-          "created_at": "2026-12-24T07:32:42Z"
-        },
-        {
-          "name": "cargo in /ai-gateway for flate2, opentelemetry-http, opentelemetry, opentelemetry_sdk, opentelemetry-otlp, serde_json, sha2, tokio, tracing-opentelemetry, opentelemetry-proto, prost - Update #1797591369",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "dynamic",
-          "created_at": "2026-12-17T07:32:53Z"
         }
       ],
       "ci_state": "passing",
@@ -1251,7 +1256,7 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-21T02:59:01Z",
+      "pushed_at": "2026-12-26T03:24:40Z",
       "default_branch": "main",
       "workflow_count": 11,
       "workflows": [
@@ -1316,26 +1321,26 @@
           "name": "CodeQL",
           "status": "completed",
           "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-12-21T14:32:10Z"
-        },
-        {
-          "name": "CodeQL",
-          "status": "completed",
-          "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2026-12-21T02:59:08Z"
+          "created_at": "2026-12-26T03:24:46Z"
         },
         {
           "name": "pre-commit",
           "status": "completed",
           "conclusion": "failure",
           "event": "pull_request",
-          "created_at": "2026-12-21T02:59:07Z"
+          "created_at": "2026-12-26T03:24:46Z"
+        },
+        {
+          "name": "Provider smoke",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "pull_request",
+          "created_at": "2026-12-26T03:24:46Z"
         }
       ],
       "ci_state": "passing",
-      "latest_release": "v0.0.1"
+      "latest_release": null
     },
     {
       "division": "B",
@@ -1353,7 +1358,7 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-01T20:47:06Z",
+      "pushed_at": "2026-12-26T03:26:04Z",
       "default_branch": "main",
       "workflow_count": 1,
       "workflows": [
@@ -1461,25 +1466,25 @@
       ],
       "recent_runs": [
         {
+          "name": "Issue to pull request",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-26T03:24:25Z"
+        },
+        {
+          "name": "Website",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "schedule",
+          "created_at": "2026-12-26T02:59:00Z"
+        },
+        {
           "name": "Thank contributors",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
           "created_at": "2026-12-26T01:27:20Z"
-        },
-        {
-          "name": "Issue to pull request",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-12-25T23:13:13Z"
-        },
-        {
-          "name": "Tidy",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "workflow_run",
-          "created_at": "2026-12-25T23:00:44Z"
         }
       ],
       "ci_state": "passing",
@@ -1874,13 +1879,18 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-20T16:01:01Z",
+      "pushed_at": "2026-12-26T03:14:59Z",
       "default_branch": "main",
-      "workflow_count": 1,
+      "workflow_count": 2,
       "workflows": [
         {
           "name": "CI",
           "path": ".github/workflows/ci.yml",
+          "state": "active"
+        },
+        {
+          "name": "Dependabot Updates",
+          "path": "dynamic/dependabot/dependabot-updates",
           "state": "active"
         }
       ],
@@ -1889,22 +1899,22 @@
           "name": "CI",
           "status": "completed",
           "conclusion": "failure",
-          "event": "push",
-          "created_at": "2026-12-20T16:01:04Z"
-        },
-        {
-          "name": "CI",
-          "status": "completed",
-          "conclusion": "cancelled",
-          "event": "push",
-          "created_at": "2026-12-20T16:00:28Z"
+          "event": "pull_request",
+          "created_at": "2026-12-26T03:15:05Z"
         },
         {
           "name": "CI",
           "status": "completed",
           "conclusion": "failure",
           "event": "pull_request",
-          "created_at": "2026-12-17T07:58:41Z"
+          "created_at": "2026-12-26T03:15:03Z"
+        },
+        {
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "pull_request",
+          "created_at": "2026-12-26T03:14:54Z"
         }
       ],
       "ci_state": "failing",

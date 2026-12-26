@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://at1uri.github.io/AT1URI/">
-  <img src="https://raw.githubusercontent.com/AT1URI/AT1URI/main/assets/factory/factory.svg?v=20261226024938" width="100%" alt="AT1URI // CONVERGENCE — 38 Autonomous Production Units (Click to open interactive clickable map)"/>
+  <img src="https://raw.githubusercontent.com/AT1URI/AT1URI/main/assets/factory/factory.svg?v=20261226033045" width="100%" alt="AT1URI // CONVERGENCE — 38 Autonomous Production Units (Click to open interactive clickable map)"/>
 </a>
 
 </div>

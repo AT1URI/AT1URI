@@ -664,7 +664,7 @@
 <path d="M 866.0 2334.0 C 882.0 2334.0, 892.0 2334.0, 908.0 2334.0" fill="none" stroke="#56d364" stroke-opacity="0.65" stroke-width="2.0" class="flow-fast"/>
 <circle r="3.2" fill="#56d364" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.40s" begin="-2.40s" repeatCount="indefinite" path="M 866.0 2334.0 C 882.0 2334.0, 892.0 2334.0, 908.0 2334.0"/></circle>
 <rect x="-2.1" y="-2.1" width="4.2" height="4.2" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.10s" begin="-4.20s" repeatCount="indefinite" path="M 866.0 2334.0 C 882.0 2334.0, 892.0 2334.0, 908.0 2334.0" rotate="auto"/></rect>
-<text x="42" y="2394" class="mono" font-size="11" fill="#9ba6b5">SOURCE: GITHUB API (AT1URI) • SNAPSHOT: 2026-12-26T02:49:38Z • SOLID GLOW = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>
+<text x="42" y="2394" class="mono" font-size="11" fill="#9ba6b5">SOURCE: GITHUB API (AT1URI) • SNAPSHOT: 2026-12-26T03:30:45Z • SOLID GLOW = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>
 </g>
 <g id="layer-production-units">
 <a href="https://github.com/AT1URI/Target-Reconciliation-Service" target="_blank" rel="noopener noreferrer" class="unit-link">
@@ -687,18 +687,18 @@
 <a href="https://github.com/AT1URI/Eks-Slo-Platform" target="_blank" rel="noopener noreferrer" class="unit-link">
 <title>Eks-Slo-Platform — Open repository on GitHub</title>
 <g id="unit-Eks-Slo-Platform">
-<rect class="unit-shell" x="326" y="342" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="326" y="342" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.95"/>
-<circle cx="344" cy="364" r="5.2" fill="#3fb950" class="pulse-ok" filter="url(#glow-gold)"/><text x="357" y="369" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Eks-Slo-Platform</text>
-<text x="342" y="391" class="sans" font-size="11.5" fill="#9ba6b5">AWS EKS 3-Tier SLO Platform</text><text x="342" y="412" class="mono" font-size="11" font-weight="600" fill="#c47d3b">JavaScript</text><text x="576" y="412" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (2)</text>
+<rect class="unit-shell" x="326" y="342" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="326" y="342" width="4.5" height="128" rx="2" fill="#f7d77d" opacity="0.95"/>
+<circle cx="344" cy="364" r="5.2" fill="#f7d77d" class="pulse-ok" filter="url(#glow-gold)"/><text x="357" y="369" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Eks-Slo-Platform</text>
+<text x="342" y="391" class="sans" font-size="11.5" fill="#9ba6b5">AWS EKS 3-Tier SLO Platform</text><text x="342" y="412" class="mono" font-size="11" font-weight="600" fill="#c47d3b">JavaScript</text><text x="576" y="412" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#f7d77d">CI:RUN (3)</text>
 <text x="576" y="391" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#f7d77d">★65</text>
 <path d="M 344.0 448.0 L 401.0 441.0 L 458.0 439.0 L 515.0 441.0 L 572.0 448.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 344.0 448.0 L 401.0 441.0 L 458.0 439.0 L 515.0 441.0 L 572.0 448.0" fill="none" stroke="#c47d3b" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
 <circle r="2.8" fill="#c47d3b" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.25s" begin="-0.15s" repeatCount="indefinite" path="M 344.0 448.0 L 401.0 441.0 L 458.0 439.0 L 515.0 441.0 L 572.0 448.0"/></circle>
-<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.96"><animateMotion dur="2.97s" begin="-1.47s" repeatCount="indefinite" path="M 344.0 448.0 L 401.0 441.0 L 458.0 439.0 L 515.0 441.0 L 572.0 448.0" rotate="auto"/></rect>
+<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#f7d77d" opacity="0.96"><animateMotion dur="2.97s" begin="-1.47s" repeatCount="indefinite" path="M 344.0 448.0 L 401.0 441.0 L 458.0 439.0 L 515.0 441.0 L 572.0 448.0" rotate="auto"/></rect>
 <circle cx="344.0" cy="448.0" r="4.3" fill="#090e16" stroke="#c47d3b" stroke-width="1.5"/><circle cx="344.0" cy="448.0" r="1.9" fill="#c47d3b"/><text x="344.0" y="460.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#c47d3b" opacity="0.95">SRC</text>
-<circle cx="401.0" cy="441.0" r="4.3" fill="#090e16" stroke="#f7d77d" stroke-width="1.5" filter="url(#glow-soft)"/><circle cx="401.0" cy="441.0" r="1.9" fill="#f7d77d"/><text x="401.0" y="453.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f7d77d" opacity="0.95">BLD</text>
-<circle cx="458.0" cy="439.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="458.0" cy="439.0" r="1.9" fill="#79c0ff"/><text x="458.0" y="451.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SEC</text>
-<circle cx="515.0" cy="441.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="515.0" cy="441.0" r="1.9" fill="#56d364"/><text x="515.0" y="453.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">TST</text>
-<circle cx="572.0" cy="448.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="572.0" cy="448.0" r="1.9" fill="#56d364"/><text x="572.0" y="460.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">OPS</text>
+<circle cx="401.0" cy="441.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="401.0" cy="441.0" r="1.9" fill="#586069"/><text x="401.0" y="453.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">BLD</text>
+<circle cx="458.0" cy="439.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="458.0" cy="439.0" r="1.9" fill="#586069"/><text x="458.0" y="451.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">SEC</text>
+<circle cx="515.0" cy="441.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="515.0" cy="441.0" r="1.9" fill="#586069"/><text x="515.0" y="453.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">TST</text>
+<circle cx="572.0" cy="448.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="572.0" cy="448.0" r="1.9" fill="#586069"/><text x="572.0" y="460.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
 </g>
 </a>
 <a href="https://github.com/AT1URI/Privatelink-Serverless-api" target="_blank" rel="noopener noreferrer" class="unit-link">
@@ -917,17 +917,18 @@
 <a href="https://github.com/AT1URI/Mcp-Authz-Proxy" target="_blank" rel="noopener noreferrer" class="unit-link">
 <title>Mcp-Authz-Proxy — Open repository on GitHub</title>
 <g id="unit-Mcp-Authz-Proxy">
-<rect class="unit-shell" x="610" y="1038" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="610" y="1038" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.95"/>
-<circle cx="628" cy="1060" r="5.2" fill="#3fb950" class="pulse-ok" filter="url(#glow-gold)"/><text x="641" y="1065" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Mcp-Authz-Proxy</text>
-<text x="626" y="1087" class="sans" font-size="11.5" fill="#9ba6b5">MCP Zero-Trust Authz Proxy</text><text x="626" y="1108" class="mono" font-size="11" font-weight="600" fill="#f7d77d">Go</text><text x="860" y="1108" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (3)</text>
+<rect class="unit-shell" x="610" y="1038" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="610" y="1038" width="4.5" height="128" rx="2" fill="#f05252" opacity="0.95"/>
+<rect x="608.2" y="1036.2" width="267.6" height="131.6" rx="7.5" fill="none" stroke="#f05252" stroke-width="1.4" class="pulse-fail" filter="url(#glow-soft)"/>
+<circle cx="628" cy="1060" r="5.2" fill="#f05252" class="pulse-fail" filter="url(#glow-gold)"/><text x="641" y="1065" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Mcp-Authz-Proxy</text>
+<text x="626" y="1087" class="sans" font-size="11.5" fill="#9ba6b5">MCP Zero-Trust Authz Proxy</text><text x="626" y="1108" class="mono" font-size="11" font-weight="600" fill="#f7d77d">Go</text><text x="860" y="1108" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#f05252">CI:FAIL (3)</text>
 <path d="M 628.0 1144.0 L 685.0 1137.0 L 742.0 1135.0 L 799.0 1137.0 L 856.0 1144.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 628.0 1144.0 L 685.0 1137.0 L 742.0 1135.0 L 799.0 1137.0 L 856.0 1144.0" fill="none" stroke="#f7d77d" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
 <circle r="2.8" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.51s" begin="-0.61s" repeatCount="indefinite" path="M 628.0 1144.0 L 685.0 1137.0 L 742.0 1135.0 L 799.0 1137.0 L 856.0 1144.0"/></circle>
-<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.96"><animateMotion dur="3.31s" begin="-2.07s" repeatCount="indefinite" path="M 628.0 1144.0 L 685.0 1137.0 L 742.0 1135.0 L 799.0 1137.0 L 856.0 1144.0" rotate="auto"/></rect>
+<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#f05252" opacity="0.96"><animateMotion dur="3.31s" begin="-2.07s" repeatCount="indefinite" path="M 628.0 1144.0 L 685.0 1137.0 L 742.0 1135.0 L 799.0 1137.0 L 856.0 1144.0" rotate="auto"/></rect>
 <circle cx="628.0" cy="1144.0" r="4.3" fill="#090e16" stroke="#f7d77d" stroke-width="1.5" filter="url(#glow-soft)"/><circle cx="628.0" cy="1144.0" r="1.9" fill="#f7d77d"/><text x="628.0" y="1156.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f7d77d" opacity="0.95">SRC</text>
-<circle cx="685.0" cy="1137.0" r="4.3" fill="#090e16" stroke="#f7d77d" stroke-width="1.5" filter="url(#glow-soft)"/><circle cx="685.0" cy="1137.0" r="1.9" fill="#f7d77d"/><text x="685.0" y="1149.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f7d77d" opacity="0.95">BLD</text>
-<circle cx="742.0" cy="1135.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="742.0" cy="1135.0" r="1.9" fill="#79c0ff"/><text x="742.0" y="1147.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SEC</text>
-<circle cx="799.0" cy="1137.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="799.0" cy="1137.0" r="1.9" fill="#56d364"/><text x="799.0" y="1149.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">TST</text>
-<circle cx="856.0" cy="1144.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="856.0" cy="1144.0" r="1.9" fill="#56d364"/><text x="856.0" y="1156.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">OPS</text>
+<circle cx="685.0" cy="1137.0" r="4.3" fill="#090e16" stroke="#e0b34c" stroke-width="1.5"/><circle cx="685.0" cy="1137.0" r="1.9" fill="#e0b34c"/><text x="685.0" y="1149.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#e0b34c" opacity="0.95">BLD</text>
+<circle cx="742.0" cy="1135.0" r="4.3" fill="#090e16" stroke="#e3a008" stroke-width="1.5"/><circle cx="742.0" cy="1135.0" r="1.9" fill="#e3a008"/><text x="742.0" y="1147.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#e3a008" opacity="0.95">SEC</text>
+<circle cx="799.0" cy="1137.0" r="4.3" fill="#090e16" stroke="#f05252" stroke-width="1.5" class="pulse-fail" filter="url(#glow-soft)"/><circle cx="799.0" cy="1137.0" r="1.9" fill="#f05252"/><text x="799.0" y="1149.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f05252" opacity="0.95">TST</text>
+<circle cx="856.0" cy="1144.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="856.0" cy="1144.0" r="1.9" fill="#586069"/><text x="856.0" y="1156.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
 </g>
 </a>
 <a href="https://github.com/AT1URI/Eval-Boundary-Controller" target="_blank" rel="noopener noreferrer" class="unit-link">
@@ -1017,7 +1018,7 @@
 <g id="unit-DiffMind">
 <rect class="unit-shell" x="610" y="1338" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="610" y="1338" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.95"/>
 <circle cx="628" cy="1360" r="5.2" fill="#3fb950" class="pulse-ok" filter="url(#glow-gold)"/><text x="641" y="1365" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">DiffMind</text>
-<text x="626" y="1387" class="sans" font-size="11.5" fill="#9ba6b5">AI PR Intelligence &amp; Review</text><text x="626" y="1408" class="mono" font-size="11" font-weight="600" fill="#f7d77d">Python • v0.0.1</text><text x="860" y="1408" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (11)</text>
+<text x="626" y="1387" class="sans" font-size="11.5" fill="#9ba6b5">AI PR Intelligence &amp; Review</text><text x="626" y="1408" class="mono" font-size="11" font-weight="600" fill="#f7d77d">Python</text><text x="860" y="1408" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (11)</text>
 <path d="M 628.0 1444.0 L 685.0 1437.0 L 742.0 1435.0 L 799.0 1437.0 L 856.0 1444.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 628.0 1444.0 L 685.0 1437.0 L 742.0 1435.0 L 799.0 1437.0 L 856.0 1444.0" fill="none" stroke="#f7d77d" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
 <circle r="2.8" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.31s" begin="-1.47s" repeatCount="indefinite" path="M 628.0 1444.0 L 685.0 1437.0 L 742.0 1435.0 L 799.0 1437.0 L 856.0 1444.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.96"><animateMotion dur="3.05s" begin="-0.45s" repeatCount="indefinite" path="M 628.0 1444.0 L 685.0 1437.0 L 742.0 1435.0 L 799.0 1437.0 L 856.0 1444.0" rotate="auto"/></rect>
@@ -1201,7 +1202,7 @@
 <rect class="unit-shell" x="42" y="1892" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="42" y="1892" width="4.5" height="128" rx="2" fill="#f05252" opacity="0.95"/>
 <rect x="40.2" y="1890.2" width="267.6" height="131.6" rx="7.5" fill="none" stroke="#f05252" stroke-width="1.4" class="pulse-fail" filter="url(#glow-soft)"/>
 <circle cx="60" cy="1914" r="5.2" fill="#f05252" class="pulse-fail" filter="url(#glow-gold)"/><text x="73" y="1919" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Synoptic</text>
-<text x="58" y="1941" class="sans" font-size="11.5" fill="#9ba6b5">Geospatial Intelligence</text><text x="58" y="1962" class="mono" font-size="11" font-weight="600" fill="#79c0ff">JavaScript</text><text x="292" y="1962" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#f05252">CI:FAIL (1)</text>
+<text x="58" y="1941" class="sans" font-size="11.5" fill="#9ba6b5">Geospatial Intelligence</text><text x="58" y="1962" class="mono" font-size="11" font-weight="600" fill="#79c0ff">JavaScript</text><text x="292" y="1962" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#f05252">CI:FAIL (2)</text>
 <path d="M 60.0 1998.0 L 117.0 1991.0 L 174.0 1989.0 L 231.0 1991.0 L 288.0 1998.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 60.0 1998.0 L 117.0 1991.0 L 174.0 1989.0 L 231.0 1991.0 L 288.0 1998.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
 <circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.95s" begin="-0.82s" repeatCount="indefinite" path="M 60.0 1998.0 L 117.0 1991.0 L 174.0 1989.0 L 231.0 1991.0 L 288.0 1998.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#f05252" opacity="0.96"><animateMotion dur="6.54s" begin="-0.13s" repeatCount="indefinite" path="M 60.0 1998.0 L 117.0 1991.0 L 174.0 1989.0 L 231.0 1991.0 L 288.0 1998.0" rotate="auto"/></rect>
@@ -1305,17 +1306,17 @@
     </rect>
     <circle cx="48" cy="46" r="7.5" fill="#56d364" class="pulse-ok" filter="url(#glow-gold)"/>
     <text x="66" y="46" class="mono" font-size="18" font-weight="700" fill="#edf2f7" letter-spacing="1.6">AT1URI // CONVERGENCE</text>
-    <text x="66" y="68" class="mono" font-size="11.5" fill="#f7d77d" letter-spacing="0.7">38 AUTONOMOUS UNITS • 3 DIVISIONS • 88 GITHUB ACTIONS WORKFLOWS</text>
+    <text x="66" y="68" class="mono" font-size="11.5" fill="#f7d77d" letter-spacing="0.7">38 AUTONOMOUS UNITS • 3 DIVISIONS • 90 GITHUB ACTIONS WORKFLOWS</text>
     <text x="66" y="86" class="mono" font-size="10.5" fill="#9ba6b5">5-STAGE GATES (SRC/BLD/SEC/TST/OPS) = REAL CI • PARTICLES = AMBIENT MOTION</text>
 
     <g transform="translate(690, 30)">
       <rect x="0" y="0" width="110" height="54" rx="5" fill="#090e16" stroke="#56d364" stroke-opacity="0.72" filter="url(#glow-soft)"/>
       <text x="55" y="20" text-anchor="middle" class="mono" font-size="10" fill="#9ba6b5">CI PASSING</text>
-      <text x="55" y="43" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#56d364">22</text>
+      <text x="55" y="43" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#56d364">20</text>
 
       <rect x="120" y="0" width="110" height="54" rx="5" fill="#090e16" stroke="#f05252" stroke-opacity="0.72" filter="url(#glow-soft)"/>
       <text x="175" y="20" text-anchor="middle" class="mono" font-size="10" fill="#9ba6b5">CI FAILING</text>
-      <text x="175" y="43" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#f05252">6</text>
+      <text x="175" y="43" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#f05252">7</text>
 
       <rect x="240" y="0" width="110" height="54" rx="5" fill="#090e16" stroke="#e3a008" stroke-opacity="0.72"/>
       <text x="295" y="20" text-anchor="middle" class="mono" font-size="10" fill="#9ba6b5">WARN / SKIP</text>
