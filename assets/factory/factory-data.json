@@ -1,6 +1,6 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-26T03:30:45Z",
+  "generated_at": "2026-12-26T11:59:46Z",
   "summary": {
     "total_units": 38,
     "divisions": {
@@ -9,10 +9,10 @@
       "C": 10
     },
     "ci_counts": {
-      "passing": 20,
-      "failing": 7,
+      "passing": 22,
+      "failing": 6,
       "warning": 1,
-      "running": 1,
+      "running": 0,
       "configured_no_runs": 1,
       "none": 8
     },
@@ -322,9 +322,9 @@
         "HCL",
         "Dockerfile"
       ],
-      "stars": 65,
+      "stars": 66,
       "forks": 0,
-      "pushed_at": "2026-12-26T03:29:57Z",
+      "pushed_at": "2026-12-26T04:52:47Z",
       "default_branch": "main",
       "workflow_count": 3,
       "workflows": [
@@ -346,28 +346,28 @@
       ],
       "recent_runs": [
         {
-          "name": "npm_and_yarn in /apps/frontend for react - Update #1824802000",
-          "status": "in_progress",
-          "conclusion": null,
-          "event": "dynamic",
-          "created_at": "2026-12-26T03:30:22Z"
+          "name": "CI - Test, Scan, Sign & Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "pull_request",
+          "created_at": "2026-12-26T04:52:52Z"
         },
         {
-          "name": "pip in /apps/backend for pytest - Update #1824801889",
-          "status": "in_progress",
-          "conclusion": null,
-          "event": "dynamic",
-          "created_at": "2026-12-26T03:30:13Z"
+          "name": "CI - Test, Scan, Sign & Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "pull_request",
+          "created_at": "2026-12-26T04:52:50Z"
         },
         {
-          "name": "pip in /apps/backend for gunicorn - Update #1824801825",
-          "status": "in_progress",
-          "conclusion": null,
-          "event": "dynamic",
-          "created_at": "2026-12-26T03:30:10Z"
+          "name": "CI - Test, Scan, Sign & Publish",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "pull_request",
+          "created_at": "2026-12-26T04:52:46Z"
         }
       ],
-      "ci_state": "running",
+      "ci_state": "passing",
       "latest_release": null
     },
     {
@@ -569,7 +569,7 @@
       ],
       "stars": 2,
       "forks": 0,
-      "pushed_at": "2026-12-26T03:22:17Z",
+      "pushed_at": "2026-12-26T03:51:36Z",
       "default_branch": "main",
       "workflow_count": 2,
       "workflows": [
@@ -590,6 +590,13 @@
           "status": "completed",
           "conclusion": "failure",
           "event": "push",
+          "created_at": "2026-12-26T03:51:39Z"
+        },
+        {
+          "name": ".github/workflows/ci.yml",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "push",
           "created_at": "2026-12-26T03:22:13Z"
         },
         {
@@ -598,13 +605,6 @@
           "conclusion": "failure",
           "event": "push",
           "created_at": "2026-12-26T03:19:34Z"
-        },
-        {
-          "name": ".github/workflows/ci.yml",
-          "status": "completed",
-          "conclusion": "failure",
-          "event": "push",
-          "created_at": "2026-12-26T03:17:26Z"
         }
       ],
       "ci_state": "failing",
@@ -624,7 +624,7 @@
         "Dockerfile",
         "HTML"
       ],
-      "stars": 44,
+      "stars": 45,
       "forks": 0,
       "pushed_at": "2026-12-19T05:21:28Z",
       "default_branch": "main",
@@ -943,7 +943,7 @@
       ],
       "stars": 0,
       "forks": 1,
-      "pushed_at": "2026-12-26T03:20:32Z",
+      "pushed_at": "2026-12-26T04:50:42Z",
       "default_branch": "main",
       "workflow_count": 3,
       "workflows": [
@@ -968,22 +968,22 @@
           "name": "CI",
           "status": "completed",
           "conclusion": "failure",
-          "event": "pull_request",
-          "created_at": "2026-12-26T03:20:29Z"
-        },
-        {
-          "name": "CI",
-          "status": "completed",
-          "conclusion": "failure",
-          "event": "pull_request",
-          "created_at": "2026-12-26T03:20:26Z"
+          "event": "push",
+          "created_at": "2026-12-26T04:50:37Z"
         },
         {
           "name": "CI",
           "status": "completed",
           "conclusion": "failure",
           "event": "push",
-          "created_at": "2026-12-26T03:20:26Z"
+          "created_at": "2026-12-26T04:50:25Z"
+        },
+        {
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "push",
+          "created_at": "2026-12-26T04:50:19Z"
         }
       ],
       "ci_state": "failing",
@@ -1046,7 +1046,7 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-26T03:26:07Z",
+      "pushed_at": "2026-12-26T03:35:42Z",
       "default_branch": "main",
       "workflow_count": 1,
       "workflows": [
@@ -1198,6 +1198,13 @@
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
+          "created_at": "2026-12-26T04:40:12Z"
+        },
+        {
+          "name": "Issue Manager",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
           "created_at": "2026-12-25T04:43:11Z"
         },
         {
@@ -1206,13 +1213,6 @@
           "conclusion": "success",
           "event": "schedule",
           "created_at": "2026-12-24T04:56:33Z"
-        },
-        {
-          "name": "Issue Manager",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-12-23T04:51:27Z"
         }
       ],
       "ci_state": "passing",
@@ -1256,7 +1256,7 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-26T03:24:40Z",
+      "pushed_at": "2026-12-26T04:45:47Z",
       "default_branch": "main",
       "workflow_count": 11,
       "workflows": [
@@ -1322,21 +1322,21 @@
           "status": "completed",
           "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2026-12-26T03:24:46Z"
-        },
-        {
-          "name": "pre-commit",
-          "status": "completed",
-          "conclusion": "failure",
-          "event": "pull_request",
-          "created_at": "2026-12-26T03:24:46Z"
+          "created_at": "2026-12-26T04:45:58Z"
         },
         {
           "name": "Provider smoke",
           "status": "completed",
           "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2026-12-26T03:24:46Z"
+          "created_at": "2026-12-26T04:45:58Z"
+        },
+        {
+          "name": "pre-commit",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "pull_request",
+          "created_at": "2026-12-26T04:45:58Z"
         }
       ],
       "ci_state": "passing",
@@ -1470,21 +1470,21 @@
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-26T03:24:25Z"
+          "created_at": "2026-12-26T10:39:05Z"
         },
         {
           "name": "Website",
           "status": "completed",
           "conclusion": "failure",
           "event": "schedule",
-          "created_at": "2026-12-26T02:59:00Z"
+          "created_at": "2026-12-26T09:56:17Z"
         },
         {
           "name": "Thank contributors",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-26T01:27:20Z"
+          "created_at": "2026-12-26T08:52:34Z"
         }
       ],
       "ci_state": "passing",
@@ -1633,6 +1633,13 @@
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
+          "created_at": "2026-12-26T07:58:25Z"
+        },
+        {
+          "name": "Manage stale issues and PRs",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
           "created_at": "2026-12-25T08:21:37Z"
         },
         {
@@ -1641,13 +1648,6 @@
           "conclusion": "success",
           "event": "schedule",
           "created_at": "2026-12-24T08:03:00Z"
-        },
-        {
-          "name": "Manage stale issues and PRs",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-12-23T08:03:27Z"
         }
       ],
       "ci_state": "passing",
@@ -1879,7 +1879,7 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-26T03:14:59Z",
+      "pushed_at": "2026-12-26T03:40:25Z",
       "default_branch": "main",
       "workflow_count": 2,
       "workflows": [
@@ -1896,28 +1896,28 @@
       ],
       "recent_runs": [
         {
-          "name": "CI",
-          "status": "completed",
-          "conclusion": "failure",
-          "event": "pull_request",
-          "created_at": "2026-12-26T03:15:05Z"
-        },
-        {
-          "name": "CI",
-          "status": "completed",
-          "conclusion": "failure",
-          "event": "pull_request",
-          "created_at": "2026-12-26T03:15:03Z"
-        },
-        {
-          "name": "CI",
+          "name": "github_actions in /. - Update #1825199190",
           "status": "completed",
           "conclusion": "success",
+          "event": "dynamic",
+          "created_at": "2026-12-26T10:11:43Z"
+        },
+        {
+          "name": "npm_and_yarn in /. - Update #1825199188",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "created_at": "2026-12-26T10:11:43Z"
+        },
+        {
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "failure",
           "event": "pull_request",
-          "created_at": "2026-12-26T03:14:54Z"
+          "created_at": "2026-12-26T03:40:30Z"
         }
       ],
-      "ci_state": "failing",
+      "ci_state": "passing",
       "latest_release": null
     },
     {
