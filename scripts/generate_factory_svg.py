@@ -7,7 +7,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 WIDTH = 1200
-HEIGHT = 2280
+HEIGHT = 2436
 
 # Color tokens (Deep Obsidian, Graphite/Charcoal, Glowing Antique Gold/Amber, Crimson, Cool White, Restrained Emerald, Subtle Telemetry Cyan)
 C_BG = "#05070b"
@@ -30,7 +30,7 @@ C_WARN = "#e3a008"
 C_SLATE = "#586069"
 
 HUB_X = 600
-HUB_Y = 1094
+HUB_Y = 1250
 
 
 def seeded_float(seed_str: str, lo: float, hi: float) -> float:
@@ -65,30 +65,35 @@ def ci_label(ci_state: str, wf_count: int) -> str:
 
 
 def compute_unit_positions(units: list) -> dict:
-    """Deterministic coordinates across 3 stacked division floors (1200x2280, 37 units)."""
+    """Deterministic coordinates across 3 stacked division floors (1200x2436, 38 units)."""
     pos = {}
     cols = [42, 326, 610, 894]
     card_w = 264
     card_h = 128
 
-    # Division A: 12 units -> full 4x3 grid (y: 178..606)
-    div_a = [u for u in units if u["division"] == "A"]
-    for idx, u in enumerate(div_a):
+    # Division A: Featured Pre-Apply IaC Gate pod + 12 units -> full 4x3 grid
+    featured_a = [u for u in units if u["division"] == "A" and u["name"] == "Declarative-Change-Verifier"]
+    other_a = [u for u in units if u["division"] == "A" and u["name"] != "Declarative-Change-Verifier"]
+    for u in featured_a:
+        pos[u["name"]] = {
+            "x": 326, "y": 178, "w": 548, "h": 128, "cx": 600, "cy": 242,
+            "featured": True, "featured_badge": "NEW // PRE-APPLY IAC GATE", "featured_color": C_GOLD_BRIGHT,
+        }
+    for idx, u in enumerate(other_a):
         col = idx % 4
         row = idx // 4
         x = cols[col]
-        y = 178 + row * 150 + (8 if col % 2 == 1 else 0)
+        y = 334 + row * 150 + (8 if col % 2 == 1 else 0)
         pos[u["name"]] = {"x": x, "y": y, "w": card_w, "h": card_h, "cx": x + card_w / 2, "cy": y + card_h / 2}
 
-    # Division B: Featured gateway pod + 14 units -> 4-2-4-4 grid around central MCP/Eval Hub
-    featured_b = [u for u in units if u["division"] == "B" and u["name"] == "llm-gateway-guardrails"]
-    other_b = [u for u in units if u["division"] == "B" and u["name"] != "llm-gateway-guardrails"]
-
+    # Division B: Featured Zero-Trust AI Gateway pod + 14 units -> 4-2-4-4 grid around central MCP/Eval Hub
+    featured_b = [u for u in units if u["division"] == "B" and u["name"] == "Llm-Gateway-Guardrails"]
+    other_b = [u for u in units if u["division"] == "B" and u["name"] != "Llm-Gateway-Guardrails"]
     for u in featured_b:
-        fw, fh = 548, 128
-        fx = 326
-        fy = 728
-        pos[u["name"]] = {"x": fx, "y": fy, "w": fw, "h": fh, "cx": fx + fw / 2, "cy": fy + fh / 2, "featured": True}
+        pos[u["name"]] = {
+            "x": 326, "y": 884, "w": 548, "h": 128, "cx": 600, "cy": 948,
+            "featured": True, "featured_badge": "ZERO-TRUST AI GATEWAY", "featured_color": C_GREEN_BRIGHT,
+        }
 
     b_slots = [
         (0, 0), (1, 0), (2, 0), (3, 0),
@@ -99,10 +104,10 @@ def compute_unit_positions(units: list) -> dict:
     for idx, u in enumerate(other_b):
         col, row = b_slots[idx]
         x = cols[col]
-        y = 882 + row * 150 + (8 if col % 2 == 1 else 0)
+        y = 1038 + row * 150 + (8 if col % 2 == 1 else 0)
         pos[u["name"]] = {"x": x, "y": y, "w": card_w, "h": card_h, "cx": x + card_w / 2, "cy": y + card_h / 2}
 
-    # Division C: 10 units -> 4-4-2 symmetric grid (y: 1586..2014)
+    # Division C: 10 units -> 4-4-2 symmetric grid
     div_c = [u for u in units if u["division"] == "C"]
     c_slots = [
         (0, 0), (1, 0), (2, 0), (3, 0),
@@ -112,7 +117,7 @@ def compute_unit_positions(units: list) -> dict:
     for idx, u in enumerate(div_c):
         col, row = c_slots[idx]
         x = cols[col]
-        y = 1586 + row * 150 + (8 if col % 2 == 1 else 0)
+        y = 1742 + row * 150 + (8 if col % 2 == 1 else 0)
         pos[u["name"]] = {"x": x, "y": y, "w": card_w, "h": card_h, "cx": x + card_w / 2, "cy": y + card_h / 2}
 
     return pos
@@ -289,15 +294,16 @@ def generate_svg(data: dict) -> str:
     parts.append(f'<rect width="{WIDTH}" height="{HEIGHT}" fill="{C_BG}"/>')
     parts.append(f'<rect width="{WIDTH}" height="{HEIGHT}" fill="url(#bg-vignette)"/>')
     parts.append(f'<rect width="{WIDTH}" height="{HEIGHT}" fill="url(#grid-major)" opacity="0.9"/>')
-    parts.append(f'<ellipse cx="600" cy="792" rx="460" ry="180" fill="url(#aura-gateway)"/>')
+    parts.append(f'<ellipse cx="600" cy="242" rx="460" ry="170" fill="url(#aura-hub)"/>')
+    parts.append(f'<ellipse cx="600" cy="948" rx="460" ry="180" fill="url(#aura-gateway)"/>')
     parts.append(f'<circle cx="{HUB_X}" cy="{HUB_Y}" r="260" fill="url(#aura-hub)"/>')
-    parts.append(f'<ellipse cx="600" cy="2165" rx="560" ry="130" fill="url(#aura-bottom)"/>')
+    parts.append(f'<ellipse cx="600" cy="2321" rx="560" ry="130" fill="url(#aura-bottom)"/>')
 
     # Layer 0: Stacked Division Floors
     floors = [
-        (22, 118, 1156, 528, "DIVISION A // INFRASTRUCTURE FOUNDRY", f"CLOUD • KUBERNETES • IAC • CONTROL PLANES [{summary['divisions']['A']} UNITS]", C_AMBER),
-        (22, 668, 1156, 832, "DIVISION B // INTELLIGENCE LABORATORY", f"ZERO-TRUST AI • LLM EVALS • AGENTS • MCP GOVERNANCE [{summary['divisions']['B']} UNITS]", C_GOLD_BRIGHT),
-        (22, 1522, 1156, 540, "DIVISION C // SYSTEMS RESEARCH LABORATORY", f"BENCHMARKING • GEOSPATIAL • COMPUTER VISION [{summary['divisions']['C']} UNITS]", C_ICE),
+        (22, 118, 1156, 684, "DIVISION A // INFRASTRUCTURE FOUNDRY", f"PRE-APPLY GATES • KUBERNETES • IAC • CONTROL PLANES [{summary['divisions']['A']} UNITS]", C_AMBER),
+        (22, 824, 1156, 832, "DIVISION B // INTELLIGENCE LABORATORY", f"ZERO-TRUST AI • LLM EVALS • AGENTS • MCP GOVERNANCE [{summary['divisions']['B']} UNITS]", C_GOLD_BRIGHT),
+        (22, 1678, 1156, 540, "DIVISION C // SYSTEMS RESEARCH LABORATORY", f"BENCHMARKING • GEOSPATIAL • COMPUTER VISION [{summary['divisions']['C']} UNITS]", C_ICE),
     ]
     for fx, fy, fw, fh, title, sub, accent in floors:
         parts.append(
@@ -329,24 +335,26 @@ def generate_svg(data: dict) -> str:
     # Layer 1: High-Glow Dual-Rail Industrial Network Fabric + Spines
     parts.append('<g id="layer-ambient-network">')
     busbars = [
-        # Division A
-        (42, 312, 1158, 312, C_AMBER, "flow-slow"),
-        (42, 322, 1158, 322, C_GOLD_BRIGHT, "flow-fast"),
+        # Division A Admission Rail & Dual Rails
+        (42, 242, 326, 242, C_GOLD_BRIGHT, "flow-fast"),
+        (874, 242, 1158, 242, C_GOLD_BRIGHT, "flow-rev"),
+        (42, 468, 1158, 468, C_AMBER, "flow-slow"),
+        (42, 478, 1158, 478, C_GOLD_BRIGHT, "flow-fast"),
         # Division B Gateway Rail & Split Rails
-        (42, 792, 326, 792, C_GREEN_BRIGHT, "flow-fast"),
-        (874, 792, 1158, 792, C_GREEN_BRIGHT, "flow-rev"),
-        (42, 1018, 512, 1018, C_GOLD, "flow-med"),
-        (42, 1028, 512, 1028, C_ICE, "flow-rev"),
-        (688, 1018, 1158, 1018, C_GOLD, "flow-rev"),
-        (688, 1028, 1158, 1028, C_ICE, "flow-med"),
-        (42, 1322, 1158, 1322, C_GOLD_BRIGHT, "flow-med"),
+        (42, 948, 326, 948, C_GREEN_BRIGHT, "flow-fast"),
+        (874, 948, 1158, 948, C_GREEN_BRIGHT, "flow-rev"),
+        (42, 1174, 512, 1174, C_GOLD, "flow-med"),
+        (42, 1184, 512, 1184, C_ICE, "flow-rev"),
+        (688, 1174, 1158, 1174, C_GOLD, "flow-rev"),
+        (688, 1184, 1158, 1184, C_ICE, "flow-med"),
+        (42, 1478, 1158, 1478, C_GOLD_BRIGHT, "flow-med"),
         # Division C
-        (42, 1720, 1158, 1720, C_ICE, "flow-fast"),
-        (42, 1730, 1158, 1730, C_GREEN_BRIGHT, "flow-med"),
+        (42, 1876, 1158, 1876, C_ICE, "flow-fast"),
+        (42, 1886, 1158, 1886, C_GREEN_BRIGHT, "flow-med"),
         # 3 Illuminated Vertical Inter-Division Spines
-        (312, 154, 312, 2084, C_AMBER, "flow-slow"),
-        (600, 154, 600, 2084, C_GOLD_BRIGHT, "flow-fast"),
-        (884, 154, 884, 2084, C_ICE, "flow-med"),
+        (312, 154, 312, 2240, C_AMBER, "flow-slow"),
+        (600, 154, 600, 2240, C_GOLD_BRIGHT, "flow-fast"),
+        (884, 154, 884, 2240, C_ICE, "flow-med"),
     ]
     for bx1, by1, bx2, by2, col, cls in busbars:
         parts.append(f'<line x1="{bx1}" y1="{by1}" x2="{bx2}" y2="{by2}" stroke="#121a27" stroke-width="5.2"/>')
@@ -354,7 +362,7 @@ def generate_svg(data: dict) -> str:
         parts.append(f'<line x1="{bx1}" y1="{by1}" x2="{bx2}" y2="{by2}" stroke="{col}" stroke-opacity="0.68" stroke-width="1.5" class="{cls}"/>')
 
     for sx, scol, sdur in [(312, C_AMBER, 4.9), (600, C_GOLD_BRIGHT, 3.2), (884, C_ICE, 4.1)]:
-        sd = f"M {sx} 154 L {sx} 2084"
+        sd = f"M {sx} 154 L {sx} 2240"
         parts.append(render_particle(sd, sdur, -0.4, scol, 3.2, glow=True))
         parts.append(render_particle(sd, sdur * 1.4, -2.0, C_GREEN_BRIGHT, 2.3, "rect", glow=True))
         parts.append(render_particle(sd, sdur * 1.8, -3.2, C_WHITE, 2.0))
@@ -362,21 +370,25 @@ def generate_svg(data: dict) -> str:
     for idx, u in enumerate(units):
         p = pos[u["name"]]
         div = u["division"]
-        if p.get("featured"):
-            d_in = make_curved_conduit(600, 646, 600, p["y"], "bezier")
+        if p.get("featured") and div == "A":
+            d_in = make_curved_conduit(600, 154, 600, p["y"], "bezier")
+            d_out = make_curved_conduit(600, p["y"] + p["h"], 600, 468, "bezier")
+            col, cls = C_GOLD_BRIGHT, "flow-fast"
+        elif p.get("featured"):
+            d_in = make_curved_conduit(600, 802, 600, p["y"], "bezier")
             d_out = make_curved_conduit(600, p["y"] + p["h"], HUB_X, HUB_Y, "bezier")
             col, cls = C_GREEN_BRIGHT, "flow-fast"
         elif div == "A":
-            d_in = make_curved_conduit(p["cx"] - 36, 312, p["cx"] - 36, p["y"], "chamfer")
-            d_out = make_curved_conduit(p["cx"] + 36, p["y"] + p["h"], p["cx"] + 36, 322, "chamfer")
+            d_in = make_curved_conduit(p["cx"] - 36, 468, p["cx"] - 36, p["y"], "chamfer")
+            d_out = make_curved_conduit(p["cx"] + 36, p["y"] + p["h"], p["cx"] + 36, 478, "chamfer")
             col, cls = C_AMBER, "flow-med"
         elif div == "B":
             d_in = make_curved_conduit(p["cx"], p["cy"], HUB_X, HUB_Y, "bezier")
-            d_out = make_curved_conduit(p["cx"] + 30, p["y"] + p["h"], p["cx"] + 30, 1322, "chamfer")
+            d_out = make_curved_conduit(p["cx"] + 30, p["y"] + p["h"], p["cx"] + 30, 1478, "chamfer")
             col, cls = C_GOLD, "flow-slow"
         else:
-            d_in = make_curved_conduit(p["cx"] - 36, 1720, p["cx"] - 36, p["y"], "chamfer")
-            d_out = make_curved_conduit(p["cx"] + 36, p["y"] + p["h"], p["cx"] + 36, 1730, "chamfer")
+            d_in = make_curved_conduit(p["cx"] - 36, 1876, p["cx"] - 36, p["y"], "chamfer")
+            d_out = make_curved_conduit(p["cx"] + 36, p["y"] + p["h"], p["cx"] + 36, 1886, "chamfer")
             col, cls = C_ICE, "flow-fast"
 
         parts.append(f'<path d="{d_in}" fill="none" stroke="#131c2a" stroke-width="3.8"/>')
@@ -403,8 +415,8 @@ def generate_svg(data: dict) -> str:
         tx = tp["cx"] - (18 if sp["cx"] < tp["cx"] else -18)
         ty = tp["cy"]
         d = make_curved_conduit(sx, sy, tx, ty, "bezier")
-        is_gw = (s_name == "llm-gateway-guardrails" or t_name == "llm-gateway-guardrails")
-        lcol = C_GREEN_BRIGHT if is_gw else C_GOLD_BRIGHT
+        is_gw = s_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier") or t_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier")
+        lcol = C_GREEN_BRIGHT if ("Llm-Gateway-Guardrails" in (s_name, t_name)) else C_GOLD_BRIGHT
 
         parts.append(f'<path d="{d}" fill="none" stroke="#0d131d" stroke-width="6.4"/>')
         parts.append(f'<path d="{d}" fill="none" stroke="{lcol}" stroke-opacity="0.28" stroke-width="3.8"/>')
@@ -421,11 +433,12 @@ def generate_svg(data: dict) -> str:
         parts.append(render_particle(d, dur3, beg3, C_ICE if is_gw else C_GREEN_BRIGHT, 2.0))
 
     junctions = [
-        (312, 312, C_AMBER), (600, 312, C_GOLD_BRIGHT), (884, 312, C_AMBER),
-        (312, 792, C_GREEN_BRIGHT), (884, 792, C_GREEN_BRIGHT),
-        (312, 1018, C_GOLD_BRIGHT), (884, 1018, C_GOLD_BRIGHT),
-        (312, 1322, C_GOLD_BRIGHT), (600, 1322, C_GOLD_BRIGHT), (884, 1322, C_GOLD_BRIGHT),
-        (312, 1720, C_ICE), (600, 1720, C_GREEN_BRIGHT), (884, 1720, C_ICE),
+        (312, 242, C_GOLD_BRIGHT), (884, 242, C_GOLD_BRIGHT),
+        (312, 468, C_AMBER), (600, 468, C_GOLD_BRIGHT), (884, 468, C_AMBER),
+        (312, 948, C_GREEN_BRIGHT), (884, 948, C_GREEN_BRIGHT),
+        (312, 1174, C_GOLD_BRIGHT), (884, 1174, C_GOLD_BRIGHT),
+        (312, 1478, C_GOLD_BRIGHT), (600, 1478, C_GOLD_BRIGHT), (884, 1478, C_GOLD_BRIGHT),
+        (312, 1876, C_ICE), (600, 1876, C_GREEN_BRIGHT), (884, 1876, C_ICE),
     ]
     for jx, jy, jcol in junctions:
         parts.append(
@@ -434,20 +447,20 @@ def generate_svg(data: dict) -> str:
         )
     parts.append("</g>")
 
-    # Layer 3: Glowing Bottom Output Network & Live Throughput Waveform (y: 2084..2256)
+    # Layer 3: Glowing Bottom Output Network & Live Throughput Waveform (y: 2240..2412)
     wave_d = (
-        "M 42 2130 L 140 2130 L 160 2116 L 178 2142 L 198 2108 L 218 2130 L 340 2130 "
-        "L 360 2118 L 380 2140 L 400 2112 L 420 2130 L 560 2130 L 580 2114 L 600 2146 "
-        "L 620 2106 L 640 2130 L 790 2130 L 810 2118 L 828 2142 L 848 2110 L 868 2130 "
-        "L 1010 2130 L 1030 2116 L 1048 2140 L 1068 2114 L 1088 2130 L 1158 2130"
+        "M 42 2286 L 140 2286 L 160 2272 L 178 2298 L 198 2264 L 218 2286 L 340 2286 "
+        "L 360 2274 L 380 2296 L 400 2268 L 420 2286 L 560 2286 L 580 2270 L 600 2302 "
+        "L 620 2262 L 640 2286 L 790 2286 L 810 2274 L 828 2298 L 848 2266 L 868 2286 "
+        "L 1010 2286 L 1030 2272 L 1048 2296 L 1068 2270 L 1088 2286 L 1158 2286"
     )
     parts.append('<g id="layer-bottom-network">')
     parts.append(
-        f'<rect x="22" y="2084" width="1156" height="172" rx="8" fill="{C_PANEL}" fill-opacity="0.92" stroke="#223146" stroke-width="1.5"/>'
-        f'<rect x="22" y="2084" width="220" height="2.2" fill="url(#sweep-grad)">'
+        f'<rect x="22" y="2240" width="1156" height="172" rx="8" fill="{C_PANEL}" fill-opacity="0.92" stroke="#223146" stroke-width="1.5"/>'
+        f'<rect x="22" y="2240" width="220" height="2.2" fill="url(#sweep-grad)">'
         f'  <animate attributeName="x" values="22;958;22" dur="5.8s" repeatCount="indefinite"/>'
         f'</rect>'
-        f'<text x="42" y="2108" class="mono" font-size="13" font-weight="700" fill="{C_GOLD_BRIGHT}" letter-spacing="1.2">OUTPUT TELEMETRY &amp; ARTIFACT CONVERGENCE BUS</text>'
+        f'<text x="42" y="2264" class="mono" font-size="13" font-weight="700" fill="{C_GOLD_BRIGHT}" letter-spacing="1.2">OUTPUT TELEMETRY &amp; ARTIFACT CONVERGENCE BUS</text>'
         f'<path d="{wave_d}" fill="none" stroke="{C_ICE}" stroke-opacity="0.3" stroke-width="1.4"/>'
         f'<path d="{wave_d}" fill="none" stroke="{C_GREEN_BRIGHT}" stroke-opacity="0.82" stroke-width="1.4" class="flow-fast" filter="url(#glow-soft)"/>'
     )
@@ -455,10 +468,10 @@ def generate_svg(data: dict) -> str:
     parts.append(render_particle(wave_d, 5.2, -1.9, C_ICE, 2.2, glow=True))
 
     manifolds = [
-        (170, 2178, "K8S / IAC BUS", C_AMBER),
-        (456, 2178, "EVAL MANIFOLD", C_GOLD_BRIGHT),
-        (744, 2178, "MCP &amp; GUARDRAIL", C_ICE),
-        (1030, 2178, "SYSTEMS &amp; CV STREAM", C_GREEN_BRIGHT),
+        (170, 2334, "K8S / IAC BUS", C_AMBER),
+        (456, 2334, "EVAL MANIFOLD", C_GOLD_BRIGHT),
+        (744, 2334, "MCP &amp; GUARDRAIL", C_ICE),
+        (1030, 2334, "SYSTEMS &amp; CV STREAM", C_GREEN_BRIGHT),
     ]
     for mx, my, mlabel, mcol in manifolds:
         parts.append(
@@ -467,13 +480,13 @@ def generate_svg(data: dict) -> str:
         )
 
     trunk_paths = [
-        (312, 2040, 170, 2152, C_AMBER, 2.0),
-        (312, 2040, 456, 2152, C_GOLD_BRIGHT, 2.5),
-        (884, 2040, 744, 2152, C_ICE, 1.9),
-        (884, 2040, 1030, 2152, C_GREEN_BRIGHT, 2.4),
-        (292, 2178, 334, 2178, C_GOLD_BRIGHT, 1.5),
-        (578, 2178, 622, 2178, C_ICE, 1.7),
-        (866, 2178, 908, 2178, C_GREEN_BRIGHT, 1.4),
+        (312, 2196, 170, 2308, C_AMBER, 2.0),
+        (312, 2196, 456, 2308, C_GOLD_BRIGHT, 2.5),
+        (884, 2196, 744, 2308, C_ICE, 1.9),
+        (884, 2196, 1030, 2308, C_GREEN_BRIGHT, 2.4),
+        (292, 2334, 334, 2334, C_GOLD_BRIGHT, 1.5),
+        (578, 2334, 622, 2334, C_ICE, 1.7),
+        (866, 2334, 908, 2334, C_GREEN_BRIGHT, 1.4),
     ]
     for i, (x1, y1, x2, y2, col, dur) in enumerate(trunk_paths):
         d = make_curved_conduit(x1, y1, x2, y2, "bezier")
@@ -482,7 +495,7 @@ def generate_svg(data: dict) -> str:
         parts.append(render_particle(d, dur * 1.5, -i * 0.7, C_WHITE, 2.2, "rect"))
 
     parts.append(
-        f'<text x="42" y="2238" class="mono" font-size="11" fill="{C_MUTED}">SOURCE: GITHUB API ({escape(data["owner"])}) • SNAPSHOT: {escape(data["generated_at"])} • SOLID GLOW = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>'
+        f'<text x="42" y="2394" class="mono" font-size="11" fill="{C_MUTED}">SOURCE: GITHUB API ({escape(data["owner"])}) • SNAPSHOT: {escape(data["generated_at"])} • SOLID GLOW = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>'
     )
     parts.append("</g>")
 
@@ -524,10 +537,12 @@ def generate_svg(data: dict) -> str:
         parts.append(f'<g id="unit-{escape(name)}">')
 
         if is_feat:
+            fcol = p.get("featured_color", C_GREEN_BRIGHT)
+            fbadge = p.get("featured_badge", "FEATURED GATEWAY")
             parts.append(
-                f'<rect class="unit-shell" x="{x}" y="{y}" width="{w}" height="{h}" rx="7" fill="url(#featured-grad)" stroke="{C_GREEN_BRIGHT}" stroke-opacity="0.88" stroke-width="1.9" filter="url(#glow-soft)"/>'
-                f'<rect x="{x}" y="{y}" width="6" height="{h}" rx="2" fill="{C_GREEN_BRIGHT}"/>'
-                f'<text x="{x+w-16}" y="{y+25}" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="{C_GOLD_BRIGHT}" letter-spacing="0.8">NEW // ZERO-TRUST GATEWAY</text>'
+                f'<rect class="unit-shell" x="{x}" y="{y}" width="{w}" height="{h}" rx="7" fill="url(#featured-grad)" stroke="{fcol}" stroke-opacity="0.88" stroke-width="1.9" filter="url(#glow-soft)"/>'
+                f'<rect x="{x}" y="{y}" width="6" height="{h}" rx="2" fill="{fcol}"/>'
+                f'<text x="{x+w-16}" y="{y+25}" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="{fcol}" letter-spacing="0.8">{escape(fbadge)}</text>'
             )
         else:
             parts.append(

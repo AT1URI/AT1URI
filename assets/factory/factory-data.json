@@ -1,22 +1,22 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-25T22:15:14Z",
+  "generated_at": "2026-12-26T02:49:38Z",
   "summary": {
-    "total_units": 37,
+    "total_units": 38,
     "divisions": {
-      "A": 12,
+      "A": 13,
       "B": 15,
       "C": 10
     },
     "ci_counts": {
-      "passing": 21,
+      "passing": 22,
       "failing": 6,
       "warning": 1,
       "running": 0,
       "configured_no_runs": 1,
       "none": 8
     },
-    "total_workflows": 87
+    "total_workflows": 88
   },
   "architectural_links": [
     {
@@ -36,7 +36,7 @@
     },
     {
       "source": "Gitops-OTel-chaos-platform",
-      "target": "target-reconciliation-service",
+      "target": "Target-Reconciliation-Service",
       "relation": "chaos-reconcile"
     },
     {
@@ -51,38 +51,63 @@
     },
     {
       "source": "Azure-Zero-Trust-Aks",
-      "target": "target-reconciliation-service",
+      "target": "Target-Reconciliation-Service",
       "relation": "zero-trust-k8s"
     },
     {
-      "source": "immutable-edge-to-rds",
+      "source": "Immutable-Edge-To-Rds",
       "target": "Privatelink-Serverless-api",
       "relation": "aws-zero-trust"
     },
     {
-      "source": "immutable-edge-to-rds",
+      "source": "Immutable-Edge-To-Rds",
       "target": "Terraform-aws-ecs-blue-green",
       "relation": "immutable-deploy"
     },
     {
       "source": "Terraform-Org-Governance",
-      "target": "immutable-edge-to-rds",
+      "target": "Immutable-Edge-To-Rds",
       "relation": "kms-org-guardrails"
     },
     {
-      "source": "cloudfront-origin-shield-iac",
-      "target": "immutable-edge-to-rds",
+      "source": "Cloudfront-Origin-Shield-Iac",
+      "target": "Immutable-Edge-To-Rds",
       "relation": "origin-guard-edge"
     },
     {
-      "source": "cloudfront-origin-shield-iac",
+      "source": "Cloudfront-Origin-Shield-Iac",
       "target": "Privatelink-Serverless-api",
       "relation": "waf-aurora-v2"
     },
     {
-      "source": "cloudfront-origin-shield-iac",
+      "source": "Cloudfront-Origin-Shield-Iac",
       "target": "RouteKernel",
       "relation": "rate-limit-proxy"
+    },
+    {
+      "source": "Declarative-Change-Verifier",
+      "target": "Terraform-Org-Governance",
+      "relation": "opa-rego-gate"
+    },
+    {
+      "source": "Declarative-Change-Verifier",
+      "target": "Terraform-aws-ecs-blue-green",
+      "relation": "plan-admission"
+    },
+    {
+      "source": "Declarative-Change-Verifier",
+      "target": "Cloudfront-Origin-Shield-Iac",
+      "relation": "drift-reconcile"
+    },
+    {
+      "source": "Declarative-Change-Verifier",
+      "target": "Immutable-Edge-To-Rds",
+      "relation": "kms-state-lock"
+    },
+    {
+      "source": "Declarative-Change-Verifier",
+      "target": "Eval-Boundary-Controller",
+      "relation": "blast-radius"
     },
     {
       "source": "Model-Lens",
@@ -91,7 +116,7 @@
     },
     {
       "source": "Eks-Slo-Platform",
-      "target": "target-reconciliation-service",
+      "target": "Target-Reconciliation-Service",
       "relation": "reconciles"
     },
     {
@@ -135,13 +160,13 @@
       "relation": "cost-telemetry"
     },
     {
-      "source": "mcp-authz-proxy",
+      "source": "Mcp-Authz-Proxy",
       "target": "Mcp-Server-Atlas",
       "relation": "governs"
     },
     {
       "source": "Agentcore-Architecture-Harness",
-      "target": "mcp-authz-proxy",
+      "target": "Mcp-Authz-Proxy",
       "relation": "uses-mcp"
     },
     {
@@ -175,27 +200,27 @@
       "relation": "agent-graph"
     },
     {
-      "source": "llm-gateway-guardrails",
+      "source": "Llm-Gateway-Guardrails",
       "target": "Eks-Slo-Platform",
       "relation": "distroless-eks"
     },
     {
-      "source": "llm-gateway-guardrails",
-      "target": "mcp-authz-proxy",
+      "source": "Llm-Gateway-Guardrails",
+      "target": "Mcp-Authz-Proxy",
       "relation": "zero-trust-ai"
     },
     {
-      "source": "llm-gateway-guardrails",
+      "source": "Llm-Gateway-Guardrails",
       "target": "Model-Lens",
       "relation": "token-telemetry"
     },
     {
-      "source": "llm-gateway-guardrails",
+      "source": "Llm-Gateway-Guardrails",
       "target": "LLM-Hallucination-Detector",
       "relation": "pre-egress-guard"
     },
     {
-      "source": "llm-gateway-guardrails",
+      "source": "Llm-Gateway-Guardrails",
       "target": "Token-Tariff",
       "relation": "rpm-tpm-budget"
     },
@@ -233,9 +258,9 @@
   "units": [
     {
       "division": "A",
-      "name": "target-reconciliation-service",
+      "name": "Target-Reconciliation-Service",
       "role": "K8s Reliability Control Plane",
-      "url": "https://github.com/AT1URI/target-reconciliation-service",
+      "url": "https://github.com/AT1URI/Target-Reconciliation-Service",
       "description": "Kubernetes-native reliability control plane orchestrating policy-driven reconciliation, automated workload recovery, failure remediation, and auditable infrastructure operations.",
       "language": "Go",
       "languages": [
@@ -247,7 +272,7 @@
       ],
       "stars": 109,
       "forks": 1,
-      "pushed_at": "2026-12-25T04:07:49Z",
+      "pushed_at": "2026-12-26T02:21:42Z",
       "default_branch": "main",
       "workflow_count": 1,
       "workflows": [
@@ -263,21 +288,21 @@
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-25T04:07:52Z"
+          "created_at": "2026-12-26T02:21:45Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2026-12-25T04:07:49Z"
+          "created_at": "2026-12-26T02:21:33Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-24T03:27:46Z"
+          "created_at": "2026-12-25T04:07:52Z"
         }
       ],
       "ci_state": "passing",
@@ -297,7 +322,7 @@
         "HCL",
         "Dockerfile"
       ],
-      "stars": 63,
+      "stars": 65,
       "forks": 0,
       "pushed_at": "2026-12-17T05:25:38Z",
       "default_branch": "main",
@@ -594,7 +619,7 @@
         "Dockerfile",
         "HTML"
       ],
-      "stars": 41,
+      "stars": 44,
       "forks": 0,
       "pushed_at": "2026-12-19T05:21:28Z",
       "default_branch": "main",
@@ -696,9 +721,9 @@
     },
     {
       "division": "A",
-      "name": "immutable-edge-to-rds",
+      "name": "Immutable-Edge-To-Rds",
       "role": "Zero-SSH AWS 3-Tier Go/RDS",
-      "url": "https://github.com/AT1URI/immutable-edge-to-rds",
+      "url": "https://github.com/AT1URI/Immutable-Edge-To-Rds",
       "description": "Zero-SSH AWS 3-tier platform featuring a zero-dependency Go auth API, Packer AL2023 golden AMIs with strict systemd sandboxing, rolling ASG Instance Refresh, KMS-encrypted private RDS MySQL 8.4, and Trivy-gated OpenTofu IaC.",
       "language": "Go",
       "languages": [
@@ -733,9 +758,9 @@
     },
     {
       "division": "A",
-      "name": "cloudfront-origin-shield-iac",
+      "name": "Cloudfront-Origin-Shield-Iac",
       "role": "CloudFront Shield + Rust Guard",
-      "url": "https://github.com/AT1URI/cloudfront-origin-shield-iac",
+      "url": "https://github.com/AT1URI/Cloudfront-Origin-Shield-Iac",
       "description": "Triple-layer AWS CloudFront Origin Shield defense with WAFv2, private ASG + Aurora Serverless v2 OpenTofu IaC, and a static Distroless Rust origin-guard proxy enforcing constant-time X-Origin-Verify and token-bucket rate limiting.",
       "language": "HCL",
       "languages": [
@@ -770,6 +795,50 @@
       "latest_release": null
     },
     {
+      "division": "A",
+      "name": "Declarative-Change-Verifier",
+      "role": "Pre-Apply IaC Gate & Reconciler",
+      "url": "https://github.com/AT1URI/Declarative-Change-Verifier",
+      "description": "Pre-apply admission gate and drift reconciler for OpenTofu/Terraform plans \u2014 scores blast radius from plan JSON, blocks wildcard ingress/unencrypted DBs with exit code 2, pairs with OPA/Rego and KMS-locked S3 state bootstrap across GitLab CI and GitHub Actions.",
+      "language": "Go",
+      "languages": [
+        "Go",
+        "HCL",
+        "Open Policy Agent",
+        "Makefile"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-26T02:28:07Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "CI - Go Race Test, Admission Smoke & Trivy IaC",
+          "path": ".github/workflows/ci.yaml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "CI - Go Race Test, Admission Smoke & Trivy IaC",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-12-26T02:28:09Z"
+        },
+        {
+          "name": "CI - Go Race Test, Admission Smoke & Trivy IaC",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "push",
+          "created_at": "2026-12-26T02:27:41Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
       "division": "B",
       "name": "LLM-Hallucination-Detector",
       "role": "Sub-ms Fact Verification",
@@ -785,7 +854,7 @@
       ],
       "stars": 0,
       "forks": 1,
-      "pushed_at": "2026-12-25T04:07:22Z",
+      "pushed_at": "2026-12-26T02:20:28Z",
       "default_branch": "main",
       "workflow_count": 3,
       "workflows": [
@@ -807,25 +876,25 @@
       ],
       "recent_runs": [
         {
+          "name": "CI / Verification Pipeline",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-12-26T02:20:31Z"
+        },
+        {
           "name": "Security Analysis",
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-25T04:07:24Z"
+          "created_at": "2026-12-26T02:20:31Z"
         },
         {
           "name": "CI / Verification Pipeline",
           "status": "completed",
           "conclusion": "success",
-          "event": "push",
-          "created_at": "2026-12-25T04:07:24Z"
-        },
-        {
-          "name": "Security Analysis",
-          "status": "completed",
-          "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2026-12-25T04:07:21Z"
+          "created_at": "2026-12-26T02:20:23Z"
         }
       ],
       "ci_state": "passing",
@@ -855,9 +924,9 @@
     },
     {
       "division": "B",
-      "name": "mcp-authz-proxy",
+      "name": "Mcp-Authz-Proxy",
       "role": "MCP Zero-Trust Authz Proxy",
-      "url": "https://github.com/AT1URI/mcp-authz-proxy",
+      "url": "https://github.com/AT1URI/Mcp-Authz-Proxy",
       "description": "An authorization boundary for MCP tools\u2014built in Go to enforce who can execute what, isolate credentials, and make every approved action traceable.",
       "language": "Go",
       "languages": [
@@ -1266,7 +1335,7 @@
         }
       ],
       "ci_state": "passing",
-      "latest_release": null
+      "latest_release": "v0.0.1"
     },
     {
       "division": "B",
@@ -1396,21 +1465,21 @@
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-25T20:43:52Z"
+          "created_at": "2026-12-26T01:27:20Z"
         },
         {
           "name": "Issue to pull request",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-25T17:56:48Z"
+          "created_at": "2026-12-25T23:13:13Z"
         },
         {
-          "name": "Website",
+          "name": "Tidy",
           "status": "completed",
-          "conclusion": "failure",
-          "event": "schedule",
-          "created_at": "2026-12-25T17:44:12Z"
+          "conclusion": "success",
+          "event": "workflow_run",
+          "created_at": "2026-12-25T23:00:44Z"
         }
       ],
       "ci_state": "passing",
@@ -1602,9 +1671,9 @@
     },
     {
       "division": "B",
-      "name": "llm-gateway-guardrails",
+      "name": "Llm-Gateway-Guardrails",
       "role": "Zero-Trust AI Inference Gateway",
-      "url": "https://github.com/AT1URI/llm-gateway-guardrails",
+      "url": "https://github.com/AT1URI/Llm-Gateway-Guardrails",
       "description": "Zero-trust AI inference control plane \u2014 scrubs leaked keys and PII before prompts leave the VPC, enforces token-bucket RPM/TPM budgets, trips circuit breakers across LLM providers, and ships as a signed Distroless EKS workload.",
       "language": "Rust",
       "languages": [
