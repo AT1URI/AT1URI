@@ -1,22 +1,22 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-26T21:08:17Z",
+  "generated_at": "2026-12-27T00:39:36Z",
   "summary": {
-    "total_units": 38,
+    "total_units": 39,
     "divisions": {
       "A": 13,
       "B": 15,
-      "C": 10
+      "C": 11
     },
     "ci_counts": {
-      "passing": 21,
-      "failing": 7,
+      "passing": 23,
+      "failing": 6,
       "warning": 1,
       "running": 0,
       "configured_no_runs": 1,
       "none": 8
     },
-    "total_workflows": 90
+    "total_workflows": 91
   },
   "architectural_links": [
     {
@@ -253,6 +253,31 @@
       "source": "BackSeat",
       "target": "EDWIN",
       "relation": "perception-stream"
+    },
+    {
+      "source": "Blackbox-Burnrate-Monitor",
+      "target": "Eks-Slo-Platform",
+      "relation": "slo-burnrate"
+    },
+    {
+      "source": "Blackbox-Burnrate-Monitor",
+      "target": "Gitops-OTel-chaos-platform",
+      "relation": "otel-probes"
+    },
+    {
+      "source": "Blackbox-Burnrate-Monitor",
+      "target": "Target-Reconciliation-Service",
+      "relation": "alert-reconcile"
+    },
+    {
+      "source": "Blackbox-Burnrate-Monitor",
+      "target": "CoreMach9",
+      "relation": "http-probing"
+    },
+    {
+      "source": "Blackbox-Burnrate-Monitor",
+      "target": "FrameworkFaceoff",
+      "relation": "latency-slo"
     }
   ],
   "units": [
@@ -272,7 +297,7 @@
       ],
       "stars": 109,
       "forks": 1,
-      "pushed_at": "2026-12-26T03:13:14Z",
+      "pushed_at": "2026-12-27T00:17:10Z",
       "default_branch": "main",
       "workflow_count": 1,
       "workflows": [
@@ -288,21 +313,21 @@
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-26T03:13:17Z"
+          "created_at": "2026-12-27T00:17:08Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2026-12-26T03:05:25Z"
+          "created_at": "2026-12-27T00:17:05Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-26T03:05:06Z"
+          "created_at": "2026-12-27T00:17:02Z"
         }
       ],
       "ci_state": "passing",
@@ -624,7 +649,7 @@
         "Dockerfile",
         "HTML"
       ],
-      "stars": 47,
+      "stars": 48,
       "forks": 0,
       "pushed_at": "2026-12-19T05:21:28Z",
       "default_branch": "main",
@@ -859,7 +884,7 @@
       ],
       "stars": 0,
       "forks": 1,
-      "pushed_at": "2026-12-26T03:13:22Z",
+      "pushed_at": "2026-12-27T00:16:50Z",
       "default_branch": "main",
       "workflow_count": 3,
       "workflows": [
@@ -881,25 +906,25 @@
       ],
       "recent_runs": [
         {
-          "name": "github_actions in /. - Update #1825388472",
+          "name": "Security Analysis",
           "status": "completed",
           "conclusion": "success",
-          "event": "dynamic",
-          "created_at": "2026-12-26T13:21:26Z"
-        },
-        {
-          "name": "go_modules in /. - Update #1825388470",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "dynamic",
-          "created_at": "2026-12-26T13:21:26Z"
+          "event": "push",
+          "created_at": "2026-12-27T00:16:48Z"
         },
         {
           "name": "CI / Verification Pipeline",
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-26T03:13:18Z"
+          "created_at": "2026-12-27T00:16:48Z"
+        },
+        {
+          "name": "Security Analysis",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "pull_request",
+          "created_at": "2026-12-27T00:16:44Z"
         }
       ],
       "ci_state": "passing",
@@ -1340,7 +1365,7 @@
         }
       ],
       "ci_state": "passing",
-      "latest_release": null
+      "latest_release": "v0.0.1"
     },
     {
       "division": "B",
@@ -1466,28 +1491,28 @@
       ],
       "recent_runs": [
         {
-          "name": "Website",
-          "status": "completed",
-          "conclusion": "failure",
-          "event": "schedule",
-          "created_at": "2026-12-26T20:52:34Z"
-        },
-        {
           "name": "Issue to pull request",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-26T20:29:26Z"
+          "created_at": "2026-12-27T00:07:39Z"
         },
         {
           "name": "Thank contributors",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-26T20:14:47Z"
+          "created_at": "2026-12-26T23:51:40Z"
+        },
+        {
+          "name": "Tidy",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "workflow_run",
+          "created_at": "2026-12-26T21:57:34Z"
         }
       ],
-      "ci_state": "failing",
+      "ci_state": "passing",
       "latest_release": null
     },
     {
@@ -2152,6 +2177,42 @@
       "workflows": [],
       "recent_runs": [],
       "ci_state": "none",
+      "latest_release": null
+    },
+    {
+      "division": "C",
+      "name": "Blackbox-Burnrate-Monitor",
+      "role": "SRE Multi-Window Burn-Rate Prober",
+      "url": "https://github.com/AT1URI/Blackbox-Burnrate-Monitor",
+      "description": "Synthetic blackbox HTTP prober that treats broken JSON contracts and latency breaches as SLO failures \u2014 computes Google SRE multi-window burn-rate alerts (5m/1h & 30m/6h) in a rolling ring buffer and ships as a Cosign-signed Distroless container.",
+      "language": "Rust",
+      "languages": [
+        "Rust",
+        "Dockerfile",
+        "Makefile"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-27T00:30:13Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "CI - Synthetic Prober Tests, Trivy IaC & Signed Distroless Build",
+          "path": ".github/workflows/ci.yaml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "CI - Synthetic Prober Tests, Trivy IaC & Signed Distroless Build",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-12-27T00:30:18Z"
+        }
+      ],
+      "ci_state": "passing",
       "latest_release": null
     }
   ]

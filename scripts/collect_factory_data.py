@@ -55,6 +55,7 @@ INVENTORY = [
     ("C", "BackSeat", "ADAS Perception & Control"),
     ("C", "NeuroMirror", "WebGL 60FPS Neural X-Ray"),
     ("C", "SnapVanish", "Gesture Webcam CV Effects"),
+    ("C", "Blackbox-Burnrate-Monitor", "SRE Multi-Window Burn-Rate Prober"),
 ]
 
 # Verified architectural & domain pipeline relationships across the 38 units.
@@ -106,6 +107,11 @@ ARCHITECTURAL_LINKS = [
     ("EDWIN", "NeuroMirror", "cv-landmarks"),
     ("EDWIN", "SnapVanish", "cv-segmentation"),
     ("BackSeat", "EDWIN", "perception-stream"),
+    ("Blackbox-Burnrate-Monitor", "Eks-Slo-Platform", "slo-burnrate"),
+    ("Blackbox-Burnrate-Monitor", "Gitops-OTel-chaos-platform", "otel-probes"),
+    ("Blackbox-Burnrate-Monitor", "Target-Reconciliation-Service", "alert-reconcile"),
+    ("Blackbox-Burnrate-Monitor", "CoreMach9", "http-probing"),
+    ("Blackbox-Burnrate-Monitor", "FrameworkFaceoff", "latency-slo"),
 ]
 
 
@@ -127,19 +133,21 @@ def gh_get(endpoint: str):
         except urllib.error.URLError:
             return None
 
-    try:
-        res = subprocess.run(
-            ["gh", "api", endpoint],
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-            errors="replace",
-            timeout=15,
-        )
-        if res.returncode == 0 and res.stdout.strip():
-            return json.loads(res.stdout)
-    except Exception:
-        pass
+    for attempt in range(2):
+        try:
+            res = subprocess.run(
+                ["gh", "api", endpoint],
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                timeout=25,
+            )
+            if res.returncode == 0 and res.stdout.strip():
+                return json.loads(res.stdout)
+        except Exception:
+            if attempt == 0:
+                continue
     return None
 
 
@@ -215,7 +223,7 @@ def collect_unit(item):
 
 
 def main():
-    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
         units = list(ex.map(collect_unit, INVENTORY))
 
     summary = {

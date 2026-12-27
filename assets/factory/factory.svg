@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 2436" width="100%" height="100%" role="img" aria-label="AT1URI CONVERGENCE">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 2592" width="100%" height="100%" role="img" aria-label="AT1URI CONVERGENCE">
 
   <defs>
     <pattern id="grid-minor" width="30" height="30" patternUnits="userSpaceOnUse">
@@ -82,16 +82,17 @@
     }
   </style>
 
-<rect width="1200" height="2436" fill="#05070b"/>
-<rect width="1200" height="2436" fill="url(#bg-vignette)"/>
-<rect width="1200" height="2436" fill="url(#grid-major)" opacity="0.9"/>
+<rect width="1200" height="2592" fill="#05070b"/>
+<rect width="1200" height="2592" fill="url(#bg-vignette)"/>
+<rect width="1200" height="2592" fill="url(#grid-major)" opacity="0.9"/>
 <ellipse cx="600" cy="242" rx="460" ry="170" fill="url(#aura-hub)"/>
 <ellipse cx="600" cy="948" rx="460" ry="180" fill="url(#aura-gateway)"/>
 <circle cx="600" cy="1250" r="260" fill="url(#aura-hub)"/>
-<ellipse cx="600" cy="2321" rx="560" ry="130" fill="url(#aura-bottom)"/>
+<ellipse cx="600" cy="1802" rx="460" ry="165" fill="url(#aura-bottom)"/>
+<ellipse cx="600" cy="2477" rx="560" ry="130" fill="url(#aura-bottom)"/>
 <g id="floor-A"><rect x="22" y="118" width="1156" height="684" rx="8" fill="#0b1018" fill-opacity="0.78" stroke="#1f2c3f" stroke-width="1.5"/><path d="M 22 142 L 42 118 L 1158 118 L 1178 142" fill="none" stroke="#c47d3b" stroke-opacity="0.65" stroke-width="1.6" filter="url(#glow-soft)"/><text x="42" y="146" class="mono" font-size="14.5" font-weight="700" fill="#c47d3b" letter-spacing="1.4">DIVISION A // INFRASTRUCTURE FOUNDRY</text><text x="1158" y="146" text-anchor="end" class="mono" font-size="11.5" fill="#9ba6b5" letter-spacing="0.8">PRE-APPLY GATES • KUBERNETES • IAC • CONTROL PLANES [13 UNITS]</text><line x1="40" y1="160" x2="1160" y2="160" stroke="#c47d3b" stroke-opacity="0.22" stroke-width="1.1"/></g>
 <g id="floor-B"><rect x="22" y="824" width="1156" height="832" rx="8" fill="#0b1018" fill-opacity="0.78" stroke="#1f2c3f" stroke-width="1.5"/><path d="M 22 848 L 42 824 L 1158 824 L 1178 848" fill="none" stroke="#f7d77d" stroke-opacity="0.65" stroke-width="1.6" filter="url(#glow-soft)"/><text x="42" y="852" class="mono" font-size="14.5" font-weight="700" fill="#f7d77d" letter-spacing="1.4">DIVISION B // INTELLIGENCE LABORATORY</text><text x="1158" y="852" text-anchor="end" class="mono" font-size="11.5" fill="#9ba6b5" letter-spacing="0.8">ZERO-TRUST AI • LLM EVALS • AGENTS • MCP GOVERNANCE [15 UNITS]</text><line x1="40" y1="866" x2="1160" y2="866" stroke="#f7d77d" stroke-opacity="0.22" stroke-width="1.1"/></g>
-<g id="floor-C"><rect x="22" y="1678" width="1156" height="540" rx="8" fill="#0b1018" fill-opacity="0.78" stroke="#1f2c3f" stroke-width="1.5"/><path d="M 22 1702 L 42 1678 L 1158 1678 L 1178 1702" fill="none" stroke="#79c0ff" stroke-opacity="0.65" stroke-width="1.6" filter="url(#glow-soft)"/><text x="42" y="1706" class="mono" font-size="14.5" font-weight="700" fill="#79c0ff" letter-spacing="1.4">DIVISION C // SYSTEMS RESEARCH LABORATORY</text><text x="1158" y="1706" text-anchor="end" class="mono" font-size="11.5" fill="#9ba6b5" letter-spacing="0.8">BENCHMARKING • GEOSPATIAL • COMPUTER VISION [10 UNITS]</text><line x1="40" y1="1720" x2="1160" y2="1720" stroke="#79c0ff" stroke-opacity="0.22" stroke-width="1.1"/></g>
+<g id="floor-C"><rect x="22" y="1678" width="1156" height="696" rx="8" fill="#0b1018" fill-opacity="0.78" stroke="#1f2c3f" stroke-width="1.5"/><path d="M 22 1702 L 42 1678 L 1158 1678 L 1178 1702" fill="none" stroke="#79c0ff" stroke-opacity="0.65" stroke-width="1.6" filter="url(#glow-soft)"/><text x="42" y="1706" class="mono" font-size="14.5" font-weight="700" fill="#79c0ff" letter-spacing="1.4">DIVISION C // SYSTEMS RESEARCH LABORATORY</text><text x="1158" y="1706" text-anchor="end" class="mono" font-size="11.5" fill="#9ba6b5" letter-spacing="0.8">SRE PROBERS • BENCHMARKING • GEOSPATIAL • CV [11 UNITS]</text><line x1="40" y1="1720" x2="1160" y2="1720" stroke="#79c0ff" stroke-opacity="0.22" stroke-width="1.1"/></g>
 
   <g id="mcp-eval-hub">
     <circle cx="600" cy="1250" r="50" fill="none" stroke="#f7d77d" stroke-width="1.3" opacity="0.6">
@@ -140,30 +141,36 @@
 <line x1="42" y1="1478" x2="1158" y2="1478" stroke="#121a27" stroke-width="5.2"/>
 <line x1="42" y1="1478" x2="1158" y2="1478" stroke="#f7d77d" stroke-opacity="0.24" stroke-width="3.2"/>
 <line x1="42" y1="1478" x2="1158" y2="1478" stroke="#f7d77d" stroke-opacity="0.68" stroke-width="1.5" class="flow-med"/>
-<line x1="42" y1="1876" x2="1158" y2="1876" stroke="#121a27" stroke-width="5.2"/>
-<line x1="42" y1="1876" x2="1158" y2="1876" stroke="#79c0ff" stroke-opacity="0.24" stroke-width="3.2"/>
-<line x1="42" y1="1876" x2="1158" y2="1876" stroke="#79c0ff" stroke-opacity="0.68" stroke-width="1.5" class="flow-fast"/>
-<line x1="42" y1="1886" x2="1158" y2="1886" stroke="#121a27" stroke-width="5.2"/>
-<line x1="42" y1="1886" x2="1158" y2="1886" stroke="#56d364" stroke-opacity="0.24" stroke-width="3.2"/>
-<line x1="42" y1="1886" x2="1158" y2="1886" stroke="#56d364" stroke-opacity="0.68" stroke-width="1.5" class="flow-med"/>
-<line x1="312" y1="154" x2="312" y2="2240" stroke="#121a27" stroke-width="5.2"/>
-<line x1="312" y1="154" x2="312" y2="2240" stroke="#c47d3b" stroke-opacity="0.24" stroke-width="3.2"/>
-<line x1="312" y1="154" x2="312" y2="2240" stroke="#c47d3b" stroke-opacity="0.68" stroke-width="1.5" class="flow-slow"/>
-<line x1="600" y1="154" x2="600" y2="2240" stroke="#121a27" stroke-width="5.2"/>
-<line x1="600" y1="154" x2="600" y2="2240" stroke="#f7d77d" stroke-opacity="0.24" stroke-width="3.2"/>
-<line x1="600" y1="154" x2="600" y2="2240" stroke="#f7d77d" stroke-opacity="0.68" stroke-width="1.5" class="flow-fast"/>
-<line x1="884" y1="154" x2="884" y2="2240" stroke="#121a27" stroke-width="5.2"/>
-<line x1="884" y1="154" x2="884" y2="2240" stroke="#79c0ff" stroke-opacity="0.24" stroke-width="3.2"/>
-<line x1="884" y1="154" x2="884" y2="2240" stroke="#79c0ff" stroke-opacity="0.68" stroke-width="1.5" class="flow-med"/>
-<circle r="3.2" fill="#c47d3b" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.90s" begin="-0.40s" repeatCount="indefinite" path="M 312 154 L 312 2240"/></circle>
-<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#56d364" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="6.86s" begin="-2.00s" repeatCount="indefinite" path="M 312 154 L 312 2240" rotate="auto"/></rect>
-<circle r="2.0" fill="#edf2f7" opacity="0.96"><animateMotion dur="8.82s" begin="-3.20s" repeatCount="indefinite" path="M 312 154 L 312 2240"/></circle>
-<circle r="3.2" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="3.20s" begin="-0.40s" repeatCount="indefinite" path="M 600 154 L 600 2240"/></circle>
-<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#56d364" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.48s" begin="-2.00s" repeatCount="indefinite" path="M 600 154 L 600 2240" rotate="auto"/></rect>
-<circle r="2.0" fill="#edf2f7" opacity="0.96"><animateMotion dur="5.76s" begin="-3.20s" repeatCount="indefinite" path="M 600 154 L 600 2240"/></circle>
-<circle r="3.2" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.10s" begin="-0.40s" repeatCount="indefinite" path="M 884 154 L 884 2240"/></circle>
-<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#56d364" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="5.74s" begin="-2.00s" repeatCount="indefinite" path="M 884 154 L 884 2240" rotate="auto"/></rect>
-<circle r="2.0" fill="#edf2f7" opacity="0.96"><animateMotion dur="7.38s" begin="-3.20s" repeatCount="indefinite" path="M 884 154 L 884 2240"/></circle>
+<line x1="42" y1="1802" x2="326" y2="1802" stroke="#121a27" stroke-width="5.2"/>
+<line x1="42" y1="1802" x2="326" y2="1802" stroke="#79c0ff" stroke-opacity="0.24" stroke-width="3.2"/>
+<line x1="42" y1="1802" x2="326" y2="1802" stroke="#79c0ff" stroke-opacity="0.68" stroke-width="1.5" class="flow-fast"/>
+<line x1="874" y1="1802" x2="1158" y2="1802" stroke="#121a27" stroke-width="5.2"/>
+<line x1="874" y1="1802" x2="1158" y2="1802" stroke="#79c0ff" stroke-opacity="0.24" stroke-width="3.2"/>
+<line x1="874" y1="1802" x2="1158" y2="1802" stroke="#79c0ff" stroke-opacity="0.68" stroke-width="1.5" class="flow-rev"/>
+<line x1="42" y1="2032" x2="1158" y2="2032" stroke="#121a27" stroke-width="5.2"/>
+<line x1="42" y1="2032" x2="1158" y2="2032" stroke="#79c0ff" stroke-opacity="0.24" stroke-width="3.2"/>
+<line x1="42" y1="2032" x2="1158" y2="2032" stroke="#79c0ff" stroke-opacity="0.68" stroke-width="1.5" class="flow-fast"/>
+<line x1="42" y1="2042" x2="1158" y2="2042" stroke="#121a27" stroke-width="5.2"/>
+<line x1="42" y1="2042" x2="1158" y2="2042" stroke="#56d364" stroke-opacity="0.24" stroke-width="3.2"/>
+<line x1="42" y1="2042" x2="1158" y2="2042" stroke="#56d364" stroke-opacity="0.68" stroke-width="1.5" class="flow-med"/>
+<line x1="312" y1="154" x2="312" y2="2396" stroke="#121a27" stroke-width="5.2"/>
+<line x1="312" y1="154" x2="312" y2="2396" stroke="#c47d3b" stroke-opacity="0.24" stroke-width="3.2"/>
+<line x1="312" y1="154" x2="312" y2="2396" stroke="#c47d3b" stroke-opacity="0.68" stroke-width="1.5" class="flow-slow"/>
+<line x1="600" y1="154" x2="600" y2="2396" stroke="#121a27" stroke-width="5.2"/>
+<line x1="600" y1="154" x2="600" y2="2396" stroke="#f7d77d" stroke-opacity="0.24" stroke-width="3.2"/>
+<line x1="600" y1="154" x2="600" y2="2396" stroke="#f7d77d" stroke-opacity="0.68" stroke-width="1.5" class="flow-fast"/>
+<line x1="884" y1="154" x2="884" y2="2396" stroke="#121a27" stroke-width="5.2"/>
+<line x1="884" y1="154" x2="884" y2="2396" stroke="#79c0ff" stroke-opacity="0.24" stroke-width="3.2"/>
+<line x1="884" y1="154" x2="884" y2="2396" stroke="#79c0ff" stroke-opacity="0.68" stroke-width="1.5" class="flow-med"/>
+<circle r="3.2" fill="#c47d3b" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.90s" begin="-0.40s" repeatCount="indefinite" path="M 312 154 L 312 2396"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#56d364" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="6.86s" begin="-2.00s" repeatCount="indefinite" path="M 312 154 L 312 2396" rotate="auto"/></rect>
+<circle r="2.0" fill="#edf2f7" opacity="0.96"><animateMotion dur="8.82s" begin="-3.20s" repeatCount="indefinite" path="M 312 154 L 312 2396"/></circle>
+<circle r="3.2" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="3.20s" begin="-0.40s" repeatCount="indefinite" path="M 600 154 L 600 2396"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#56d364" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.48s" begin="-2.00s" repeatCount="indefinite" path="M 600 154 L 600 2396" rotate="auto"/></rect>
+<circle r="2.0" fill="#edf2f7" opacity="0.96"><animateMotion dur="5.76s" begin="-3.20s" repeatCount="indefinite" path="M 600 154 L 600 2396"/></circle>
+<circle r="3.2" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.10s" begin="-0.40s" repeatCount="indefinite" path="M 884 154 L 884 2396"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#56d364" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="5.74s" begin="-2.00s" repeatCount="indefinite" path="M 884 154 L 884 2396" rotate="auto"/></rect>
+<circle r="2.0" fill="#edf2f7" opacity="0.96"><animateMotion dur="7.38s" begin="-3.20s" repeatCount="indefinite" path="M 884 154 L 884 2396"/></circle>
 <path d="M 138.0 468.0 L 138.0 393.7 L 138.0 403.7 L 138.0 403.7 L 138.0 413.7 L 138.0 334.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
 <path d="M 138.0 468.0 L 138.0 393.7 L 138.0 403.7 L 138.0 403.7 L 138.0 413.7 L 138.0 334.0" fill="none" stroke="#c47d3b" stroke-opacity="0.58" stroke-width="1.4" class="flow-med"/>
 <path d="M 210.0 462.0 L 210.0 459.7 L 210.0 469.7 L 210.0 469.7 L 210.0 479.7 L 210.0 478.0" fill="none" stroke="#c47d3b" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
@@ -290,51 +297,56 @@
 <path d="M 600.0 802.0 C 600.0 815.1, 600.0 870.9, 600.0 884.0" fill="none" stroke="#56d364" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
 <path d="M 600.0 1012.0 C 600.0 1050.1, 600.0 1211.9, 600.0 1250.0" fill="none" stroke="#56d364" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
 <circle r="2.5" fill="#56d364" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.91s" begin="-0.66s" repeatCount="indefinite" path="M 600.0 802.0 C 600.0 815.1, 600.0 870.9, 600.0 884.0"/></circle>
-<path d="M 138.0 1876.0 L 138.0 1801.7 L 138.0 1811.7 L 138.0 1811.7 L 138.0 1821.7 L 138.0 1742.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
-<path d="M 138.0 1876.0 L 138.0 1801.7 L 138.0 1811.7 L 138.0 1811.7 L 138.0 1821.7 L 138.0 1742.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
-<path d="M 210.0 1870.0 L 210.0 1867.7 L 210.0 1877.7 L 210.0 1877.7 L 210.0 1887.7 L 210.0 1886.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
-<circle r="2.5" fill="#79c0ff" opacity="0.96"><animateMotion dur="2.95s" begin="-1.92s" repeatCount="indefinite" path="M 138.0 1876.0 L 138.0 1801.7 L 138.0 1811.7 L 138.0 1811.7 L 138.0 1821.7 L 138.0 1742.0"/></circle>
-<rect x="-1.9" y="-1.9" width="3.8" height="3.8" rx="1.2" fill="#f7d77d" opacity="0.96"><animateMotion dur="3.69s" begin="-1.34s" repeatCount="indefinite" path="M 210.0 1870.0 L 210.0 1867.7 L 210.0 1877.7 L 210.0 1877.7 L 210.0 1887.7 L 210.0 1886.0" rotate="auto"/></rect>
-<path d="M 422.0 1876.0 L 422.0 1805.5 L 422.0 1815.5 L 422.0 1815.5 L 422.0 1825.5 L 422.0 1750.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
-<path d="M 422.0 1876.0 L 422.0 1805.5 L 422.0 1815.5 L 422.0 1815.5 L 422.0 1825.5 L 422.0 1750.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
-<path d="M 494.0 1878.0 L 494.0 1871.8 L 494.0 1881.8 L 494.0 1881.8 L 494.0 1891.8 L 494.0 1886.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
-<circle r="2.5" fill="#79c0ff" opacity="0.96"><animateMotion dur="3.23s" begin="-2.71s" repeatCount="indefinite" path="M 422.0 1876.0 L 422.0 1805.5 L 422.0 1815.5 L 422.0 1815.5 L 422.0 1825.5 L 422.0 1750.0"/></circle>
-<path d="M 706.0 1876.0 L 706.0 1801.7 L 706.0 1811.7 L 706.0 1811.7 L 706.0 1821.7 L 706.0 1742.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
-<path d="M 706.0 1876.0 L 706.0 1801.7 L 706.0 1811.7 L 706.0 1811.7 L 706.0 1821.7 L 706.0 1742.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
-<path d="M 778.0 1870.0 L 778.0 1867.7 L 778.0 1877.7 L 778.0 1877.7 L 778.0 1887.7 L 778.0 1886.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
-<circle r="2.5" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="3.99s" begin="-1.61s" repeatCount="indefinite" path="M 706.0 1876.0 L 706.0 1801.7 L 706.0 1811.7 L 706.0 1811.7 L 706.0 1821.7 L 706.0 1742.0"/></circle>
-<rect x="-1.9" y="-1.9" width="3.8" height="3.8" rx="1.2" fill="#f7d77d" opacity="0.96"><animateMotion dur="4.98s" begin="-1.12s" repeatCount="indefinite" path="M 778.0 1870.0 L 778.0 1867.7 L 778.0 1877.7 L 778.0 1877.7 L 778.0 1887.7 L 778.0 1886.0" rotate="auto"/></rect>
-<path d="M 990.0 1876.0 L 990.0 1805.5 L 990.0 1815.5 L 990.0 1815.5 L 990.0 1825.5 L 990.0 1750.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
-<path d="M 990.0 1876.0 L 990.0 1805.5 L 990.0 1815.5 L 990.0 1815.5 L 990.0 1825.5 L 990.0 1750.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
-<path d="M 1062.0 1878.0 L 1062.0 1871.8 L 1062.0 1881.8 L 1062.0 1881.8 L 1062.0 1891.8 L 1062.0 1886.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
-<circle r="2.5" fill="#79c0ff" opacity="0.96"><animateMotion dur="3.86s" begin="-0.06s" repeatCount="indefinite" path="M 990.0 1876.0 L 990.0 1805.5 L 990.0 1815.5 L 990.0 1815.5 L 990.0 1825.5 L 990.0 1750.0"/></circle>
-<path d="M 138.0 1876.0 L 138.0 1873.7 L 138.0 1883.7 L 138.0 1883.7 L 138.0 1893.7 L 138.0 1892.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
-<path d="M 138.0 1876.0 L 138.0 1873.7 L 138.0 1883.7 L 138.0 1883.7 L 138.0 1893.7 L 138.0 1892.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
-<path d="M 210.0 2020.0 L 210.0 1945.7 L 210.0 1955.7 L 210.0 1955.7 L 210.0 1965.7 L 210.0 1886.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
-<circle r="2.5" fill="#79c0ff" opacity="0.96"><animateMotion dur="3.56s" begin="-0.67s" repeatCount="indefinite" path="M 138.0 1876.0 L 138.0 1873.7 L 138.0 1883.7 L 138.0 1883.7 L 138.0 1893.7 L 138.0 1892.0"/></circle>
-<rect x="-1.9" y="-1.9" width="3.8" height="3.8" rx="1.2" fill="#f7d77d" opacity="0.96"><animateMotion dur="4.45s" begin="-0.47s" repeatCount="indefinite" path="M 210.0 2020.0 L 210.0 1945.7 L 210.0 1955.7 L 210.0 1955.7 L 210.0 1965.7 L 210.0 1886.0" rotate="auto"/></rect>
-<path d="M 422.0 1876.0 L 422.0 1877.5 L 422.0 1887.5 L 422.0 1887.5 L 422.0 1897.5 L 422.0 1900.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
-<path d="M 422.0 1876.0 L 422.0 1877.5 L 422.0 1887.5 L 422.0 1887.5 L 422.0 1897.5 L 422.0 1900.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
-<path d="M 494.0 2028.0 L 494.0 1949.8 L 494.0 1959.8 L 494.0 1959.8 L 494.0 1969.8 L 494.0 1886.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
-<circle r="2.5" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.24s" begin="-2.12s" repeatCount="indefinite" path="M 422.0 1876.0 L 422.0 1877.5 L 422.0 1887.5 L 422.0 1887.5 L 422.0 1897.5 L 422.0 1900.0"/></circle>
-<path d="M 706.0 1876.0 L 706.0 1873.7 L 706.0 1883.7 L 706.0 1883.7 L 706.0 1893.7 L 706.0 1892.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
-<path d="M 706.0 1876.0 L 706.0 1873.7 L 706.0 1883.7 L 706.0 1883.7 L 706.0 1893.7 L 706.0 1892.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
-<path d="M 778.0 2020.0 L 778.0 1945.7 L 778.0 1955.7 L 778.0 1955.7 L 778.0 1965.7 L 778.0 1886.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
-<circle r="2.5" fill="#79c0ff" opacity="0.96"><animateMotion dur="3.08s" begin="-3.01s" repeatCount="indefinite" path="M 706.0 1876.0 L 706.0 1873.7 L 706.0 1883.7 L 706.0 1883.7 L 706.0 1893.7 L 706.0 1892.0"/></circle>
-<rect x="-1.9" y="-1.9" width="3.8" height="3.8" rx="1.2" fill="#f7d77d" opacity="0.96"><animateMotion dur="3.85s" begin="-2.10s" repeatCount="indefinite" path="M 778.0 2020.0 L 778.0 1945.7 L 778.0 1955.7 L 778.0 1955.7 L 778.0 1965.7 L 778.0 1886.0" rotate="auto"/></rect>
-<path d="M 990.0 1876.0 L 990.0 1877.5 L 990.0 1887.5 L 990.0 1887.5 L 990.0 1897.5 L 990.0 1900.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
-<path d="M 990.0 1876.0 L 990.0 1877.5 L 990.0 1887.5 L 990.0 1887.5 L 990.0 1897.5 L 990.0 1900.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
-<path d="M 1062.0 2028.0 L 1062.0 1949.8 L 1062.0 1959.8 L 1062.0 1959.8 L 1062.0 1969.8 L 1062.0 1886.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
-<circle r="2.5" fill="#79c0ff" opacity="0.96"><animateMotion dur="3.09s" begin="-1.83s" repeatCount="indefinite" path="M 990.0 1876.0 L 990.0 1877.5 L 990.0 1887.5 L 990.0 1887.5 L 990.0 1897.5 L 990.0 1900.0"/></circle>
-<path d="M 422.0 1876.0 L 422.0 1949.5 L 422.0 1959.5 L 422.0 1959.5 L 422.0 1969.5 L 422.0 2050.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
-<path d="M 422.0 1876.0 L 422.0 1949.5 L 422.0 1959.5 L 422.0 1959.5 L 422.0 1969.5 L 422.0 2050.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
-<path d="M 494.0 2178.0 L 494.0 2027.8 L 494.0 2037.8 L 494.0 2037.8 L 494.0 2047.8 L 494.0 1886.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
-<circle r="2.5" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.12s" begin="-3.61s" repeatCount="indefinite" path="M 422.0 1876.0 L 422.0 1949.5 L 422.0 1959.5 L 422.0 1959.5 L 422.0 1969.5 L 422.0 2050.0"/></circle>
-<rect x="-1.9" y="-1.9" width="3.8" height="3.8" rx="1.2" fill="#f7d77d" opacity="0.96"><animateMotion dur="5.15s" begin="-2.52s" repeatCount="indefinite" path="M 494.0 2178.0 L 494.0 2027.8 L 494.0 2037.8 L 494.0 2037.8 L 494.0 2047.8 L 494.0 1886.0" rotate="auto"/></rect>
-<path d="M 706.0 1876.0 L 706.0 1945.7 L 706.0 1955.7 L 706.0 1955.7 L 706.0 1965.7 L 706.0 2042.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
-<path d="M 706.0 1876.0 L 706.0 1945.7 L 706.0 1955.7 L 706.0 1955.7 L 706.0 1965.7 L 706.0 2042.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
-<path d="M 778.0 2170.0 L 778.0 2023.7 L 778.0 2033.7 L 778.0 2033.7 L 778.0 2043.7 L 778.0 1886.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
-<circle r="2.5" fill="#79c0ff" opacity="0.96"><animateMotion dur="2.87s" begin="-0.06s" repeatCount="indefinite" path="M 706.0 1876.0 L 706.0 1945.7 L 706.0 1955.7 L 706.0 1955.7 L 706.0 1965.7 L 706.0 2042.0"/></circle>
+<path d="M 138.0 2032.0 L 138.0 1957.7 L 138.0 1967.7 L 138.0 1967.7 L 138.0 1977.7 L 138.0 1898.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
+<path d="M 138.0 2032.0 L 138.0 1957.7 L 138.0 1967.7 L 138.0 1967.7 L 138.0 1977.7 L 138.0 1898.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
+<path d="M 210.0 2026.0 L 210.0 2023.7 L 210.0 2033.7 L 210.0 2033.7 L 210.0 2043.7 L 210.0 2042.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
+<circle r="2.5" fill="#79c0ff" opacity="0.96"><animateMotion dur="2.95s" begin="-1.92s" repeatCount="indefinite" path="M 138.0 2032.0 L 138.0 1957.7 L 138.0 1967.7 L 138.0 1967.7 L 138.0 1977.7 L 138.0 1898.0"/></circle>
+<rect x="-1.9" y="-1.9" width="3.8" height="3.8" rx="1.2" fill="#f7d77d" opacity="0.96"><animateMotion dur="3.69s" begin="-1.34s" repeatCount="indefinite" path="M 210.0 2026.0 L 210.0 2023.7 L 210.0 2033.7 L 210.0 2033.7 L 210.0 2043.7 L 210.0 2042.0" rotate="auto"/></rect>
+<path d="M 422.0 2032.0 L 422.0 1961.5 L 422.0 1971.5 L 422.0 1971.5 L 422.0 1981.5 L 422.0 1906.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
+<path d="M 422.0 2032.0 L 422.0 1961.5 L 422.0 1971.5 L 422.0 1971.5 L 422.0 1981.5 L 422.0 1906.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
+<path d="M 494.0 2034.0 L 494.0 2027.8 L 494.0 2037.8 L 494.0 2037.8 L 494.0 2047.8 L 494.0 2042.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
+<circle r="2.5" fill="#79c0ff" opacity="0.96"><animateMotion dur="3.23s" begin="-2.71s" repeatCount="indefinite" path="M 422.0 2032.0 L 422.0 1961.5 L 422.0 1971.5 L 422.0 1971.5 L 422.0 1981.5 L 422.0 1906.0"/></circle>
+<path d="M 706.0 2032.0 L 706.0 1957.7 L 706.0 1967.7 L 706.0 1967.7 L 706.0 1977.7 L 706.0 1898.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
+<path d="M 706.0 2032.0 L 706.0 1957.7 L 706.0 1967.7 L 706.0 1967.7 L 706.0 1977.7 L 706.0 1898.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
+<path d="M 778.0 2026.0 L 778.0 2023.7 L 778.0 2033.7 L 778.0 2033.7 L 778.0 2043.7 L 778.0 2042.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
+<circle r="2.5" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="3.99s" begin="-1.61s" repeatCount="indefinite" path="M 706.0 2032.0 L 706.0 1957.7 L 706.0 1967.7 L 706.0 1967.7 L 706.0 1977.7 L 706.0 1898.0"/></circle>
+<rect x="-1.9" y="-1.9" width="3.8" height="3.8" rx="1.2" fill="#f7d77d" opacity="0.96"><animateMotion dur="4.98s" begin="-1.12s" repeatCount="indefinite" path="M 778.0 2026.0 L 778.0 2023.7 L 778.0 2033.7 L 778.0 2033.7 L 778.0 2043.7 L 778.0 2042.0" rotate="auto"/></rect>
+<path d="M 990.0 2032.0 L 990.0 1961.5 L 990.0 1971.5 L 990.0 1971.5 L 990.0 1981.5 L 990.0 1906.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
+<path d="M 990.0 2032.0 L 990.0 1961.5 L 990.0 1971.5 L 990.0 1971.5 L 990.0 1981.5 L 990.0 1906.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
+<path d="M 1062.0 2034.0 L 1062.0 2027.8 L 1062.0 2037.8 L 1062.0 2037.8 L 1062.0 2047.8 L 1062.0 2042.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
+<circle r="2.5" fill="#79c0ff" opacity="0.96"><animateMotion dur="3.86s" begin="-0.06s" repeatCount="indefinite" path="M 990.0 2032.0 L 990.0 1961.5 L 990.0 1971.5 L 990.0 1971.5 L 990.0 1981.5 L 990.0 1906.0"/></circle>
+<path d="M 138.0 2032.0 L 138.0 2029.7 L 138.0 2039.7 L 138.0 2039.7 L 138.0 2049.7 L 138.0 2048.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
+<path d="M 138.0 2032.0 L 138.0 2029.7 L 138.0 2039.7 L 138.0 2039.7 L 138.0 2049.7 L 138.0 2048.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
+<path d="M 210.0 2176.0 L 210.0 2101.7 L 210.0 2111.7 L 210.0 2111.7 L 210.0 2121.7 L 210.0 2042.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
+<circle r="2.5" fill="#79c0ff" opacity="0.96"><animateMotion dur="3.56s" begin="-0.67s" repeatCount="indefinite" path="M 138.0 2032.0 L 138.0 2029.7 L 138.0 2039.7 L 138.0 2039.7 L 138.0 2049.7 L 138.0 2048.0"/></circle>
+<rect x="-1.9" y="-1.9" width="3.8" height="3.8" rx="1.2" fill="#f7d77d" opacity="0.96"><animateMotion dur="4.45s" begin="-0.47s" repeatCount="indefinite" path="M 210.0 2176.0 L 210.0 2101.7 L 210.0 2111.7 L 210.0 2111.7 L 210.0 2121.7 L 210.0 2042.0" rotate="auto"/></rect>
+<path d="M 422.0 2032.0 L 422.0 2033.5 L 422.0 2043.5 L 422.0 2043.5 L 422.0 2053.5 L 422.0 2056.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
+<path d="M 422.0 2032.0 L 422.0 2033.5 L 422.0 2043.5 L 422.0 2043.5 L 422.0 2053.5 L 422.0 2056.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
+<path d="M 494.0 2184.0 L 494.0 2105.8 L 494.0 2115.8 L 494.0 2115.8 L 494.0 2125.8 L 494.0 2042.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
+<circle r="2.5" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.24s" begin="-2.12s" repeatCount="indefinite" path="M 422.0 2032.0 L 422.0 2033.5 L 422.0 2043.5 L 422.0 2043.5 L 422.0 2053.5 L 422.0 2056.0"/></circle>
+<path d="M 706.0 2032.0 L 706.0 2029.7 L 706.0 2039.7 L 706.0 2039.7 L 706.0 2049.7 L 706.0 2048.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
+<path d="M 706.0 2032.0 L 706.0 2029.7 L 706.0 2039.7 L 706.0 2039.7 L 706.0 2049.7 L 706.0 2048.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
+<path d="M 778.0 2176.0 L 778.0 2101.7 L 778.0 2111.7 L 778.0 2111.7 L 778.0 2121.7 L 778.0 2042.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
+<circle r="2.5" fill="#79c0ff" opacity="0.96"><animateMotion dur="3.08s" begin="-3.01s" repeatCount="indefinite" path="M 706.0 2032.0 L 706.0 2029.7 L 706.0 2039.7 L 706.0 2039.7 L 706.0 2049.7 L 706.0 2048.0"/></circle>
+<rect x="-1.9" y="-1.9" width="3.8" height="3.8" rx="1.2" fill="#f7d77d" opacity="0.96"><animateMotion dur="3.85s" begin="-2.10s" repeatCount="indefinite" path="M 778.0 2176.0 L 778.0 2101.7 L 778.0 2111.7 L 778.0 2111.7 L 778.0 2121.7 L 778.0 2042.0" rotate="auto"/></rect>
+<path d="M 990.0 2032.0 L 990.0 2033.5 L 990.0 2043.5 L 990.0 2043.5 L 990.0 2053.5 L 990.0 2056.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
+<path d="M 990.0 2032.0 L 990.0 2033.5 L 990.0 2043.5 L 990.0 2043.5 L 990.0 2053.5 L 990.0 2056.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
+<path d="M 1062.0 2184.0 L 1062.0 2105.8 L 1062.0 2115.8 L 1062.0 2115.8 L 1062.0 2125.8 L 1062.0 2042.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
+<circle r="2.5" fill="#79c0ff" opacity="0.96"><animateMotion dur="3.09s" begin="-1.83s" repeatCount="indefinite" path="M 990.0 2032.0 L 990.0 2033.5 L 990.0 2043.5 L 990.0 2043.5 L 990.0 2053.5 L 990.0 2056.0"/></circle>
+<path d="M 422.0 2032.0 L 422.0 2105.5 L 422.0 2115.5 L 422.0 2115.5 L 422.0 2125.5 L 422.0 2206.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
+<path d="M 422.0 2032.0 L 422.0 2105.5 L 422.0 2115.5 L 422.0 2115.5 L 422.0 2125.5 L 422.0 2206.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
+<path d="M 494.0 2334.0 L 494.0 2183.8 L 494.0 2193.8 L 494.0 2193.8 L 494.0 2203.8 L 494.0 2042.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
+<circle r="2.5" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.12s" begin="-3.61s" repeatCount="indefinite" path="M 422.0 2032.0 L 422.0 2105.5 L 422.0 2115.5 L 422.0 2115.5 L 422.0 2125.5 L 422.0 2206.0"/></circle>
+<rect x="-1.9" y="-1.9" width="3.8" height="3.8" rx="1.2" fill="#f7d77d" opacity="0.96"><animateMotion dur="5.15s" begin="-2.52s" repeatCount="indefinite" path="M 494.0 2334.0 L 494.0 2183.8 L 494.0 2193.8 L 494.0 2193.8 L 494.0 2203.8 L 494.0 2042.0" rotate="auto"/></rect>
+<path d="M 706.0 2032.0 L 706.0 2101.7 L 706.0 2111.7 L 706.0 2111.7 L 706.0 2121.7 L 706.0 2198.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
+<path d="M 706.0 2032.0 L 706.0 2101.7 L 706.0 2111.7 L 706.0 2111.7 L 706.0 2121.7 L 706.0 2198.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
+<path d="M 778.0 2326.0 L 778.0 2179.7 L 778.0 2189.7 L 778.0 2189.7 L 778.0 2199.7 L 778.0 2042.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
+<circle r="2.5" fill="#79c0ff" opacity="0.96"><animateMotion dur="2.87s" begin="-0.06s" repeatCount="indefinite" path="M 706.0 2032.0 L 706.0 2101.7 L 706.0 2111.7 L 706.0 2111.7 L 706.0 2121.7 L 706.0 2198.0"/></circle>
+<path d="M 600.0 1656.0 C 600.0 1669.1, 600.0 1724.9, 600.0 1738.0" fill="none" stroke="#131c2a" stroke-width="3.8"/>
+<path d="M 600.0 1656.0 C 600.0 1669.1, 600.0 1724.9, 600.0 1738.0" fill="none" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.4" class="flow-fast"/>
+<path d="M 600.0 1866.0 C 600.0 1892.6, 600.0 2005.4, 600.0 2032.0" fill="none" stroke="#79c0ff" stroke-opacity="0.42" stroke-width="1.2" class="flow-rev"/>
+<circle r="2.5" fill="#79c0ff" opacity="0.96"><animateMotion dur="2.71s" begin="-2.44s" repeatCount="indefinite" path="M 600.0 1656.0 C 600.0 1669.1, 600.0 1724.9, 600.0 1738.0"/></circle>
+<rect x="-1.9" y="-1.9" width="3.8" height="3.8" rx="1.2" fill="#f7d77d" opacity="0.96"><animateMotion dur="3.39s" begin="-1.71s" repeatCount="indefinite" path="M 600.0 1866.0 C 600.0 1892.6, 600.0 2005.4, 600.0 2032.0" rotate="auto"/></rect>
 </g>
 <g id="layer-architectural-links">
 <path d="M 1008.0 556.0 C 1021.7 692.6, 1030.3 1273.4, 1044.0 1410.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
@@ -469,24 +481,24 @@
 <circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.03s" begin="-0.80s" repeatCount="indefinite" path="M 192.0 548.0 C 394.2 524.0, 521.8 422.0, 724.0 398.0"/></circle>
 <rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.88s" begin="-2.81s" repeatCount="indefinite" path="M 192.0 548.0 C 394.2 524.0, 521.8 422.0, 724.0 398.0" rotate="auto"/></rect>
 <circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="3.69s" begin="-2.87s" repeatCount="indefinite" path="M 192.0 548.0 C 394.2 524.0, 521.8 422.0, 724.0 398.0"/></circle>
-<path d="M 476.0 556.0 C 678.2 781.3, 805.8 1738.7, 1008.0 1964.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
-<path d="M 476.0 556.0 C 678.2 781.3, 805.8 1738.7, 1008.0 1964.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
-<path d="M 476.0 556.0 C 678.2 781.3, 805.8 1738.7, 1008.0 1964.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
-<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.88s" begin="-0.11s" repeatCount="indefinite" path="M 476.0 556.0 C 678.2 781.3, 805.8 1738.7, 1008.0 1964.0"/></circle>
-<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="4.09s" begin="-0.71s" repeatCount="indefinite" path="M 476.0 556.0 C 678.2 781.3, 805.8 1738.7, 1008.0 1964.0" rotate="auto"/></rect>
-<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="5.25s" begin="-2.32s" repeatCount="indefinite" path="M 476.0 556.0 C 678.2 781.3, 805.8 1738.7, 1008.0 1964.0"/></circle>
-<path d="M 724.0 548.0 C 629.8 750.6, 570.2 1611.4, 476.0 1814.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
-<path d="M 724.0 548.0 C 629.8 750.6, 570.2 1611.4, 476.0 1814.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
-<path d="M 724.0 548.0 C 629.8 750.6, 570.2 1611.4, 476.0 1814.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
-<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.57s" begin="-1.81s" repeatCount="indefinite" path="M 724.0 548.0 C 629.8 750.6, 570.2 1611.4, 476.0 1814.0"/></circle>
-<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="3.64s" begin="-2.62s" repeatCount="indefinite" path="M 724.0 548.0 C 629.8 750.6, 570.2 1611.4, 476.0 1814.0" rotate="auto"/></rect>
-<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="4.67s" begin="-2.92s" repeatCount="indefinite" path="M 724.0 548.0 C 629.8 750.6, 570.2 1611.4, 476.0 1814.0"/></circle>
-<path d="M 724.0 548.0 C 737.7 749.3, 746.3 1604.7, 760.0 1806.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
-<path d="M 724.0 548.0 C 737.7 749.3, 746.3 1604.7, 760.0 1806.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
-<path d="M 724.0 548.0 C 737.7 749.3, 746.3 1604.7, 760.0 1806.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
-<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.83s" begin="-2.39s" repeatCount="indefinite" path="M 724.0 548.0 C 737.7 749.3, 746.3 1604.7, 760.0 1806.0"/></circle>
-<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="4.02s" begin="-0.29s" repeatCount="indefinite" path="M 724.0 548.0 C 737.7 749.3, 746.3 1604.7, 760.0 1806.0" rotate="auto"/></rect>
-<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="5.15s" begin="-2.07s" repeatCount="indefinite" path="M 724.0 548.0 C 737.7 749.3, 746.3 1604.7, 760.0 1806.0"/></circle>
+<path d="M 476.0 556.0 C 678.2 806.2, 805.8 1869.8, 1008.0 2120.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
+<path d="M 476.0 556.0 C 678.2 806.2, 805.8 1869.8, 1008.0 2120.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
+<path d="M 476.0 556.0 C 678.2 806.2, 805.8 1869.8, 1008.0 2120.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
+<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.88s" begin="-0.11s" repeatCount="indefinite" path="M 476.0 556.0 C 678.2 806.2, 805.8 1869.8, 1008.0 2120.0"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="4.09s" begin="-0.71s" repeatCount="indefinite" path="M 476.0 556.0 C 678.2 806.2, 805.8 1869.8, 1008.0 2120.0" rotate="auto"/></rect>
+<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="5.25s" begin="-2.32s" repeatCount="indefinite" path="M 476.0 556.0 C 678.2 806.2, 805.8 1869.8, 1008.0 2120.0"/></circle>
+<path d="M 724.0 548.0 C 629.8 775.5, 570.2 1742.5, 476.0 1970.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
+<path d="M 724.0 548.0 C 629.8 775.5, 570.2 1742.5, 476.0 1970.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
+<path d="M 724.0 548.0 C 629.8 775.5, 570.2 1742.5, 476.0 1970.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
+<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.57s" begin="-1.81s" repeatCount="indefinite" path="M 724.0 548.0 C 629.8 775.5, 570.2 1742.5, 476.0 1970.0"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="3.64s" begin="-2.62s" repeatCount="indefinite" path="M 724.0 548.0 C 629.8 775.5, 570.2 1742.5, 476.0 1970.0" rotate="auto"/></rect>
+<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="4.67s" begin="-2.92s" repeatCount="indefinite" path="M 724.0 548.0 C 629.8 775.5, 570.2 1742.5, 476.0 1970.0"/></circle>
+<path d="M 724.0 548.0 C 737.7 774.2, 746.3 1735.8, 760.0 1962.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
+<path d="M 724.0 548.0 C 737.7 774.2, 746.3 1735.8, 760.0 1962.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
+<path d="M 724.0 548.0 C 737.7 774.2, 746.3 1735.8, 760.0 1962.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
+<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.83s" begin="-2.39s" repeatCount="indefinite" path="M 724.0 548.0 C 737.7 774.2, 746.3 1735.8, 760.0 1962.0"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="4.02s" begin="-0.29s" repeatCount="indefinite" path="M 724.0 548.0 C 737.7 774.2, 746.3 1735.8, 760.0 1962.0" rotate="auto"/></rect>
+<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="5.15s" begin="-2.07s" repeatCount="indefinite" path="M 724.0 548.0 C 737.7 774.2, 746.3 1735.8, 760.0 1962.0"/></circle>
 <path d="M 192.0 1252.0 C 286.2 1116.6, 345.8 541.4, 440.0 406.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
 <path d="M 192.0 1252.0 C 286.2 1116.6, 345.8 541.4, 440.0 406.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
 <path d="M 192.0 1252.0 C 286.2 1116.6, 345.8 541.4, 440.0 406.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
@@ -523,12 +535,12 @@
 <circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.71s" begin="-0.49s" repeatCount="indefinite" path="M 156.0 1102.0 C 169.7 1150.0, 178.3 1354.0, 192.0 1402.0"/></circle>
 <rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.42s" begin="-0.08s" repeatCount="indefinite" path="M 156.0 1102.0 C 169.7 1150.0, 178.3 1354.0, 192.0 1402.0" rotate="auto"/></rect>
 <circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="3.11s" begin="-0.43s" repeatCount="indefinite" path="M 156.0 1102.0 C 169.7 1150.0, 178.3 1354.0, 192.0 1402.0"/></circle>
-<path d="M 440.0 1110.0 C 345.8 1221.4, 286.2 1694.6, 192.0 1806.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
-<path d="M 440.0 1110.0 C 345.8 1221.4, 286.2 1694.6, 192.0 1806.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
-<path d="M 440.0 1110.0 C 345.8 1221.4, 286.2 1694.6, 192.0 1806.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
-<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.70s" begin="-2.61s" repeatCount="indefinite" path="M 440.0 1110.0 C 345.8 1221.4, 286.2 1694.6, 192.0 1806.0"/></circle>
-<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="3.84s" begin="-2.98s" repeatCount="indefinite" path="M 440.0 1110.0 C 345.8 1221.4, 286.2 1694.6, 192.0 1806.0" rotate="auto"/></rect>
-<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="4.92s" begin="-2.03s" repeatCount="indefinite" path="M 440.0 1110.0 C 345.8 1221.4, 286.2 1694.6, 192.0 1806.0"/></circle>
+<path d="M 440.0 1110.0 C 345.8 1246.3, 286.2 1825.7, 192.0 1962.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
+<path d="M 440.0 1110.0 C 345.8 1246.3, 286.2 1825.7, 192.0 1962.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
+<path d="M 440.0 1110.0 C 345.8 1246.3, 286.2 1825.7, 192.0 1962.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
+<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.70s" begin="-2.61s" repeatCount="indefinite" path="M 440.0 1110.0 C 345.8 1246.3, 286.2 1825.7, 192.0 1962.0"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="3.84s" begin="-2.98s" repeatCount="indefinite" path="M 440.0 1110.0 C 345.8 1246.3, 286.2 1825.7, 192.0 1962.0" rotate="auto"/></rect>
+<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="4.92s" begin="-2.03s" repeatCount="indefinite" path="M 440.0 1110.0 C 345.8 1246.3, 286.2 1825.7, 192.0 1962.0"/></circle>
 <path d="M 1008.0 1260.0 C 697.9 1282.7, 502.1 1379.3, 192.0 1402.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
 <path d="M 1008.0 1260.0 C 697.9 1282.7, 502.1 1379.3, 192.0 1402.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
 <path d="M 1008.0 1260.0 C 697.9 1282.7, 502.1 1379.3, 192.0 1402.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
@@ -583,42 +595,72 @@
 <circle r="3.3" fill="#56d364" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.73s" begin="-0.83s" repeatCount="indefinite" path="M 582.0 948.0 C 541.7 1045.9, 516.3 1462.1, 476.0 1560.0"/></circle>
 <rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.46s" begin="-0.02s" repeatCount="indefinite" path="M 582.0 948.0 C 541.7 1045.9, 516.3 1462.1, 476.0 1560.0" rotate="auto"/></rect>
 <circle r="2.0" fill="#79c0ff" opacity="0.96"><animateMotion dur="3.15s" begin="-1.81s" repeatCount="indefinite" path="M 582.0 948.0 C 541.7 1045.9, 516.3 1462.1, 476.0 1560.0"/></circle>
-<path d="M 476.0 1814.0 C 678.2 1814.0, 805.8 1814.0, 1008.0 1814.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
-<path d="M 476.0 1814.0 C 678.2 1814.0, 805.8 1814.0, 1008.0 1814.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
-<path d="M 476.0 1814.0 C 678.2 1814.0, 805.8 1814.0, 1008.0 1814.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
-<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.12s" begin="-0.99s" repeatCount="indefinite" path="M 476.0 1814.0 C 678.2 1814.0, 805.8 1814.0, 1008.0 1814.0"/></circle>
-<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="3.02s" begin="-2.25s" repeatCount="indefinite" path="M 476.0 1814.0 C 678.2 1814.0, 805.8 1814.0, 1008.0 1814.0" rotate="auto"/></rect>
-<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="3.87s" begin="-0.22s" repeatCount="indefinite" path="M 476.0 1814.0 C 678.2 1814.0, 805.8 1814.0, 1008.0 1814.0"/></circle>
-<path d="M 760.0 1806.0 C 854.2 1807.3, 913.8 1812.7, 1008.0 1814.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
-<path d="M 760.0 1806.0 C 854.2 1807.3, 913.8 1812.7, 1008.0 1814.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
-<path d="M 760.0 1806.0 C 854.2 1807.3, 913.8 1812.7, 1008.0 1814.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
-<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="3.40s" begin="-1.28s" repeatCount="indefinite" path="M 760.0 1806.0 C 854.2 1807.3, 913.8 1812.7, 1008.0 1814.0"/></circle>
-<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="4.82s" begin="-1.44s" repeatCount="indefinite" path="M 760.0 1806.0 C 854.2 1807.3, 913.8 1812.7, 1008.0 1814.0" rotate="auto"/></rect>
-<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="6.18s" begin="-4.98s" repeatCount="indefinite" path="M 760.0 1806.0 C 854.2 1807.3, 913.8 1812.7, 1008.0 1814.0"/></circle>
-<path d="M 192.0 1956.0 C 286.2 1957.3, 345.8 1962.7, 440.0 1964.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
-<path d="M 192.0 1956.0 C 286.2 1957.3, 345.8 1962.7, 440.0 1964.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
-<path d="M 192.0 1956.0 C 286.2 1957.3, 345.8 1962.7, 440.0 1964.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
-<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.75s" begin="-0.78s" repeatCount="indefinite" path="M 192.0 1956.0 C 286.2 1957.3, 345.8 1962.7, 440.0 1964.0"/></circle>
-<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="3.90s" begin="-0.98s" repeatCount="indefinite" path="M 192.0 1956.0 C 286.2 1957.3, 345.8 1962.7, 440.0 1964.0" rotate="auto"/></rect>
-<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="5.00s" begin="-3.18s" repeatCount="indefinite" path="M 192.0 1956.0 C 286.2 1957.3, 345.8 1962.7, 440.0 1964.0"/></circle>
-<path d="M 724.0 1956.0 C 629.8 1981.3, 570.2 2088.7, 476.0 2114.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
-<path d="M 724.0 1956.0 C 629.8 1981.3, 570.2 2088.7, 476.0 2114.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
-<path d="M 724.0 1956.0 C 629.8 1981.3, 570.2 2088.7, 476.0 2114.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
-<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.82s" begin="-0.67s" repeatCount="indefinite" path="M 724.0 1956.0 C 629.8 1981.3, 570.2 2088.7, 476.0 2114.0"/></circle>
-<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.59s" begin="-1.85s" repeatCount="indefinite" path="M 724.0 1956.0 C 629.8 1981.3, 570.2 2088.7, 476.0 2114.0" rotate="auto"/></rect>
-<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="3.32s" begin="-1.88s" repeatCount="indefinite" path="M 724.0 1956.0 C 629.8 1981.3, 570.2 2088.7, 476.0 2114.0"/></circle>
-<path d="M 724.0 1956.0 C 737.7 1980.0, 746.3 2082.0, 760.0 2106.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
-<path d="M 724.0 1956.0 C 737.7 1980.0, 746.3 2082.0, 760.0 2106.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
-<path d="M 724.0 1956.0 C 737.7 1980.0, 746.3 2082.0, 760.0 2106.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
-<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.16s" begin="-1.61s" repeatCount="indefinite" path="M 724.0 1956.0 C 737.7 1980.0, 746.3 2082.0, 760.0 2106.0"/></circle>
-<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="3.07s" begin="-0.25s" repeatCount="indefinite" path="M 724.0 1956.0 C 737.7 1980.0, 746.3 2082.0, 760.0 2106.0" rotate="auto"/></rect>
-<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="3.93s" begin="-0.93s" repeatCount="indefinite" path="M 724.0 1956.0 C 737.7 1980.0, 746.3 2082.0, 760.0 2106.0"/></circle>
-<path d="M 1008.0 1964.0 C 913.8 1962.7, 854.2 1957.3, 760.0 1956.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
-<path d="M 1008.0 1964.0 C 913.8 1962.7, 854.2 1957.3, 760.0 1956.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
-<path d="M 1008.0 1964.0 C 913.8 1962.7, 854.2 1957.3, 760.0 1956.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
-<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.04s" begin="-1.97s" repeatCount="indefinite" path="M 1008.0 1964.0 C 913.8 1962.7, 854.2 1957.3, 760.0 1956.0"/></circle>
-<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.90s" begin="-0.01s" repeatCount="indefinite" path="M 1008.0 1964.0 C 913.8 1962.7, 854.2 1957.3, 760.0 1956.0" rotate="auto"/></rect>
-<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="3.72s" begin="-0.83s" repeatCount="indefinite" path="M 1008.0 1964.0 C 913.8 1962.7, 854.2 1957.3, 760.0 1956.0"/></circle>
+<path d="M 476.0 1970.0 C 678.2 1970.0, 805.8 1970.0, 1008.0 1970.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
+<path d="M 476.0 1970.0 C 678.2 1970.0, 805.8 1970.0, 1008.0 1970.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
+<path d="M 476.0 1970.0 C 678.2 1970.0, 805.8 1970.0, 1008.0 1970.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
+<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.12s" begin="-0.99s" repeatCount="indefinite" path="M 476.0 1970.0 C 678.2 1970.0, 805.8 1970.0, 1008.0 1970.0"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="3.02s" begin="-2.25s" repeatCount="indefinite" path="M 476.0 1970.0 C 678.2 1970.0, 805.8 1970.0, 1008.0 1970.0" rotate="auto"/></rect>
+<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="3.87s" begin="-0.22s" repeatCount="indefinite" path="M 476.0 1970.0 C 678.2 1970.0, 805.8 1970.0, 1008.0 1970.0"/></circle>
+<path d="M 760.0 1962.0 C 854.2 1963.3, 913.8 1968.7, 1008.0 1970.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
+<path d="M 760.0 1962.0 C 854.2 1963.3, 913.8 1968.7, 1008.0 1970.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
+<path d="M 760.0 1962.0 C 854.2 1963.3, 913.8 1968.7, 1008.0 1970.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
+<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="3.40s" begin="-1.28s" repeatCount="indefinite" path="M 760.0 1962.0 C 854.2 1963.3, 913.8 1968.7, 1008.0 1970.0"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="4.82s" begin="-1.44s" repeatCount="indefinite" path="M 760.0 1962.0 C 854.2 1963.3, 913.8 1968.7, 1008.0 1970.0" rotate="auto"/></rect>
+<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="6.18s" begin="-4.98s" repeatCount="indefinite" path="M 760.0 1962.0 C 854.2 1963.3, 913.8 1968.7, 1008.0 1970.0"/></circle>
+<path d="M 192.0 2112.0 C 286.2 2113.3, 345.8 2118.7, 440.0 2120.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
+<path d="M 192.0 2112.0 C 286.2 2113.3, 345.8 2118.7, 440.0 2120.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
+<path d="M 192.0 2112.0 C 286.2 2113.3, 345.8 2118.7, 440.0 2120.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
+<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.75s" begin="-0.78s" repeatCount="indefinite" path="M 192.0 2112.0 C 286.2 2113.3, 345.8 2118.7, 440.0 2120.0"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="3.90s" begin="-0.98s" repeatCount="indefinite" path="M 192.0 2112.0 C 286.2 2113.3, 345.8 2118.7, 440.0 2120.0" rotate="auto"/></rect>
+<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="5.00s" begin="-3.18s" repeatCount="indefinite" path="M 192.0 2112.0 C 286.2 2113.3, 345.8 2118.7, 440.0 2120.0"/></circle>
+<path d="M 724.0 2112.0 C 629.8 2137.3, 570.2 2244.7, 476.0 2270.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
+<path d="M 724.0 2112.0 C 629.8 2137.3, 570.2 2244.7, 476.0 2270.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
+<path d="M 724.0 2112.0 C 629.8 2137.3, 570.2 2244.7, 476.0 2270.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
+<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.82s" begin="-0.67s" repeatCount="indefinite" path="M 724.0 2112.0 C 629.8 2137.3, 570.2 2244.7, 476.0 2270.0"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.59s" begin="-1.85s" repeatCount="indefinite" path="M 724.0 2112.0 C 629.8 2137.3, 570.2 2244.7, 476.0 2270.0" rotate="auto"/></rect>
+<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="3.32s" begin="-1.88s" repeatCount="indefinite" path="M 724.0 2112.0 C 629.8 2137.3, 570.2 2244.7, 476.0 2270.0"/></circle>
+<path d="M 724.0 2112.0 C 737.7 2136.0, 746.3 2238.0, 760.0 2262.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
+<path d="M 724.0 2112.0 C 737.7 2136.0, 746.3 2238.0, 760.0 2262.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
+<path d="M 724.0 2112.0 C 737.7 2136.0, 746.3 2238.0, 760.0 2262.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
+<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.16s" begin="-1.61s" repeatCount="indefinite" path="M 724.0 2112.0 C 737.7 2136.0, 746.3 2238.0, 760.0 2262.0"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="3.07s" begin="-0.25s" repeatCount="indefinite" path="M 724.0 2112.0 C 737.7 2136.0, 746.3 2238.0, 760.0 2262.0" rotate="auto"/></rect>
+<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="3.93s" begin="-0.93s" repeatCount="indefinite" path="M 724.0 2112.0 C 737.7 2136.0, 746.3 2238.0, 760.0 2262.0"/></circle>
+<path d="M 1008.0 2120.0 C 913.8 2118.7, 854.2 2113.3, 760.0 2112.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
+<path d="M 1008.0 2120.0 C 913.8 2118.7, 854.2 2113.3, 760.0 2112.0" fill="none" stroke="#f7d77d" stroke-opacity="0.28" stroke-width="3.8"/>
+<path d="M 1008.0 2120.0 C 913.8 2118.7, 854.2 2113.3, 760.0 2112.0" fill="none" stroke="#f7d77d" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
+<circle r="3.3" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.04s" begin="-1.97s" repeatCount="indefinite" path="M 1008.0 2120.0 C 913.8 2118.7, 854.2 2113.3, 760.0 2112.0"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.90s" begin="-0.01s" repeatCount="indefinite" path="M 1008.0 2120.0 C 913.8 2118.7, 854.2 2113.3, 760.0 2112.0" rotate="auto"/></rect>
+<circle r="2.0" fill="#56d364" opacity="0.96"><animateMotion dur="3.72s" begin="-0.83s" repeatCount="indefinite" path="M 1008.0 2120.0 C 913.8 2118.7, 854.2 2113.3, 760.0 2112.0"/></circle>
+<path d="M 582.0 1802.0 C 541.7 1578.6, 516.3 629.4, 476.0 406.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
+<path d="M 582.0 1802.0 C 541.7 1578.6, 516.3 629.4, 476.0 406.0" fill="none" stroke="#79c0ff" stroke-opacity="0.28" stroke-width="3.8"/>
+<path d="M 582.0 1802.0 C 541.7 1578.6, 516.3 629.4, 476.0 406.0" fill="none" stroke="#79c0ff" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
+<circle r="3.3" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="3.25s" begin="-2.78s" repeatCount="indefinite" path="M 582.0 1802.0 C 541.7 1578.6, 516.3 629.4, 476.0 406.0"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="4.61s" begin="-1.42s" repeatCount="indefinite" path="M 582.0 1802.0 C 541.7 1578.6, 516.3 629.4, 476.0 406.0" rotate="auto"/></rect>
+<circle r="2.0" fill="#79c0ff" opacity="0.96"><animateMotion dur="5.91s" begin="-5.77s" repeatCount="indefinite" path="M 582.0 1802.0 C 541.7 1578.6, 516.3 629.4, 476.0 406.0"/></circle>
+<path d="M 582.0 1802.0 C 433.8 1625.4, 340.2 874.6, 192.0 698.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
+<path d="M 582.0 1802.0 C 433.8 1625.4, 340.2 874.6, 192.0 698.0" fill="none" stroke="#79c0ff" stroke-opacity="0.28" stroke-width="3.8"/>
+<path d="M 582.0 1802.0 C 433.8 1625.4, 340.2 874.6, 192.0 698.0" fill="none" stroke="#79c0ff" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
+<circle r="3.3" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.00s" begin="-1.37s" repeatCount="indefinite" path="M 582.0 1802.0 C 433.8 1625.4, 340.2 874.6, 192.0 698.0"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.84s" begin="-0.91s" repeatCount="indefinite" path="M 582.0 1802.0 C 433.8 1625.4, 340.2 874.6, 192.0 698.0" rotate="auto"/></rect>
+<circle r="2.0" fill="#79c0ff" opacity="0.96"><animateMotion dur="3.64s" begin="-1.50s" repeatCount="indefinite" path="M 582.0 1802.0 C 433.8 1625.4, 340.2 874.6, 192.0 698.0"/></circle>
+<path d="M 582.0 1802.0 C 433.8 1577.4, 340.2 622.6, 192.0 398.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
+<path d="M 582.0 1802.0 C 433.8 1577.4, 340.2 622.6, 192.0 398.0" fill="none" stroke="#79c0ff" stroke-opacity="0.28" stroke-width="3.8"/>
+<path d="M 582.0 1802.0 C 433.8 1577.4, 340.2 622.6, 192.0 398.0" fill="none" stroke="#79c0ff" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
+<circle r="3.3" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.82s" begin="-2.68s" repeatCount="indefinite" path="M 582.0 1802.0 C 433.8 1577.4, 340.2 622.6, 192.0 398.0"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="4.00s" begin="-2.34s" repeatCount="indefinite" path="M 582.0 1802.0 C 433.8 1577.4, 340.2 622.6, 192.0 398.0" rotate="auto"/></rect>
+<circle r="2.0" fill="#79c0ff" opacity="0.96"><animateMotion dur="5.13s" begin="-1.45s" repeatCount="indefinite" path="M 582.0 1802.0 C 433.8 1577.4, 340.2 622.6, 192.0 398.0"/></circle>
+<path d="M 582.0 1802.0 C 541.7 1828.9, 516.3 1943.1, 476.0 1970.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
+<path d="M 582.0 1802.0 C 541.7 1828.9, 516.3 1943.1, 476.0 1970.0" fill="none" stroke="#79c0ff" stroke-opacity="0.28" stroke-width="3.8"/>
+<path d="M 582.0 1802.0 C 541.7 1828.9, 516.3 1943.1, 476.0 1970.0" fill="none" stroke="#79c0ff" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
+<circle r="3.3" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.21s" begin="-2.13s" repeatCount="indefinite" path="M 582.0 1802.0 C 541.7 1828.9, 516.3 1943.1, 476.0 1970.0"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="3.14s" begin="-1.49s" repeatCount="indefinite" path="M 582.0 1802.0 C 541.7 1828.9, 516.3 1943.1, 476.0 1970.0" rotate="auto"/></rect>
+<circle r="2.0" fill="#79c0ff" opacity="0.96"><animateMotion dur="4.02s" begin="-1.49s" repeatCount="indefinite" path="M 582.0 1802.0 C 541.7 1828.9, 516.3 1943.1, 476.0 1970.0"/></circle>
+<path d="M 618.0 1802.0 C 766.2 1828.9, 859.8 1943.1, 1008.0 1970.0" fill="none" stroke="#0d131d" stroke-width="6.4"/>
+<path d="M 618.0 1802.0 C 766.2 1828.9, 859.8 1943.1, 1008.0 1970.0" fill="none" stroke="#79c0ff" stroke-opacity="0.28" stroke-width="3.8"/>
+<path d="M 618.0 1802.0 C 766.2 1828.9, 859.8 1943.1, 1008.0 1970.0" fill="none" stroke="#79c0ff" stroke-opacity="0.92" stroke-width="1.5" class="flow-fast"/>
+<circle r="3.3" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.04s" begin="-1.21s" repeatCount="indefinite" path="M 618.0 1802.0 C 766.2 1828.9, 859.8 1943.1, 1008.0 1970.0"/></circle>
+<rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.90s" begin="-1.05s" repeatCount="indefinite" path="M 618.0 1802.0 C 766.2 1828.9, 859.8 1943.1, 1008.0 1970.0" rotate="auto"/></rect>
+<circle r="2.0" fill="#79c0ff" opacity="0.96"><animateMotion dur="3.71s" begin="-2.72s" repeatCount="indefinite" path="M 618.0 1802.0 C 766.2 1828.9, 859.8 1943.1, 1008.0 1970.0"/></circle>
 <circle cx="312" cy="242" r="7.5" fill="#090e16" stroke="#f7d77d" stroke-width="2" filter="url(#glow-gold)"/><circle cx="312" cy="242" r="3.0" fill="#f7d77d" class="pulse-ok"/>
 <circle cx="884" cy="242" r="7.5" fill="#090e16" stroke="#f7d77d" stroke-width="2" filter="url(#glow-gold)"/><circle cx="884" cy="242" r="3.0" fill="#f7d77d" class="pulse-ok"/>
 <circle cx="312" cy="468" r="7.5" fill="#090e16" stroke="#c47d3b" stroke-width="2" filter="url(#glow-gold)"/><circle cx="312" cy="468" r="3.0" fill="#c47d3b" class="pulse-ok"/>
@@ -631,40 +673,42 @@
 <circle cx="312" cy="1478" r="7.5" fill="#090e16" stroke="#f7d77d" stroke-width="2" filter="url(#glow-gold)"/><circle cx="312" cy="1478" r="3.0" fill="#f7d77d" class="pulse-ok"/>
 <circle cx="600" cy="1478" r="7.5" fill="#090e16" stroke="#f7d77d" stroke-width="2" filter="url(#glow-gold)"/><circle cx="600" cy="1478" r="3.0" fill="#f7d77d" class="pulse-ok"/>
 <circle cx="884" cy="1478" r="7.5" fill="#090e16" stroke="#f7d77d" stroke-width="2" filter="url(#glow-gold)"/><circle cx="884" cy="1478" r="3.0" fill="#f7d77d" class="pulse-ok"/>
-<circle cx="312" cy="1876" r="7.5" fill="#090e16" stroke="#79c0ff" stroke-width="2" filter="url(#glow-gold)"/><circle cx="312" cy="1876" r="3.0" fill="#79c0ff" class="pulse-ok"/>
-<circle cx="600" cy="1876" r="7.5" fill="#090e16" stroke="#56d364" stroke-width="2" filter="url(#glow-gold)"/><circle cx="600" cy="1876" r="3.0" fill="#56d364" class="pulse-ok"/>
-<circle cx="884" cy="1876" r="7.5" fill="#090e16" stroke="#79c0ff" stroke-width="2" filter="url(#glow-gold)"/><circle cx="884" cy="1876" r="3.0" fill="#79c0ff" class="pulse-ok"/>
+<circle cx="312" cy="1802" r="7.5" fill="#090e16" stroke="#79c0ff" stroke-width="2" filter="url(#glow-gold)"/><circle cx="312" cy="1802" r="3.0" fill="#79c0ff" class="pulse-ok"/>
+<circle cx="884" cy="1802" r="7.5" fill="#090e16" stroke="#79c0ff" stroke-width="2" filter="url(#glow-gold)"/><circle cx="884" cy="1802" r="3.0" fill="#79c0ff" class="pulse-ok"/>
+<circle cx="312" cy="2032" r="7.5" fill="#090e16" stroke="#79c0ff" stroke-width="2" filter="url(#glow-gold)"/><circle cx="312" cy="2032" r="3.0" fill="#79c0ff" class="pulse-ok"/>
+<circle cx="600" cy="2032" r="7.5" fill="#090e16" stroke="#56d364" stroke-width="2" filter="url(#glow-gold)"/><circle cx="600" cy="2032" r="3.0" fill="#56d364" class="pulse-ok"/>
+<circle cx="884" cy="2032" r="7.5" fill="#090e16" stroke="#79c0ff" stroke-width="2" filter="url(#glow-gold)"/><circle cx="884" cy="2032" r="3.0" fill="#79c0ff" class="pulse-ok"/>
 </g>
 <g id="layer-bottom-network">
-<rect x="22" y="2240" width="1156" height="172" rx="8" fill="#0b1018" fill-opacity="0.92" stroke="#223146" stroke-width="1.5"/><rect x="22" y="2240" width="220" height="2.2" fill="url(#sweep-grad)">  <animate attributeName="x" values="22;958;22" dur="5.8s" repeatCount="indefinite"/></rect><text x="42" y="2264" class="mono" font-size="13" font-weight="700" fill="#f7d77d" letter-spacing="1.2">OUTPUT TELEMETRY &amp; ARTIFACT CONVERGENCE BUS</text><path d="M 42 2286 L 140 2286 L 160 2272 L 178 2298 L 198 2264 L 218 2286 L 340 2286 L 360 2274 L 380 2296 L 400 2268 L 420 2286 L 560 2286 L 580 2270 L 600 2302 L 620 2262 L 640 2286 L 790 2286 L 810 2274 L 828 2298 L 848 2266 L 868 2286 L 1010 2286 L 1030 2272 L 1048 2296 L 1068 2270 L 1088 2286 L 1158 2286" fill="none" stroke="#79c0ff" stroke-opacity="0.3" stroke-width="1.4"/><path d="M 42 2286 L 140 2286 L 160 2272 L 178 2298 L 198 2264 L 218 2286 L 340 2286 L 360 2274 L 380 2296 L 400 2268 L 420 2286 L 560 2286 L 580 2270 L 600 2302 L 620 2262 L 640 2286 L 790 2286 L 810 2274 L 828 2298 L 848 2266 L 868 2286 L 1010 2286 L 1030 2272 L 1048 2296 L 1068 2270 L 1088 2286 L 1158 2286" fill="none" stroke="#56d364" stroke-opacity="0.82" stroke-width="1.4" class="flow-fast" filter="url(#glow-soft)"/>
-<circle r="2.8" fill="#56d364" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="3.80s" begin="-0.20s" repeatCount="indefinite" path="M 42 2286 L 140 2286 L 160 2272 L 178 2298 L 198 2264 L 218 2286 L 340 2286 L 360 2274 L 380 2296 L 400 2268 L 420 2286 L 560 2286 L 580 2270 L 600 2302 L 620 2262 L 640 2286 L 790 2286 L 810 2274 L 828 2298 L 848 2266 L 868 2286 L 1010 2286 L 1030 2272 L 1048 2296 L 1068 2270 L 1088 2286 L 1158 2286"/></circle>
-<circle r="2.2" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="5.20s" begin="-1.90s" repeatCount="indefinite" path="M 42 2286 L 140 2286 L 160 2272 L 178 2298 L 198 2264 L 218 2286 L 340 2286 L 360 2274 L 380 2296 L 400 2268 L 420 2286 L 560 2286 L 580 2270 L 600 2302 L 620 2262 L 640 2286 L 790 2286 L 810 2274 L 828 2298 L 848 2266 L 868 2286 L 1010 2286 L 1030 2272 L 1048 2296 L 1068 2270 L 1088 2286 L 1158 2286"/></circle>
-<rect x="48" y="2308" width="244" height="52" rx="5" fill="#0b111a" stroke="#c47d3b" stroke-opacity="0.82" stroke-width="1.5" filter="url(#glow-soft)"/><text x="170" y="2339" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#c47d3b">K8S / IAC BUS</text>
-<rect x="334" y="2308" width="244" height="52" rx="5" fill="#0b111a" stroke="#f7d77d" stroke-opacity="0.82" stroke-width="1.5" filter="url(#glow-soft)"/><text x="456" y="2339" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#f7d77d">EVAL MANIFOLD</text>
-<rect x="622" y="2308" width="244" height="52" rx="5" fill="#0b111a" stroke="#79c0ff" stroke-opacity="0.82" stroke-width="1.5" filter="url(#glow-soft)"/><text x="744" y="2339" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#79c0ff">MCP &amp; GUARDRAIL</text>
-<rect x="908" y="2308" width="244" height="52" rx="5" fill="#0b111a" stroke="#56d364" stroke-opacity="0.82" stroke-width="1.5" filter="url(#glow-soft)"/><text x="1030" y="2339" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#56d364">SYSTEMS &amp; CV STREAM</text>
-<path d="M 312.0 2196.0 C 258.0 2213.9, 224.0 2290.1, 170.0 2308.0" fill="none" stroke="#c47d3b" stroke-opacity="0.65" stroke-width="2.0" class="flow-fast"/>
-<circle r="3.2" fill="#c47d3b" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.00s" begin="0.00s" repeatCount="indefinite" path="M 312.0 2196.0 C 258.0 2213.9, 224.0 2290.1, 170.0 2308.0"/></circle>
-<rect x="-2.1" y="-2.1" width="4.2" height="4.2" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="3.00s" begin="0.00s" repeatCount="indefinite" path="M 312.0 2196.0 C 258.0 2213.9, 224.0 2290.1, 170.0 2308.0" rotate="auto"/></rect>
-<path d="M 312.0 2196.0 C 366.7 2213.9, 401.3 2290.1, 456.0 2308.0" fill="none" stroke="#f7d77d" stroke-opacity="0.65" stroke-width="2.0" class="flow-fast"/>
-<circle r="3.2" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.50s" begin="-0.40s" repeatCount="indefinite" path="M 312.0 2196.0 C 366.7 2213.9, 401.3 2290.1, 456.0 2308.0"/></circle>
-<rect x="-2.1" y="-2.1" width="4.2" height="4.2" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="3.75s" begin="-0.70s" repeatCount="indefinite" path="M 312.0 2196.0 C 366.7 2213.9, 401.3 2290.1, 456.0 2308.0" rotate="auto"/></rect>
-<path d="M 884.0 2196.0 C 830.8 2213.9, 797.2 2290.1, 744.0 2308.0" fill="none" stroke="#79c0ff" stroke-opacity="0.65" stroke-width="2.0" class="flow-fast"/>
-<circle r="3.2" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.90s" begin="-0.80s" repeatCount="indefinite" path="M 884.0 2196.0 C 830.8 2213.9, 797.2 2290.1, 744.0 2308.0"/></circle>
-<rect x="-2.1" y="-2.1" width="4.2" height="4.2" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.85s" begin="-1.40s" repeatCount="indefinite" path="M 884.0 2196.0 C 830.8 2213.9, 797.2 2290.1, 744.0 2308.0" rotate="auto"/></rect>
-<path d="M 884.0 2196.0 C 939.5 2213.9, 974.5 2290.1, 1030.0 2308.0" fill="none" stroke="#56d364" stroke-opacity="0.65" stroke-width="2.0" class="flow-fast"/>
-<circle r="3.2" fill="#56d364" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.40s" begin="-1.20s" repeatCount="indefinite" path="M 884.0 2196.0 C 939.5 2213.9, 974.5 2290.1, 1030.0 2308.0"/></circle>
-<rect x="-2.1" y="-2.1" width="4.2" height="4.2" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="3.60s" begin="-2.10s" repeatCount="indefinite" path="M 884.0 2196.0 C 939.5 2213.9, 974.5 2290.1, 1030.0 2308.0" rotate="auto"/></rect>
-<path d="M 292.0 2334.0 C 308.0 2334.0, 318.0 2334.0, 334.0 2334.0" fill="none" stroke="#f7d77d" stroke-opacity="0.65" stroke-width="2.0" class="flow-fast"/>
-<circle r="3.2" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.50s" begin="-1.60s" repeatCount="indefinite" path="M 292.0 2334.0 C 308.0 2334.0, 318.0 2334.0, 334.0 2334.0"/></circle>
-<rect x="-2.1" y="-2.1" width="4.2" height="4.2" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.25s" begin="-2.80s" repeatCount="indefinite" path="M 292.0 2334.0 C 308.0 2334.0, 318.0 2334.0, 334.0 2334.0" rotate="auto"/></rect>
-<path d="M 578.0 2334.0 C 594.7 2334.0, 605.3 2334.0, 622.0 2334.0" fill="none" stroke="#79c0ff" stroke-opacity="0.65" stroke-width="2.0" class="flow-fast"/>
-<circle r="3.2" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.70s" begin="-2.00s" repeatCount="indefinite" path="M 578.0 2334.0 C 594.7 2334.0, 605.3 2334.0, 622.0 2334.0"/></circle>
-<rect x="-2.1" y="-2.1" width="4.2" height="4.2" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.55s" begin="-3.50s" repeatCount="indefinite" path="M 578.0 2334.0 C 594.7 2334.0, 605.3 2334.0, 622.0 2334.0" rotate="auto"/></rect>
-<path d="M 866.0 2334.0 C 882.0 2334.0, 892.0 2334.0, 908.0 2334.0" fill="none" stroke="#56d364" stroke-opacity="0.65" stroke-width="2.0" class="flow-fast"/>
-<circle r="3.2" fill="#56d364" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.40s" begin="-2.40s" repeatCount="indefinite" path="M 866.0 2334.0 C 882.0 2334.0, 892.0 2334.0, 908.0 2334.0"/></circle>
-<rect x="-2.1" y="-2.1" width="4.2" height="4.2" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.10s" begin="-4.20s" repeatCount="indefinite" path="M 866.0 2334.0 C 882.0 2334.0, 892.0 2334.0, 908.0 2334.0" rotate="auto"/></rect>
-<text x="42" y="2394" class="mono" font-size="11" fill="#9ba6b5">SOURCE: GITHUB API (AT1URI) • SNAPSHOT: 2026-12-26T21:08:17Z • SOLID GLOW = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>
+<rect x="22" y="2396" width="1156" height="172" rx="8" fill="#0b1018" fill-opacity="0.92" stroke="#223146" stroke-width="1.5"/><rect x="22" y="2396" width="220" height="2.2" fill="url(#sweep-grad)">  <animate attributeName="x" values="22;958;22" dur="5.8s" repeatCount="indefinite"/></rect><text x="42" y="2420" class="mono" font-size="13" font-weight="700" fill="#f7d77d" letter-spacing="1.2">OUTPUT TELEMETRY &amp; ARTIFACT CONVERGENCE BUS</text><path d="M 42 2442 L 140 2442 L 160 2428 L 178 2454 L 198 2420 L 218 2442 L 340 2442 L 360 2430 L 380 2452 L 400 2424 L 420 2442 L 560 2442 L 580 2426 L 600 2458 L 620 2418 L 640 2442 L 790 2442 L 810 2430 L 828 2454 L 848 2422 L 868 2442 L 1010 2442 L 1030 2428 L 1048 2452 L 1068 2426 L 1088 2442 L 1158 2442" fill="none" stroke="#79c0ff" stroke-opacity="0.3" stroke-width="1.4"/><path d="M 42 2442 L 140 2442 L 160 2428 L 178 2454 L 198 2420 L 218 2442 L 340 2442 L 360 2430 L 380 2452 L 400 2424 L 420 2442 L 560 2442 L 580 2426 L 600 2458 L 620 2418 L 640 2442 L 790 2442 L 810 2430 L 828 2454 L 848 2422 L 868 2442 L 1010 2442 L 1030 2428 L 1048 2452 L 1068 2426 L 1088 2442 L 1158 2442" fill="none" stroke="#56d364" stroke-opacity="0.82" stroke-width="1.4" class="flow-fast" filter="url(#glow-soft)"/>
+<circle r="2.8" fill="#56d364" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="3.80s" begin="-0.20s" repeatCount="indefinite" path="M 42 2442 L 140 2442 L 160 2428 L 178 2454 L 198 2420 L 218 2442 L 340 2442 L 360 2430 L 380 2452 L 400 2424 L 420 2442 L 560 2442 L 580 2426 L 600 2458 L 620 2418 L 640 2442 L 790 2442 L 810 2430 L 828 2454 L 848 2422 L 868 2442 L 1010 2442 L 1030 2428 L 1048 2452 L 1068 2426 L 1088 2442 L 1158 2442"/></circle>
+<circle r="2.2" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="5.20s" begin="-1.90s" repeatCount="indefinite" path="M 42 2442 L 140 2442 L 160 2428 L 178 2454 L 198 2420 L 218 2442 L 340 2442 L 360 2430 L 380 2452 L 400 2424 L 420 2442 L 560 2442 L 580 2426 L 600 2458 L 620 2418 L 640 2442 L 790 2442 L 810 2430 L 828 2454 L 848 2422 L 868 2442 L 1010 2442 L 1030 2428 L 1048 2452 L 1068 2426 L 1088 2442 L 1158 2442"/></circle>
+<rect x="48" y="2464" width="244" height="52" rx="5" fill="#0b111a" stroke="#c47d3b" stroke-opacity="0.82" stroke-width="1.5" filter="url(#glow-soft)"/><text x="170" y="2495" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#c47d3b">K8S / IAC BUS</text>
+<rect x="334" y="2464" width="244" height="52" rx="5" fill="#0b111a" stroke="#f7d77d" stroke-opacity="0.82" stroke-width="1.5" filter="url(#glow-soft)"/><text x="456" y="2495" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#f7d77d">EVAL MANIFOLD</text>
+<rect x="622" y="2464" width="244" height="52" rx="5" fill="#0b111a" stroke="#79c0ff" stroke-opacity="0.82" stroke-width="1.5" filter="url(#glow-soft)"/><text x="744" y="2495" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#79c0ff">MCP &amp; GUARDRAIL</text>
+<rect x="908" y="2464" width="244" height="52" rx="5" fill="#0b111a" stroke="#56d364" stroke-opacity="0.82" stroke-width="1.5" filter="url(#glow-soft)"/><text x="1030" y="2495" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#56d364">SYSTEMS &amp; CV STREAM</text>
+<path d="M 312.0 2352.0 C 258.0 2369.9, 224.0 2446.1, 170.0 2464.0" fill="none" stroke="#c47d3b" stroke-opacity="0.65" stroke-width="2.0" class="flow-fast"/>
+<circle r="3.2" fill="#c47d3b" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.00s" begin="0.00s" repeatCount="indefinite" path="M 312.0 2352.0 C 258.0 2369.9, 224.0 2446.1, 170.0 2464.0"/></circle>
+<rect x="-2.1" y="-2.1" width="4.2" height="4.2" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="3.00s" begin="0.00s" repeatCount="indefinite" path="M 312.0 2352.0 C 258.0 2369.9, 224.0 2446.1, 170.0 2464.0" rotate="auto"/></rect>
+<path d="M 312.0 2352.0 C 366.7 2369.9, 401.3 2446.1, 456.0 2464.0" fill="none" stroke="#f7d77d" stroke-opacity="0.65" stroke-width="2.0" class="flow-fast"/>
+<circle r="3.2" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.50s" begin="-0.40s" repeatCount="indefinite" path="M 312.0 2352.0 C 366.7 2369.9, 401.3 2446.1, 456.0 2464.0"/></circle>
+<rect x="-2.1" y="-2.1" width="4.2" height="4.2" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="3.75s" begin="-0.70s" repeatCount="indefinite" path="M 312.0 2352.0 C 366.7 2369.9, 401.3 2446.1, 456.0 2464.0" rotate="auto"/></rect>
+<path d="M 884.0 2352.0 C 830.8 2369.9, 797.2 2446.1, 744.0 2464.0" fill="none" stroke="#79c0ff" stroke-opacity="0.65" stroke-width="2.0" class="flow-fast"/>
+<circle r="3.2" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.90s" begin="-0.80s" repeatCount="indefinite" path="M 884.0 2352.0 C 830.8 2369.9, 797.2 2446.1, 744.0 2464.0"/></circle>
+<rect x="-2.1" y="-2.1" width="4.2" height="4.2" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.85s" begin="-1.40s" repeatCount="indefinite" path="M 884.0 2352.0 C 830.8 2369.9, 797.2 2446.1, 744.0 2464.0" rotate="auto"/></rect>
+<path d="M 884.0 2352.0 C 939.5 2369.9, 974.5 2446.1, 1030.0 2464.0" fill="none" stroke="#56d364" stroke-opacity="0.65" stroke-width="2.0" class="flow-fast"/>
+<circle r="3.2" fill="#56d364" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.40s" begin="-1.20s" repeatCount="indefinite" path="M 884.0 2352.0 C 939.5 2369.9, 974.5 2446.1, 1030.0 2464.0"/></circle>
+<rect x="-2.1" y="-2.1" width="4.2" height="4.2" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="3.60s" begin="-2.10s" repeatCount="indefinite" path="M 884.0 2352.0 C 939.5 2369.9, 974.5 2446.1, 1030.0 2464.0" rotate="auto"/></rect>
+<path d="M 292.0 2490.0 C 308.0 2490.0, 318.0 2490.0, 334.0 2490.0" fill="none" stroke="#f7d77d" stroke-opacity="0.65" stroke-width="2.0" class="flow-fast"/>
+<circle r="3.2" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.50s" begin="-1.60s" repeatCount="indefinite" path="M 292.0 2490.0 C 308.0 2490.0, 318.0 2490.0, 334.0 2490.0"/></circle>
+<rect x="-2.1" y="-2.1" width="4.2" height="4.2" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.25s" begin="-2.80s" repeatCount="indefinite" path="M 292.0 2490.0 C 308.0 2490.0, 318.0 2490.0, 334.0 2490.0" rotate="auto"/></rect>
+<path d="M 578.0 2490.0 C 594.7 2490.0, 605.3 2490.0, 622.0 2490.0" fill="none" stroke="#79c0ff" stroke-opacity="0.65" stroke-width="2.0" class="flow-fast"/>
+<circle r="3.2" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.70s" begin="-2.00s" repeatCount="indefinite" path="M 578.0 2490.0 C 594.7 2490.0, 605.3 2490.0, 622.0 2490.0"/></circle>
+<rect x="-2.1" y="-2.1" width="4.2" height="4.2" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.55s" begin="-3.50s" repeatCount="indefinite" path="M 578.0 2490.0 C 594.7 2490.0, 605.3 2490.0, 622.0 2490.0" rotate="auto"/></rect>
+<path d="M 866.0 2490.0 C 882.0 2490.0, 892.0 2490.0, 908.0 2490.0" fill="none" stroke="#56d364" stroke-opacity="0.65" stroke-width="2.0" class="flow-fast"/>
+<circle r="3.2" fill="#56d364" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.40s" begin="-2.40s" repeatCount="indefinite" path="M 866.0 2490.0 C 882.0 2490.0, 892.0 2490.0, 908.0 2490.0"/></circle>
+<rect x="-2.1" y="-2.1" width="4.2" height="4.2" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.10s" begin="-4.20s" repeatCount="indefinite" path="M 866.0 2490.0 C 882.0 2490.0, 892.0 2490.0, 908.0 2490.0" rotate="auto"/></rect>
+<text x="42" y="2550" class="mono" font-size="11" fill="#9ba6b5">SOURCE: GITHUB API (AT1URI) • SNAPSHOT: 2026-12-27T00:39:36Z • SOLID GLOW = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>
 </g>
 <g id="layer-production-units">
 <a href="https://github.com/AT1URI/Target-Reconciliation-Service" target="_blank" rel="noopener noreferrer" class="unit-link">
@@ -806,7 +850,7 @@
 <rect class="unit-shell" x="42" y="634" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="42" y="634" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.95"/>
 <circle cx="60" cy="656" r="5.2" fill="#3fb950" class="pulse-ok" filter="url(#glow-gold)"/><text x="73" y="661" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Gitops-OTel-chaos-plat..</text>
 <text x="58" y="683" class="sans" font-size="11.5" fill="#9ba6b5">EKS GitOps &amp; Chaos Platform</text><text x="58" y="704" class="mono" font-size="11" font-weight="600" fill="#c47d3b">JavaScript</text><text x="292" y="704" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (2)</text>
-<text x="292" y="683" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#f7d77d">★47</text>
+<text x="292" y="683" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#f7d77d">★48</text>
 <path d="M 60.0 740.0 L 117.0 733.0 L 174.0 731.0 L 231.0 733.0 L 288.0 740.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 60.0 740.0 L 117.0 733.0 L 174.0 731.0 L 231.0 733.0 L 288.0 740.0" fill="none" stroke="#c47d3b" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
 <circle r="2.8" fill="#c47d3b" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.06s" begin="-3.79s" repeatCount="indefinite" path="M 60.0 740.0 L 117.0 733.0 L 174.0 731.0 L 231.0 733.0 L 288.0 740.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.96"><animateMotion dur="5.36s" begin="-0.07s" repeatCount="indefinite" path="M 60.0 740.0 L 117.0 733.0 L 174.0 731.0 L 231.0 733.0 L 288.0 740.0" rotate="auto"/></rect>
@@ -1018,7 +1062,7 @@
 <g id="unit-DiffMind">
 <rect class="unit-shell" x="610" y="1338" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="610" y="1338" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.95"/>
 <circle cx="628" cy="1360" r="5.2" fill="#3fb950" class="pulse-ok" filter="url(#glow-gold)"/><text x="641" y="1365" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">DiffMind</text>
-<text x="626" y="1387" class="sans" font-size="11.5" fill="#9ba6b5">AI PR Intelligence &amp; Review</text><text x="626" y="1408" class="mono" font-size="11" font-weight="600" fill="#f7d77d">Python</text><text x="860" y="1408" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (11)</text>
+<text x="626" y="1387" class="sans" font-size="11.5" fill="#9ba6b5">AI PR Intelligence &amp; Review</text><text x="626" y="1408" class="mono" font-size="11" font-weight="600" fill="#f7d77d">Python • v0.0.1</text><text x="860" y="1408" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (11)</text>
 <path d="M 628.0 1444.0 L 685.0 1437.0 L 742.0 1435.0 L 799.0 1437.0 L 856.0 1444.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 628.0 1444.0 L 685.0 1437.0 L 742.0 1435.0 L 799.0 1437.0 L 856.0 1444.0" fill="none" stroke="#f7d77d" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
 <circle r="2.8" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.31s" begin="-1.47s" repeatCount="indefinite" path="M 628.0 1444.0 L 685.0 1437.0 L 742.0 1435.0 L 799.0 1437.0 L 856.0 1444.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.96"><animateMotion dur="3.05s" begin="-0.45s" repeatCount="indefinite" path="M 628.0 1444.0 L 685.0 1437.0 L 742.0 1435.0 L 799.0 1437.0 L 856.0 1444.0" rotate="auto"/></rect>
@@ -1049,18 +1093,17 @@
 <a href="https://github.com/AT1URI/Mcp-Server-Atlas" target="_blank" rel="noopener noreferrer" class="unit-link">
 <title>Mcp-Server-Atlas — Open repository on GitHub</title>
 <g id="unit-Mcp-Server-Atlas">
-<rect class="unit-shell" x="42" y="1488" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="42" y="1488" width="4.5" height="128" rx="2" fill="#f05252" opacity="0.95"/>
-<rect x="40.2" y="1486.2" width="267.6" height="131.6" rx="7.5" fill="none" stroke="#f05252" stroke-width="1.4" class="pulse-fail" filter="url(#glow-soft)"/>
-<circle cx="60" cy="1510" r="5.2" fill="#f05252" class="pulse-fail" filter="url(#glow-gold)"/><text x="73" y="1515" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Mcp-Server-Atlas</text>
-<text x="58" y="1537" class="sans" font-size="11.5" fill="#9ba6b5">591-Server MCP Directory</text><text x="58" y="1558" class="mono" font-size="11" font-weight="600" fill="#f7d77d">Python</text><text x="292" y="1558" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#f05252">CI:FAIL (10)</text>
+<rect class="unit-shell" x="42" y="1488" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="42" y="1488" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.95"/>
+<circle cx="60" cy="1510" r="5.2" fill="#3fb950" class="pulse-ok" filter="url(#glow-gold)"/><text x="73" y="1515" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Mcp-Server-Atlas</text>
+<text x="58" y="1537" class="sans" font-size="11.5" fill="#9ba6b5">591-Server MCP Directory</text><text x="58" y="1558" class="mono" font-size="11" font-weight="600" fill="#f7d77d">Python</text><text x="292" y="1558" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (10)</text>
 <path d="M 60.0 1594.0 L 117.0 1587.0 L 174.0 1585.0 L 231.0 1587.0 L 288.0 1594.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 60.0 1594.0 L 117.0 1587.0 L 174.0 1585.0 L 231.0 1587.0 L 288.0 1594.0" fill="none" stroke="#f7d77d" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
 <circle r="2.8" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.67s" begin="-0.63s" repeatCount="indefinite" path="M 60.0 1594.0 L 117.0 1587.0 L 174.0 1585.0 L 231.0 1587.0 L 288.0 1594.0"/></circle>
-<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#f05252" opacity="0.96"><animateMotion dur="2.20s" begin="-0.80s" repeatCount="indefinite" path="M 60.0 1594.0 L 117.0 1587.0 L 174.0 1585.0 L 231.0 1587.0 L 288.0 1594.0" rotate="auto"/></rect>
+<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.96"><animateMotion dur="2.20s" begin="-0.80s" repeatCount="indefinite" path="M 60.0 1594.0 L 117.0 1587.0 L 174.0 1585.0 L 231.0 1587.0 L 288.0 1594.0" rotate="auto"/></rect>
 <circle cx="60.0" cy="1594.0" r="4.3" fill="#090e16" stroke="#f7d77d" stroke-width="1.5" filter="url(#glow-soft)"/><circle cx="60.0" cy="1594.0" r="1.9" fill="#f7d77d"/><text x="60.0" y="1606.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f7d77d" opacity="0.95">SRC</text>
-<circle cx="117.0" cy="1587.0" r="4.3" fill="#090e16" stroke="#e0b34c" stroke-width="1.5"/><circle cx="117.0" cy="1587.0" r="1.9" fill="#e0b34c"/><text x="117.0" y="1599.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#e0b34c" opacity="0.95">BLD</text>
-<circle cx="174.0" cy="1585.0" r="4.3" fill="#090e16" stroke="#e3a008" stroke-width="1.5"/><circle cx="174.0" cy="1585.0" r="1.9" fill="#e3a008"/><text x="174.0" y="1597.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#e3a008" opacity="0.95">SEC</text>
-<circle cx="231.0" cy="1587.0" r="4.3" fill="#090e16" stroke="#f05252" stroke-width="1.5" class="pulse-fail" filter="url(#glow-soft)"/><circle cx="231.0" cy="1587.0" r="1.9" fill="#f05252"/><text x="231.0" y="1599.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f05252" opacity="0.95">TST</text>
-<circle cx="288.0" cy="1594.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="288.0" cy="1594.0" r="1.9" fill="#586069"/><text x="288.0" y="1606.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
+<circle cx="117.0" cy="1587.0" r="4.3" fill="#090e16" stroke="#f7d77d" stroke-width="1.5" filter="url(#glow-soft)"/><circle cx="117.0" cy="1587.0" r="1.9" fill="#f7d77d"/><text x="117.0" y="1599.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f7d77d" opacity="0.95">BLD</text>
+<circle cx="174.0" cy="1585.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="174.0" cy="1585.0" r="1.9" fill="#79c0ff"/><text x="174.0" y="1597.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SEC</text>
+<circle cx="231.0" cy="1587.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="231.0" cy="1587.0" r="1.9" fill="#56d364"/><text x="231.0" y="1599.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">TST</text>
+<circle cx="288.0" cy="1594.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="288.0" cy="1594.0" r="1.9" fill="#56d364"/><text x="288.0" y="1606.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">OPS</text>
 </g>
 </a>
 <a href="https://github.com/AT1URI/Token-Tariff" target="_blank" rel="noopener noreferrer" class="unit-link">
@@ -1134,164 +1177,181 @@
 <a href="https://github.com/AT1URI/Oriel" target="_blank" rel="noopener noreferrer" class="unit-link">
 <title>Oriel — Open repository on GitHub</title>
 <g id="unit-Oriel">
-<rect class="unit-shell" x="42" y="1742" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="42" y="1742" width="4.5" height="128" rx="2" fill="#f05252" opacity="0.95"/>
-<rect x="40.2" y="1740.2" width="267.6" height="131.6" rx="7.5" fill="none" stroke="#f05252" stroke-width="1.4" class="pulse-fail" filter="url(#glow-soft)"/>
-<circle cx="60" cy="1764" r="5.2" fill="#f05252" class="pulse-fail" filter="url(#glow-gold)"/><text x="73" y="1769" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Oriel</text>
-<text x="58" y="1791" class="sans" font-size="11.5" fill="#9ba6b5">Rust Semantic Search Engine</text><text x="58" y="1812" class="mono" font-size="11" font-weight="600" fill="#79c0ff">Rust</text><text x="292" y="1812" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#f05252">CI:FAIL (0)</text>
-<text x="292" y="1791" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#f7d77d">★2</text>
-<path d="M 60.0 1848.0 L 117.0 1841.0 L 174.0 1839.0 L 231.0 1841.0 L 288.0 1848.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 60.0 1848.0 L 117.0 1841.0 L 174.0 1839.0 L 231.0 1841.0 L 288.0 1848.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
-<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.01s" begin="-0.00s" repeatCount="indefinite" path="M 60.0 1848.0 L 117.0 1841.0 L 174.0 1839.0 L 231.0 1841.0 L 288.0 1848.0"/></circle>
-<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#f05252" opacity="0.96"><animateMotion dur="2.66s" begin="-0.66s" repeatCount="indefinite" path="M 60.0 1848.0 L 117.0 1841.0 L 174.0 1839.0 L 231.0 1841.0 L 288.0 1848.0" rotate="auto"/></rect>
-<circle cx="60.0" cy="1848.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="60.0" cy="1848.0" r="1.9" fill="#79c0ff"/><text x="60.0" y="1860.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
-<circle cx="117.0" cy="1841.0" r="4.3" fill="#090e16" stroke="#e0b34c" stroke-width="1.5"/><circle cx="117.0" cy="1841.0" r="1.9" fill="#e0b34c"/><text x="117.0" y="1853.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#e0b34c" opacity="0.95">BLD</text>
-<circle cx="174.0" cy="1839.0" r="4.3" fill="#090e16" stroke="#e3a008" stroke-width="1.5"/><circle cx="174.0" cy="1839.0" r="1.9" fill="#e3a008"/><text x="174.0" y="1851.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#e3a008" opacity="0.95">SEC</text>
-<circle cx="231.0" cy="1841.0" r="4.3" fill="#090e16" stroke="#f05252" stroke-width="1.5" class="pulse-fail" filter="url(#glow-soft)"/><circle cx="231.0" cy="1841.0" r="1.9" fill="#f05252"/><text x="231.0" y="1853.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f05252" opacity="0.95">TST</text>
-<circle cx="288.0" cy="1848.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="288.0" cy="1848.0" r="1.9" fill="#586069"/><text x="288.0" y="1860.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
+<rect class="unit-shell" x="42" y="1898" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="42" y="1898" width="4.5" height="128" rx="2" fill="#f05252" opacity="0.95"/>
+<rect x="40.2" y="1896.2" width="267.6" height="131.6" rx="7.5" fill="none" stroke="#f05252" stroke-width="1.4" class="pulse-fail" filter="url(#glow-soft)"/>
+<circle cx="60" cy="1920" r="5.2" fill="#f05252" class="pulse-fail" filter="url(#glow-gold)"/><text x="73" y="1925" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Oriel</text>
+<text x="58" y="1947" class="sans" font-size="11.5" fill="#9ba6b5">Rust Semantic Search Engine</text><text x="58" y="1968" class="mono" font-size="11" font-weight="600" fill="#79c0ff">Rust</text><text x="292" y="1968" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#f05252">CI:FAIL (0)</text>
+<text x="292" y="1947" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#f7d77d">★2</text>
+<path d="M 60.0 2004.0 L 117.0 1997.0 L 174.0 1995.0 L 231.0 1997.0 L 288.0 2004.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 60.0 2004.0 L 117.0 1997.0 L 174.0 1995.0 L 231.0 1997.0 L 288.0 2004.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
+<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.01s" begin="-0.00s" repeatCount="indefinite" path="M 60.0 2004.0 L 117.0 1997.0 L 174.0 1995.0 L 231.0 1997.0 L 288.0 2004.0"/></circle>
+<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#f05252" opacity="0.96"><animateMotion dur="2.66s" begin="-0.66s" repeatCount="indefinite" path="M 60.0 2004.0 L 117.0 1997.0 L 174.0 1995.0 L 231.0 1997.0 L 288.0 2004.0" rotate="auto"/></rect>
+<circle cx="60.0" cy="2004.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="60.0" cy="2004.0" r="1.9" fill="#79c0ff"/><text x="60.0" y="2016.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
+<circle cx="117.0" cy="1997.0" r="4.3" fill="#090e16" stroke="#e0b34c" stroke-width="1.5"/><circle cx="117.0" cy="1997.0" r="1.9" fill="#e0b34c"/><text x="117.0" y="2009.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#e0b34c" opacity="0.95">BLD</text>
+<circle cx="174.0" cy="1995.0" r="4.3" fill="#090e16" stroke="#e3a008" stroke-width="1.5"/><circle cx="174.0" cy="1995.0" r="1.9" fill="#e3a008"/><text x="174.0" y="2007.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#e3a008" opacity="0.95">SEC</text>
+<circle cx="231.0" cy="1997.0" r="4.3" fill="#090e16" stroke="#f05252" stroke-width="1.5" class="pulse-fail" filter="url(#glow-soft)"/><circle cx="231.0" cy="1997.0" r="1.9" fill="#f05252"/><text x="231.0" y="2009.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f05252" opacity="0.95">TST</text>
+<circle cx="288.0" cy="2004.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="288.0" cy="2004.0" r="1.9" fill="#586069"/><text x="288.0" y="2016.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
 </g>
 </a>
 <a href="https://github.com/AT1URI/CoreMach9" target="_blank" rel="noopener noreferrer" class="unit-link">
 <title>CoreMach9 — Open repository on GitHub</title>
 <g id="unit-CoreMach9">
-<rect class="unit-shell" x="326" y="1750" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="326" y="1750" width="4.5" height="128" rx="2" fill="#586069" opacity="0.95"/>
-<circle cx="344" cy="1772" r="5.2" fill="#586069" class="pulse-ok" filter="url(#glow-gold)"/><text x="357" y="1777" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">CoreMach9</text>
-<text x="342" y="1799" class="sans" font-size="11.5" fill="#9ba6b5">C++ Drogon HTTP Perf Lab</text><text x="342" y="1820" class="mono" font-size="11" font-weight="600" fill="#79c0ff">C++</text><text x="576" y="1820" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#586069">NO-CI</text>
-<path d="M 344.0 1856.0 L 401.0 1849.0 L 458.0 1847.0 L 515.0 1849.0 L 572.0 1856.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 344.0 1856.0 L 401.0 1849.0 L 458.0 1847.0 L 515.0 1849.0 L 572.0 1856.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
-<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.52s" begin="-3.46s" repeatCount="indefinite" path="M 344.0 1856.0 L 401.0 1849.0 L 458.0 1847.0 L 515.0 1849.0 L 572.0 1856.0"/></circle>
-<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#586069" opacity="0.96"><animateMotion dur="5.97s" begin="-0.07s" repeatCount="indefinite" path="M 344.0 1856.0 L 401.0 1849.0 L 458.0 1847.0 L 515.0 1849.0 L 572.0 1856.0" rotate="auto"/></rect>
-<circle cx="344.0" cy="1856.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="344.0" cy="1856.0" r="1.9" fill="#79c0ff"/><text x="344.0" y="1868.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
-<circle cx="401.0" cy="1849.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="401.0" cy="1849.0" r="1.9" fill="#586069"/><text x="401.0" y="1861.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">BLD</text>
-<circle cx="458.0" cy="1847.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="458.0" cy="1847.0" r="1.9" fill="#586069"/><text x="458.0" y="1859.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">SEC</text>
-<circle cx="515.0" cy="1849.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="515.0" cy="1849.0" r="1.9" fill="#586069"/><text x="515.0" y="1861.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">TST</text>
-<circle cx="572.0" cy="1856.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="572.0" cy="1856.0" r="1.9" fill="#586069"/><text x="572.0" y="1868.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
+<rect class="unit-shell" x="326" y="1906" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="326" y="1906" width="4.5" height="128" rx="2" fill="#586069" opacity="0.95"/>
+<circle cx="344" cy="1928" r="5.2" fill="#586069" class="pulse-ok" filter="url(#glow-gold)"/><text x="357" y="1933" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">CoreMach9</text>
+<text x="342" y="1955" class="sans" font-size="11.5" fill="#9ba6b5">C++ Drogon HTTP Perf Lab</text><text x="342" y="1976" class="mono" font-size="11" font-weight="600" fill="#79c0ff">C++</text><text x="576" y="1976" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#586069">NO-CI</text>
+<path d="M 344.0 2012.0 L 401.0 2005.0 L 458.0 2003.0 L 515.0 2005.0 L 572.0 2012.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 344.0 2012.0 L 401.0 2005.0 L 458.0 2003.0 L 515.0 2005.0 L 572.0 2012.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
+<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.52s" begin="-3.46s" repeatCount="indefinite" path="M 344.0 2012.0 L 401.0 2005.0 L 458.0 2003.0 L 515.0 2005.0 L 572.0 2012.0"/></circle>
+<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#586069" opacity="0.96"><animateMotion dur="5.97s" begin="-0.07s" repeatCount="indefinite" path="M 344.0 2012.0 L 401.0 2005.0 L 458.0 2003.0 L 515.0 2005.0 L 572.0 2012.0" rotate="auto"/></rect>
+<circle cx="344.0" cy="2012.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="344.0" cy="2012.0" r="1.9" fill="#79c0ff"/><text x="344.0" y="2024.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
+<circle cx="401.0" cy="2005.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="401.0" cy="2005.0" r="1.9" fill="#586069"/><text x="401.0" y="2017.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">BLD</text>
+<circle cx="458.0" cy="2003.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="458.0" cy="2003.0" r="1.9" fill="#586069"/><text x="458.0" y="2015.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">SEC</text>
+<circle cx="515.0" cy="2005.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="515.0" cy="2005.0" r="1.9" fill="#586069"/><text x="515.0" y="2017.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">TST</text>
+<circle cx="572.0" cy="2012.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="572.0" cy="2012.0" r="1.9" fill="#586069"/><text x="572.0" y="2024.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
 </g>
 </a>
 <a href="https://github.com/AT1URI/LoadMach9" target="_blank" rel="noopener noreferrer" class="unit-link">
 <title>LoadMach9 — Open repository on GitHub</title>
 <g id="unit-LoadMach9">
-<rect class="unit-shell" x="610" y="1742" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="610" y="1742" width="4.5" height="128" rx="2" fill="#586069" opacity="0.95"/>
-<circle cx="628" cy="1764" r="5.2" fill="#586069" class="pulse-ok" filter="url(#glow-gold)"/><text x="641" y="1769" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">LoadMach9</text>
-<text x="626" y="1791" class="sans" font-size="11.5" fill="#9ba6b5">Node.js Load Benchmark Lab</text><text x="626" y="1812" class="mono" font-size="11" font-weight="600" fill="#79c0ff">JavaScript</text><text x="860" y="1812" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#586069">NO-CI</text>
-<path d="M 628.0 1848.0 L 685.0 1841.0 L 742.0 1839.0 L 799.0 1841.0 L 856.0 1848.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 628.0 1848.0 L 685.0 1841.0 L 742.0 1839.0 L 799.0 1841.0 L 856.0 1848.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
-<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.67s" begin="-0.27s" repeatCount="indefinite" path="M 628.0 1848.0 L 685.0 1841.0 L 742.0 1839.0 L 799.0 1841.0 L 856.0 1848.0"/></circle>
-<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#586069" opacity="0.96"><animateMotion dur="6.17s" begin="-2.57s" repeatCount="indefinite" path="M 628.0 1848.0 L 685.0 1841.0 L 742.0 1839.0 L 799.0 1841.0 L 856.0 1848.0" rotate="auto"/></rect>
-<circle cx="628.0" cy="1848.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="628.0" cy="1848.0" r="1.9" fill="#79c0ff"/><text x="628.0" y="1860.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
-<circle cx="685.0" cy="1841.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="685.0" cy="1841.0" r="1.9" fill="#586069"/><text x="685.0" y="1853.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">BLD</text>
-<circle cx="742.0" cy="1839.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="742.0" cy="1839.0" r="1.9" fill="#586069"/><text x="742.0" y="1851.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">SEC</text>
-<circle cx="799.0" cy="1841.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="799.0" cy="1841.0" r="1.9" fill="#586069"/><text x="799.0" y="1853.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">TST</text>
-<circle cx="856.0" cy="1848.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="856.0" cy="1848.0" r="1.9" fill="#586069"/><text x="856.0" y="1860.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
+<rect class="unit-shell" x="610" y="1898" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="610" y="1898" width="4.5" height="128" rx="2" fill="#586069" opacity="0.95"/>
+<circle cx="628" cy="1920" r="5.2" fill="#586069" class="pulse-ok" filter="url(#glow-gold)"/><text x="641" y="1925" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">LoadMach9</text>
+<text x="626" y="1947" class="sans" font-size="11.5" fill="#9ba6b5">Node.js Load Benchmark Lab</text><text x="626" y="1968" class="mono" font-size="11" font-weight="600" fill="#79c0ff">JavaScript</text><text x="860" y="1968" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#586069">NO-CI</text>
+<path d="M 628.0 2004.0 L 685.0 1997.0 L 742.0 1995.0 L 799.0 1997.0 L 856.0 2004.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 628.0 2004.0 L 685.0 1997.0 L 742.0 1995.0 L 799.0 1997.0 L 856.0 2004.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
+<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.67s" begin="-0.27s" repeatCount="indefinite" path="M 628.0 2004.0 L 685.0 1997.0 L 742.0 1995.0 L 799.0 1997.0 L 856.0 2004.0"/></circle>
+<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#586069" opacity="0.96"><animateMotion dur="6.17s" begin="-2.57s" repeatCount="indefinite" path="M 628.0 2004.0 L 685.0 1997.0 L 742.0 1995.0 L 799.0 1997.0 L 856.0 2004.0" rotate="auto"/></rect>
+<circle cx="628.0" cy="2004.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="628.0" cy="2004.0" r="1.9" fill="#79c0ff"/><text x="628.0" y="2016.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
+<circle cx="685.0" cy="1997.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="685.0" cy="1997.0" r="1.9" fill="#586069"/><text x="685.0" y="2009.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">BLD</text>
+<circle cx="742.0" cy="1995.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="742.0" cy="1995.0" r="1.9" fill="#586069"/><text x="742.0" y="2007.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">SEC</text>
+<circle cx="799.0" cy="1997.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="799.0" cy="1997.0" r="1.9" fill="#586069"/><text x="799.0" y="2009.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">TST</text>
+<circle cx="856.0" cy="2004.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="856.0" cy="2004.0" r="1.9" fill="#586069"/><text x="856.0" y="2016.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
 </g>
 </a>
 <a href="https://github.com/AT1URI/FrameworkFaceoff" target="_blank" rel="noopener noreferrer" class="unit-link">
 <title>FrameworkFaceoff — Open repository on GitHub</title>
 <g id="unit-FrameworkFaceoff">
-<rect class="unit-shell" x="894" y="1750" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="894" y="1750" width="4.5" height="128" rx="2" fill="#9ba6b5" opacity="0.95"/>
-<circle cx="912" cy="1772" r="5.2" fill="#9ba6b5" class="pulse-ok" filter="url(#glow-gold)"/><text x="925" y="1777" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">FrameworkFaceoff</text>
-<text x="910" y="1799" class="sans" font-size="11.5" fill="#9ba6b5">Cross-Framework Benchmark</text><text x="910" y="1820" class="mono" font-size="11" font-weight="600" fill="#79c0ff">C#</text><text x="1144" y="1820" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#9ba6b5">CI:IDLE (6)</text>
-<path d="M 912.0 1856.0 L 969.0 1849.0 L 1026.0 1847.0 L 1083.0 1849.0 L 1140.0 1856.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 912.0 1856.0 L 969.0 1849.0 L 1026.0 1847.0 L 1083.0 1849.0 L 1140.0 1856.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
-<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="3.26s" begin="-1.91s" repeatCount="indefinite" path="M 912.0 1856.0 L 969.0 1849.0 L 1026.0 1847.0 L 1083.0 1849.0 L 1140.0 1856.0"/></circle>
-<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#9ba6b5" opacity="0.96"><animateMotion dur="4.31s" begin="-0.97s" repeatCount="indefinite" path="M 912.0 1856.0 L 969.0 1849.0 L 1026.0 1847.0 L 1083.0 1849.0 L 1140.0 1856.0" rotate="auto"/></rect>
-<circle cx="912.0" cy="1856.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="912.0" cy="1856.0" r="1.9" fill="#79c0ff"/><text x="912.0" y="1868.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
-<circle cx="969.0" cy="1849.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="969.0" cy="1849.0" r="1.9" fill="#586069"/><text x="969.0" y="1861.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">BLD</text>
-<circle cx="1026.0" cy="1847.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="1026.0" cy="1847.0" r="1.9" fill="#586069"/><text x="1026.0" y="1859.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">SEC</text>
-<circle cx="1083.0" cy="1849.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="1083.0" cy="1849.0" r="1.9" fill="#586069"/><text x="1083.0" y="1861.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">TST</text>
-<circle cx="1140.0" cy="1856.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="1140.0" cy="1856.0" r="1.9" fill="#586069"/><text x="1140.0" y="1868.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
+<rect class="unit-shell" x="894" y="1906" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="894" y="1906" width="4.5" height="128" rx="2" fill="#9ba6b5" opacity="0.95"/>
+<circle cx="912" cy="1928" r="5.2" fill="#9ba6b5" class="pulse-ok" filter="url(#glow-gold)"/><text x="925" y="1933" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">FrameworkFaceoff</text>
+<text x="910" y="1955" class="sans" font-size="11.5" fill="#9ba6b5">Cross-Framework Benchmark</text><text x="910" y="1976" class="mono" font-size="11" font-weight="600" fill="#79c0ff">C#</text><text x="1144" y="1976" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#9ba6b5">CI:IDLE (6)</text>
+<path d="M 912.0 2012.0 L 969.0 2005.0 L 1026.0 2003.0 L 1083.0 2005.0 L 1140.0 2012.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 912.0 2012.0 L 969.0 2005.0 L 1026.0 2003.0 L 1083.0 2005.0 L 1140.0 2012.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
+<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="3.26s" begin="-1.91s" repeatCount="indefinite" path="M 912.0 2012.0 L 969.0 2005.0 L 1026.0 2003.0 L 1083.0 2005.0 L 1140.0 2012.0"/></circle>
+<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#9ba6b5" opacity="0.96"><animateMotion dur="4.31s" begin="-0.97s" repeatCount="indefinite" path="M 912.0 2012.0 L 969.0 2005.0 L 1026.0 2003.0 L 1083.0 2005.0 L 1140.0 2012.0" rotate="auto"/></rect>
+<circle cx="912.0" cy="2012.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="912.0" cy="2012.0" r="1.9" fill="#79c0ff"/><text x="912.0" y="2024.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
+<circle cx="969.0" cy="2005.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="969.0" cy="2005.0" r="1.9" fill="#586069"/><text x="969.0" y="2017.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">BLD</text>
+<circle cx="1026.0" cy="2003.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="1026.0" cy="2003.0" r="1.9" fill="#586069"/><text x="1026.0" y="2015.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">SEC</text>
+<circle cx="1083.0" cy="2005.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="1083.0" cy="2005.0" r="1.9" fill="#586069"/><text x="1083.0" y="2017.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">TST</text>
+<circle cx="1140.0" cy="2012.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="1140.0" cy="2012.0" r="1.9" fill="#586069"/><text x="1140.0" y="2024.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
 </g>
 </a>
 <a href="https://github.com/AT1URI/Synoptic" target="_blank" rel="noopener noreferrer" class="unit-link">
 <title>Synoptic — Open repository on GitHub</title>
 <g id="unit-Synoptic">
-<rect class="unit-shell" x="42" y="1892" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="42" y="1892" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.95"/>
-<circle cx="60" cy="1914" r="5.2" fill="#3fb950" class="pulse-ok" filter="url(#glow-gold)"/><text x="73" y="1919" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Synoptic</text>
-<text x="58" y="1941" class="sans" font-size="11.5" fill="#9ba6b5">Geospatial Intelligence</text><text x="58" y="1962" class="mono" font-size="11" font-weight="600" fill="#79c0ff">JavaScript</text><text x="292" y="1962" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (2)</text>
-<path d="M 60.0 1998.0 L 117.0 1991.0 L 174.0 1989.0 L 231.0 1991.0 L 288.0 1998.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 60.0 1998.0 L 117.0 1991.0 L 174.0 1989.0 L 231.0 1991.0 L 288.0 1998.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
-<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.95s" begin="-0.82s" repeatCount="indefinite" path="M 60.0 1998.0 L 117.0 1991.0 L 174.0 1989.0 L 231.0 1991.0 L 288.0 1998.0"/></circle>
-<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.96"><animateMotion dur="6.54s" begin="-0.13s" repeatCount="indefinite" path="M 60.0 1998.0 L 117.0 1991.0 L 174.0 1989.0 L 231.0 1991.0 L 288.0 1998.0" rotate="auto"/></rect>
-<circle cx="60.0" cy="1998.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="60.0" cy="1998.0" r="1.9" fill="#79c0ff"/><text x="60.0" y="2010.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
-<circle cx="117.0" cy="1991.0" r="4.3" fill="#090e16" stroke="#f7d77d" stroke-width="1.5" filter="url(#glow-soft)"/><circle cx="117.0" cy="1991.0" r="1.9" fill="#f7d77d"/><text x="117.0" y="2003.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f7d77d" opacity="0.95">BLD</text>
-<circle cx="174.0" cy="1989.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="174.0" cy="1989.0" r="1.9" fill="#79c0ff"/><text x="174.0" y="2001.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SEC</text>
-<circle cx="231.0" cy="1991.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="231.0" cy="1991.0" r="1.9" fill="#56d364"/><text x="231.0" y="2003.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">TST</text>
-<circle cx="288.0" cy="1998.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="288.0" cy="1998.0" r="1.9" fill="#56d364"/><text x="288.0" y="2010.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">OPS</text>
+<rect class="unit-shell" x="42" y="2048" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="42" y="2048" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.95"/>
+<circle cx="60" cy="2070" r="5.2" fill="#3fb950" class="pulse-ok" filter="url(#glow-gold)"/><text x="73" y="2075" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Synoptic</text>
+<text x="58" y="2097" class="sans" font-size="11.5" fill="#9ba6b5">Geospatial Intelligence</text><text x="58" y="2118" class="mono" font-size="11" font-weight="600" fill="#79c0ff">JavaScript</text><text x="292" y="2118" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (2)</text>
+<path d="M 60.0 2154.0 L 117.0 2147.0 L 174.0 2145.0 L 231.0 2147.0 L 288.0 2154.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 60.0 2154.0 L 117.0 2147.0 L 174.0 2145.0 L 231.0 2147.0 L 288.0 2154.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
+<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.95s" begin="-0.82s" repeatCount="indefinite" path="M 60.0 2154.0 L 117.0 2147.0 L 174.0 2145.0 L 231.0 2147.0 L 288.0 2154.0"/></circle>
+<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.96"><animateMotion dur="6.54s" begin="-0.13s" repeatCount="indefinite" path="M 60.0 2154.0 L 117.0 2147.0 L 174.0 2145.0 L 231.0 2147.0 L 288.0 2154.0" rotate="auto"/></rect>
+<circle cx="60.0" cy="2154.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="60.0" cy="2154.0" r="1.9" fill="#79c0ff"/><text x="60.0" y="2166.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
+<circle cx="117.0" cy="2147.0" r="4.3" fill="#090e16" stroke="#f7d77d" stroke-width="1.5" filter="url(#glow-soft)"/><circle cx="117.0" cy="2147.0" r="1.9" fill="#f7d77d"/><text x="117.0" y="2159.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f7d77d" opacity="0.95">BLD</text>
+<circle cx="174.0" cy="2145.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="174.0" cy="2145.0" r="1.9" fill="#79c0ff"/><text x="174.0" y="2157.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SEC</text>
+<circle cx="231.0" cy="2147.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="231.0" cy="2147.0" r="1.9" fill="#56d364"/><text x="231.0" y="2159.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">TST</text>
+<circle cx="288.0" cy="2154.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="288.0" cy="2154.0" r="1.9" fill="#56d364"/><text x="288.0" y="2166.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">OPS</text>
 </g>
 </a>
 <a href="https://github.com/AT1URI/Orbiscope" target="_blank" rel="noopener noreferrer" class="unit-link">
 <title>Orbiscope — Open repository on GitHub</title>
 <g id="unit-Orbiscope">
-<rect class="unit-shell" x="326" y="1900" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="326" y="1900" width="4.5" height="128" rx="2" fill="#586069" opacity="0.95"/>
-<circle cx="344" cy="1922" r="5.2" fill="#586069" class="pulse-ok" filter="url(#glow-gold)"/><text x="357" y="1927" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Orbiscope</text>
-<text x="342" y="1949" class="sans" font-size="11.5" fill="#9ba6b5">Terrain Image Geolocation</text><text x="342" y="1970" class="mono" font-size="11" font-weight="600" fill="#79c0ff">Python</text><text x="576" y="1970" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#586069">NO-CI</text>
-<path d="M 344.0 2006.0 L 401.0 1999.0 L 458.0 1997.0 L 515.0 1999.0 L 572.0 2006.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 344.0 2006.0 L 401.0 1999.0 L 458.0 1997.0 L 515.0 1999.0 L 572.0 2006.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
-<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.51s" begin="-3.89s" repeatCount="indefinite" path="M 344.0 2006.0 L 401.0 1999.0 L 458.0 1997.0 L 515.0 1999.0 L 572.0 2006.0"/></circle>
-<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#586069" opacity="0.96"><animateMotion dur="5.96s" begin="-4.37s" repeatCount="indefinite" path="M 344.0 2006.0 L 401.0 1999.0 L 458.0 1997.0 L 515.0 1999.0 L 572.0 2006.0" rotate="auto"/></rect>
-<circle cx="344.0" cy="2006.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="344.0" cy="2006.0" r="1.9" fill="#79c0ff"/><text x="344.0" y="2018.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
-<circle cx="401.0" cy="1999.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="401.0" cy="1999.0" r="1.9" fill="#586069"/><text x="401.0" y="2011.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">BLD</text>
-<circle cx="458.0" cy="1997.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="458.0" cy="1997.0" r="1.9" fill="#586069"/><text x="458.0" y="2009.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">SEC</text>
-<circle cx="515.0" cy="1999.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="515.0" cy="1999.0" r="1.9" fill="#586069"/><text x="515.0" y="2011.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">TST</text>
-<circle cx="572.0" cy="2006.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="572.0" cy="2006.0" r="1.9" fill="#586069"/><text x="572.0" y="2018.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
+<rect class="unit-shell" x="326" y="2056" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="326" y="2056" width="4.5" height="128" rx="2" fill="#586069" opacity="0.95"/>
+<circle cx="344" cy="2078" r="5.2" fill="#586069" class="pulse-ok" filter="url(#glow-gold)"/><text x="357" y="2083" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Orbiscope</text>
+<text x="342" y="2105" class="sans" font-size="11.5" fill="#9ba6b5">Terrain Image Geolocation</text><text x="342" y="2126" class="mono" font-size="11" font-weight="600" fill="#79c0ff">Python</text><text x="576" y="2126" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#586069">NO-CI</text>
+<path d="M 344.0 2162.0 L 401.0 2155.0 L 458.0 2153.0 L 515.0 2155.0 L 572.0 2162.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 344.0 2162.0 L 401.0 2155.0 L 458.0 2153.0 L 515.0 2155.0 L 572.0 2162.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
+<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.51s" begin="-3.89s" repeatCount="indefinite" path="M 344.0 2162.0 L 401.0 2155.0 L 458.0 2153.0 L 515.0 2155.0 L 572.0 2162.0"/></circle>
+<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#586069" opacity="0.96"><animateMotion dur="5.96s" begin="-4.37s" repeatCount="indefinite" path="M 344.0 2162.0 L 401.0 2155.0 L 458.0 2153.0 L 515.0 2155.0 L 572.0 2162.0" rotate="auto"/></rect>
+<circle cx="344.0" cy="2162.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="344.0" cy="2162.0" r="1.9" fill="#79c0ff"/><text x="344.0" y="2174.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
+<circle cx="401.0" cy="2155.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="401.0" cy="2155.0" r="1.9" fill="#586069"/><text x="401.0" y="2167.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">BLD</text>
+<circle cx="458.0" cy="2153.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="458.0" cy="2153.0" r="1.9" fill="#586069"/><text x="458.0" y="2165.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">SEC</text>
+<circle cx="515.0" cy="2155.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="515.0" cy="2155.0" r="1.9" fill="#586069"/><text x="515.0" y="2167.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">TST</text>
+<circle cx="572.0" cy="2162.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="572.0" cy="2162.0" r="1.9" fill="#586069"/><text x="572.0" y="2174.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
 </g>
 </a>
 <a href="https://github.com/AT1URI/EDWIN" target="_blank" rel="noopener noreferrer" class="unit-link">
 <title>EDWIN — Open repository on GitHub</title>
 <g id="unit-EDWIN">
-<rect class="unit-shell" x="610" y="1892" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="610" y="1892" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.95"/>
-<circle cx="628" cy="1914" r="5.2" fill="#3fb950" class="pulse-ok" filter="url(#glow-gold)"/><text x="641" y="1919" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">EDWIN</text>
-<text x="626" y="1941" class="sans" font-size="11.5" fill="#9ba6b5">Vision &amp; Swarm OSINT</text><text x="626" y="1962" class="mono" font-size="11" font-weight="600" fill="#79c0ff">Python</text><text x="860" y="1962" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (4)</text>
-<path d="M 628.0 1998.0 L 685.0 1991.0 L 742.0 1989.0 L 799.0 1991.0 L 856.0 1998.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 628.0 1998.0 L 685.0 1991.0 L 742.0 1989.0 L 799.0 1991.0 L 856.0 1998.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
-<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.84s" begin="-0.99s" repeatCount="indefinite" path="M 628.0 1998.0 L 685.0 1991.0 L 742.0 1989.0 L 799.0 1991.0 L 856.0 1998.0"/></circle>
-<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.96"><animateMotion dur="6.39s" begin="-2.42s" repeatCount="indefinite" path="M 628.0 1998.0 L 685.0 1991.0 L 742.0 1989.0 L 799.0 1991.0 L 856.0 1998.0" rotate="auto"/></rect>
-<circle cx="628.0" cy="1998.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="628.0" cy="1998.0" r="1.9" fill="#79c0ff"/><text x="628.0" y="2010.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
-<circle cx="685.0" cy="1991.0" r="4.3" fill="#090e16" stroke="#f7d77d" stroke-width="1.5" filter="url(#glow-soft)"/><circle cx="685.0" cy="1991.0" r="1.9" fill="#f7d77d"/><text x="685.0" y="2003.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f7d77d" opacity="0.95">BLD</text>
-<circle cx="742.0" cy="1989.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="742.0" cy="1989.0" r="1.9" fill="#79c0ff"/><text x="742.0" y="2001.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SEC</text>
-<circle cx="799.0" cy="1991.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="799.0" cy="1991.0" r="1.9" fill="#56d364"/><text x="799.0" y="2003.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">TST</text>
-<circle cx="856.0" cy="1998.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="856.0" cy="1998.0" r="1.9" fill="#56d364"/><text x="856.0" y="2010.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">OPS</text>
+<rect class="unit-shell" x="610" y="2048" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="610" y="2048" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.95"/>
+<circle cx="628" cy="2070" r="5.2" fill="#3fb950" class="pulse-ok" filter="url(#glow-gold)"/><text x="641" y="2075" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">EDWIN</text>
+<text x="626" y="2097" class="sans" font-size="11.5" fill="#9ba6b5">Vision &amp; Swarm OSINT</text><text x="626" y="2118" class="mono" font-size="11" font-weight="600" fill="#79c0ff">Python</text><text x="860" y="2118" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (4)</text>
+<path d="M 628.0 2154.0 L 685.0 2147.0 L 742.0 2145.0 L 799.0 2147.0 L 856.0 2154.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 628.0 2154.0 L 685.0 2147.0 L 742.0 2145.0 L 799.0 2147.0 L 856.0 2154.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
+<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.84s" begin="-0.99s" repeatCount="indefinite" path="M 628.0 2154.0 L 685.0 2147.0 L 742.0 2145.0 L 799.0 2147.0 L 856.0 2154.0"/></circle>
+<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.96"><animateMotion dur="6.39s" begin="-2.42s" repeatCount="indefinite" path="M 628.0 2154.0 L 685.0 2147.0 L 742.0 2145.0 L 799.0 2147.0 L 856.0 2154.0" rotate="auto"/></rect>
+<circle cx="628.0" cy="2154.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="628.0" cy="2154.0" r="1.9" fill="#79c0ff"/><text x="628.0" y="2166.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
+<circle cx="685.0" cy="2147.0" r="4.3" fill="#090e16" stroke="#f7d77d" stroke-width="1.5" filter="url(#glow-soft)"/><circle cx="685.0" cy="2147.0" r="1.9" fill="#f7d77d"/><text x="685.0" y="2159.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f7d77d" opacity="0.95">BLD</text>
+<circle cx="742.0" cy="2145.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="742.0" cy="2145.0" r="1.9" fill="#79c0ff"/><text x="742.0" y="2157.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SEC</text>
+<circle cx="799.0" cy="2147.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="799.0" cy="2147.0" r="1.9" fill="#56d364"/><text x="799.0" y="2159.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">TST</text>
+<circle cx="856.0" cy="2154.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="856.0" cy="2154.0" r="1.9" fill="#56d364"/><text x="856.0" y="2166.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">OPS</text>
 </g>
 </a>
 <a href="https://github.com/AT1URI/BackSeat" target="_blank" rel="noopener noreferrer" class="unit-link">
 <title>BackSeat — Open repository on GitHub</title>
 <g id="unit-BackSeat">
-<rect class="unit-shell" x="894" y="1900" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="894" y="1900" width="4.5" height="128" rx="2" fill="#e3a008" opacity="0.95"/>
-<circle cx="912" cy="1922" r="5.2" fill="#e3a008" class="pulse-warn" filter="url(#glow-gold)"/><text x="925" y="1927" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">BackSeat</text>
-<text x="910" y="1949" class="sans" font-size="11.5" fill="#9ba6b5">ADAS Perception &amp; Control</text><text x="910" y="1970" class="mono" font-size="11" font-weight="600" fill="#79c0ff">Python</text><text x="1144" y="1970" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#e3a008">CI:WARN (6)</text>
-<path d="M 912.0 2006.0 L 969.0 1999.0 L 1026.0 1997.0 L 1083.0 1999.0 L 1140.0 2006.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 912.0 2006.0 L 969.0 1999.0 L 1026.0 1997.0 L 1083.0 1999.0 L 1140.0 2006.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
-<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="5.18s" begin="-4.29s" repeatCount="indefinite" path="M 912.0 2006.0 L 969.0 1999.0 L 1026.0 1997.0 L 1083.0 1999.0 L 1140.0 2006.0"/></circle>
-<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#e3a008" opacity="0.96"><animateMotion dur="6.84s" begin="-1.31s" repeatCount="indefinite" path="M 912.0 2006.0 L 969.0 1999.0 L 1026.0 1997.0 L 1083.0 1999.0 L 1140.0 2006.0" rotate="auto"/></rect>
-<circle cx="912.0" cy="2006.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="912.0" cy="2006.0" r="1.9" fill="#79c0ff"/><text x="912.0" y="2018.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
-<circle cx="969.0" cy="1999.0" r="4.3" fill="#090e16" stroke="#e0b34c" stroke-width="1.5"/><circle cx="969.0" cy="1999.0" r="1.9" fill="#e0b34c"/><text x="969.0" y="2011.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#e0b34c" opacity="0.95">BLD</text>
-<circle cx="1026.0" cy="1997.0" r="4.3" fill="#090e16" stroke="#e3a008" stroke-width="1.5"/><circle cx="1026.0" cy="1997.0" r="1.9" fill="#e3a008"/><text x="1026.0" y="2009.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#e3a008" opacity="0.95">SEC</text>
-<circle cx="1083.0" cy="1999.0" r="4.3" fill="#090e16" stroke="#e3a008" stroke-width="1.5"/><circle cx="1083.0" cy="1999.0" r="1.9" fill="#e3a008"/><text x="1083.0" y="2011.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#e3a008" opacity="0.95">TST</text>
-<circle cx="1140.0" cy="2006.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="1140.0" cy="2006.0" r="1.9" fill="#586069"/><text x="1140.0" y="2018.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
+<rect class="unit-shell" x="894" y="2056" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="894" y="2056" width="4.5" height="128" rx="2" fill="#e3a008" opacity="0.95"/>
+<circle cx="912" cy="2078" r="5.2" fill="#e3a008" class="pulse-warn" filter="url(#glow-gold)"/><text x="925" y="2083" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">BackSeat</text>
+<text x="910" y="2105" class="sans" font-size="11.5" fill="#9ba6b5">ADAS Perception &amp; Control</text><text x="910" y="2126" class="mono" font-size="11" font-weight="600" fill="#79c0ff">Python</text><text x="1144" y="2126" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#e3a008">CI:WARN (6)</text>
+<path d="M 912.0 2162.0 L 969.0 2155.0 L 1026.0 2153.0 L 1083.0 2155.0 L 1140.0 2162.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 912.0 2162.0 L 969.0 2155.0 L 1026.0 2153.0 L 1083.0 2155.0 L 1140.0 2162.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
+<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="5.18s" begin="-4.29s" repeatCount="indefinite" path="M 912.0 2162.0 L 969.0 2155.0 L 1026.0 2153.0 L 1083.0 2155.0 L 1140.0 2162.0"/></circle>
+<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#e3a008" opacity="0.96"><animateMotion dur="6.84s" begin="-1.31s" repeatCount="indefinite" path="M 912.0 2162.0 L 969.0 2155.0 L 1026.0 2153.0 L 1083.0 2155.0 L 1140.0 2162.0" rotate="auto"/></rect>
+<circle cx="912.0" cy="2162.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="912.0" cy="2162.0" r="1.9" fill="#79c0ff"/><text x="912.0" y="2174.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
+<circle cx="969.0" cy="2155.0" r="4.3" fill="#090e16" stroke="#e0b34c" stroke-width="1.5"/><circle cx="969.0" cy="2155.0" r="1.9" fill="#e0b34c"/><text x="969.0" y="2167.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#e0b34c" opacity="0.95">BLD</text>
+<circle cx="1026.0" cy="2153.0" r="4.3" fill="#090e16" stroke="#e3a008" stroke-width="1.5"/><circle cx="1026.0" cy="2153.0" r="1.9" fill="#e3a008"/><text x="1026.0" y="2165.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#e3a008" opacity="0.95">SEC</text>
+<circle cx="1083.0" cy="2155.0" r="4.3" fill="#090e16" stroke="#e3a008" stroke-width="1.5"/><circle cx="1083.0" cy="2155.0" r="1.9" fill="#e3a008"/><text x="1083.0" y="2167.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#e3a008" opacity="0.95">TST</text>
+<circle cx="1140.0" cy="2162.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="1140.0" cy="2162.0" r="1.9" fill="#586069"/><text x="1140.0" y="2174.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
 </g>
 </a>
 <a href="https://github.com/AT1URI/NeuroMirror" target="_blank" rel="noopener noreferrer" class="unit-link">
 <title>NeuroMirror — Open repository on GitHub</title>
 <g id="unit-NeuroMirror">
-<rect class="unit-shell" x="326" y="2050" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="326" y="2050" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.95"/>
-<circle cx="344" cy="2072" r="5.2" fill="#3fb950" class="pulse-ok" filter="url(#glow-gold)"/><text x="357" y="2077" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">NeuroMirror</text>
-<text x="342" y="2099" class="sans" font-size="11.5" fill="#9ba6b5">WebGL 60FPS Neural X-Ray</text><text x="342" y="2120" class="mono" font-size="11" font-weight="600" fill="#79c0ff">HTML</text><text x="576" y="2120" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (1)</text>
-<text x="576" y="2099" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#f7d77d">★59</text>
-<path d="M 344.0 2156.0 L 401.0 2149.0 L 458.0 2147.0 L 515.0 2149.0 L 572.0 2156.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 344.0 2156.0 L 401.0 2149.0 L 458.0 2147.0 L 515.0 2149.0 L 572.0 2156.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
-<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.92s" begin="-2.67s" repeatCount="indefinite" path="M 344.0 2156.0 L 401.0 2149.0 L 458.0 2147.0 L 515.0 2149.0 L 572.0 2156.0"/></circle>
-<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.96"><animateMotion dur="6.49s" begin="-4.14s" repeatCount="indefinite" path="M 344.0 2156.0 L 401.0 2149.0 L 458.0 2147.0 L 515.0 2149.0 L 572.0 2156.0" rotate="auto"/></rect>
-<circle cx="344.0" cy="2156.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="344.0" cy="2156.0" r="1.9" fill="#79c0ff"/><text x="344.0" y="2168.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
-<circle cx="401.0" cy="2149.0" r="4.3" fill="#090e16" stroke="#f7d77d" stroke-width="1.5" filter="url(#glow-soft)"/><circle cx="401.0" cy="2149.0" r="1.9" fill="#f7d77d"/><text x="401.0" y="2161.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f7d77d" opacity="0.95">BLD</text>
-<circle cx="458.0" cy="2147.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="458.0" cy="2147.0" r="1.9" fill="#79c0ff"/><text x="458.0" y="2159.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SEC</text>
-<circle cx="515.0" cy="2149.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="515.0" cy="2149.0" r="1.9" fill="#56d364"/><text x="515.0" y="2161.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">TST</text>
-<circle cx="572.0" cy="2156.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="572.0" cy="2156.0" r="1.9" fill="#56d364"/><text x="572.0" y="2168.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">OPS</text>
+<rect class="unit-shell" x="326" y="2206" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="326" y="2206" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.95"/>
+<circle cx="344" cy="2228" r="5.2" fill="#3fb950" class="pulse-ok" filter="url(#glow-gold)"/><text x="357" y="2233" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">NeuroMirror</text>
+<text x="342" y="2255" class="sans" font-size="11.5" fill="#9ba6b5">WebGL 60FPS Neural X-Ray</text><text x="342" y="2276" class="mono" font-size="11" font-weight="600" fill="#79c0ff">HTML</text><text x="576" y="2276" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (1)</text>
+<text x="576" y="2255" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#f7d77d">★59</text>
+<path d="M 344.0 2312.0 L 401.0 2305.0 L 458.0 2303.0 L 515.0 2305.0 L 572.0 2312.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 344.0 2312.0 L 401.0 2305.0 L 458.0 2303.0 L 515.0 2305.0 L 572.0 2312.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
+<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.92s" begin="-2.67s" repeatCount="indefinite" path="M 344.0 2312.0 L 401.0 2305.0 L 458.0 2303.0 L 515.0 2305.0 L 572.0 2312.0"/></circle>
+<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.96"><animateMotion dur="6.49s" begin="-4.14s" repeatCount="indefinite" path="M 344.0 2312.0 L 401.0 2305.0 L 458.0 2303.0 L 515.0 2305.0 L 572.0 2312.0" rotate="auto"/></rect>
+<circle cx="344.0" cy="2312.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="344.0" cy="2312.0" r="1.9" fill="#79c0ff"/><text x="344.0" y="2324.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
+<circle cx="401.0" cy="2305.0" r="4.3" fill="#090e16" stroke="#f7d77d" stroke-width="1.5" filter="url(#glow-soft)"/><circle cx="401.0" cy="2305.0" r="1.9" fill="#f7d77d"/><text x="401.0" y="2317.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f7d77d" opacity="0.95">BLD</text>
+<circle cx="458.0" cy="2303.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="458.0" cy="2303.0" r="1.9" fill="#79c0ff"/><text x="458.0" y="2315.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SEC</text>
+<circle cx="515.0" cy="2305.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="515.0" cy="2305.0" r="1.9" fill="#56d364"/><text x="515.0" y="2317.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">TST</text>
+<circle cx="572.0" cy="2312.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="572.0" cy="2312.0" r="1.9" fill="#56d364"/><text x="572.0" y="2324.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">OPS</text>
 </g>
 </a>
 <a href="https://github.com/AT1URI/SnapVanish" target="_blank" rel="noopener noreferrer" class="unit-link">
 <title>SnapVanish — Open repository on GitHub</title>
 <g id="unit-SnapVanish">
-<rect class="unit-shell" x="610" y="2042" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="610" y="2042" width="4.5" height="128" rx="2" fill="#586069" opacity="0.95"/>
-<circle cx="628" cy="2064" r="5.2" fill="#586069" class="pulse-ok" filter="url(#glow-gold)"/><text x="641" y="2069" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">SnapVanish</text>
-<text x="626" y="2091" class="sans" font-size="11.5" fill="#9ba6b5">Gesture Webcam CV Effects</text><text x="626" y="2112" class="mono" font-size="11" font-weight="600" fill="#79c0ff">Python</text><text x="860" y="2112" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#586069">NO-CI</text>
-<path d="M 628.0 2148.0 L 685.0 2141.0 L 742.0 2139.0 L 799.0 2141.0 L 856.0 2148.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 628.0 2148.0 L 685.0 2141.0 L 742.0 2139.0 L 799.0 2141.0 L 856.0 2148.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
-<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.57s" begin="-1.35s" repeatCount="indefinite" path="M 628.0 2148.0 L 685.0 2141.0 L 742.0 2139.0 L 799.0 2141.0 L 856.0 2148.0"/></circle>
-<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#586069" opacity="0.96"><animateMotion dur="3.39s" begin="-0.37s" repeatCount="indefinite" path="M 628.0 2148.0 L 685.0 2141.0 L 742.0 2139.0 L 799.0 2141.0 L 856.0 2148.0" rotate="auto"/></rect>
-<circle cx="628.0" cy="2148.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="628.0" cy="2148.0" r="1.9" fill="#79c0ff"/><text x="628.0" y="2160.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
-<circle cx="685.0" cy="2141.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="685.0" cy="2141.0" r="1.9" fill="#586069"/><text x="685.0" y="2153.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">BLD</text>
-<circle cx="742.0" cy="2139.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="742.0" cy="2139.0" r="1.9" fill="#586069"/><text x="742.0" y="2151.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">SEC</text>
-<circle cx="799.0" cy="2141.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="799.0" cy="2141.0" r="1.9" fill="#586069"/><text x="799.0" y="2153.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">TST</text>
-<circle cx="856.0" cy="2148.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="856.0" cy="2148.0" r="1.9" fill="#586069"/><text x="856.0" y="2160.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
+<rect class="unit-shell" x="610" y="2198" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="610" y="2198" width="4.5" height="128" rx="2" fill="#586069" opacity="0.95"/>
+<circle cx="628" cy="2220" r="5.2" fill="#586069" class="pulse-ok" filter="url(#glow-gold)"/><text x="641" y="2225" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">SnapVanish</text>
+<text x="626" y="2247" class="sans" font-size="11.5" fill="#9ba6b5">Gesture Webcam CV Effects</text><text x="626" y="2268" class="mono" font-size="11" font-weight="600" fill="#79c0ff">Python</text><text x="860" y="2268" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#586069">NO-CI</text>
+<path d="M 628.0 2304.0 L 685.0 2297.0 L 742.0 2295.0 L 799.0 2297.0 L 856.0 2304.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 628.0 2304.0 L 685.0 2297.0 L 742.0 2295.0 L 799.0 2297.0 L 856.0 2304.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
+<circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="2.57s" begin="-1.35s" repeatCount="indefinite" path="M 628.0 2304.0 L 685.0 2297.0 L 742.0 2295.0 L 799.0 2297.0 L 856.0 2304.0"/></circle>
+<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#586069" opacity="0.96"><animateMotion dur="3.39s" begin="-0.37s" repeatCount="indefinite" path="M 628.0 2304.0 L 685.0 2297.0 L 742.0 2295.0 L 799.0 2297.0 L 856.0 2304.0" rotate="auto"/></rect>
+<circle cx="628.0" cy="2304.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="628.0" cy="2304.0" r="1.9" fill="#79c0ff"/><text x="628.0" y="2316.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SRC</text>
+<circle cx="685.0" cy="2297.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="685.0" cy="2297.0" r="1.9" fill="#586069"/><text x="685.0" y="2309.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">BLD</text>
+<circle cx="742.0" cy="2295.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="742.0" cy="2295.0" r="1.9" fill="#586069"/><text x="742.0" y="2307.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">SEC</text>
+<circle cx="799.0" cy="2297.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="799.0" cy="2297.0" r="1.9" fill="#586069"/><text x="799.0" y="2309.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">TST</text>
+<circle cx="856.0" cy="2304.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="856.0" cy="2304.0" r="1.9" fill="#586069"/><text x="856.0" y="2316.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
+</g>
+</a>
+<a href="https://github.com/AT1URI/Blackbox-Burnrate-Monitor" target="_blank" rel="noopener noreferrer" class="unit-link">
+<title>Blackbox-Burnrate-Monitor — Open repository on GitHub</title>
+<g id="unit-Blackbox-Burnrate-Monitor">
+<rect class="unit-shell" x="326" y="1738" width="548" height="128" rx="7" fill="url(#featured-grad)" stroke="#79c0ff" stroke-opacity="0.88" stroke-width="1.9" filter="url(#glow-soft)"/><rect x="326" y="1738" width="6" height="128" rx="2" fill="#79c0ff"/><text x="858" y="1763" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#79c0ff" letter-spacing="0.8">NEW // SRE BURNRATE PROBER</text>
+<circle cx="344" cy="1760" r="5.2" fill="#3fb950" class="pulse-ok" filter="url(#glow-gold)"/><text x="357" y="1765" class="mono" font-size="15" font-weight="700" fill="#edf2f7">Blackbox-Burnrate-Monitor</text>
+<text x="342" y="1787" class="sans" font-size="12.2" fill="#9ba6b5">SRE Multi-Window Burn-Rate Prober</text><text x="342" y="1808" class="mono" font-size="11" font-weight="600" fill="#56d364">Rust</text><text x="860" y="1808" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (1)</text>
+<path d="M 344.0 1844.0 L 472.0 1837.0 L 600.0 1835.0 L 728.0 1837.0 L 856.0 1844.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 344.0 1844.0 L 472.0 1837.0 L 600.0 1835.0 L 728.0 1837.0 L 856.0 1844.0" fill="none" stroke="#56d364" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
+<circle r="2.8" fill="#56d364" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.64s" begin="-1.45s" repeatCount="indefinite" path="M 344.0 1844.0 L 472.0 1837.0 L 600.0 1835.0 L 728.0 1837.0 L 856.0 1844.0"/></circle>
+<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.96"><animateMotion dur="2.16s" begin="-0.27s" repeatCount="indefinite" path="M 344.0 1844.0 L 472.0 1837.0 L 600.0 1835.0 L 728.0 1837.0 L 856.0 1844.0" rotate="auto"/></rect>
+<circle r="2.4" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.39s" begin="-0.17s" repeatCount="indefinite" path="M 344.0 1844.0 L 472.0 1837.0 L 600.0 1835.0 L 728.0 1837.0 L 856.0 1844.0"/></circle>
+<circle cx="344.0" cy="1844.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="344.0" cy="1844.0" r="1.9" fill="#56d364"/><text x="344.0" y="1856.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">SRC</text>
+<circle cx="472.0" cy="1837.0" r="4.3" fill="#090e16" stroke="#f7d77d" stroke-width="1.5" filter="url(#glow-soft)"/><circle cx="472.0" cy="1837.0" r="1.9" fill="#f7d77d"/><text x="472.0" y="1849.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f7d77d" opacity="0.95">BLD</text>
+<circle cx="600.0" cy="1835.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="600.0" cy="1835.0" r="1.9" fill="#79c0ff"/><text x="600.0" y="1847.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SEC</text>
+<circle cx="728.0" cy="1837.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="728.0" cy="1837.0" r="1.9" fill="#56d364"/><text x="728.0" y="1849.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">TST</text>
+<circle cx="856.0" cy="1844.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="856.0" cy="1844.0" r="1.9" fill="#56d364"/><text x="856.0" y="1856.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">OPS</text>
 </g>
 </a>
 </g>
@@ -1306,17 +1366,17 @@
     </rect>
     <circle cx="48" cy="46" r="7.5" fill="#56d364" class="pulse-ok" filter="url(#glow-gold)"/>
     <text x="66" y="46" class="mono" font-size="18" font-weight="700" fill="#edf2f7" letter-spacing="1.6">AT1URI // CONVERGENCE</text>
-    <text x="66" y="68" class="mono" font-size="11.5" fill="#f7d77d" letter-spacing="0.7">38 AUTONOMOUS UNITS • 3 DIVISIONS • 90 GITHUB ACTIONS WORKFLOWS</text>
+    <text x="66" y="68" class="mono" font-size="11.5" fill="#f7d77d" letter-spacing="0.7">39 AUTONOMOUS UNITS • 3 DIVISIONS • 91 GITHUB ACTIONS WORKFLOWS</text>
     <text x="66" y="86" class="mono" font-size="10.5" fill="#9ba6b5">5-STAGE GATES (SRC/BLD/SEC/TST/OPS) = REAL CI • PARTICLES = AMBIENT MOTION</text>
 
     <g transform="translate(690, 30)">
       <rect x="0" y="0" width="110" height="54" rx="5" fill="#090e16" stroke="#56d364" stroke-opacity="0.72" filter="url(#glow-soft)"/>
       <text x="55" y="20" text-anchor="middle" class="mono" font-size="10" fill="#9ba6b5">CI PASSING</text>
-      <text x="55" y="43" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#56d364">21</text>
+      <text x="55" y="43" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#56d364">23</text>
 
       <rect x="120" y="0" width="110" height="54" rx="5" fill="#090e16" stroke="#f05252" stroke-opacity="0.72" filter="url(#glow-soft)"/>
       <text x="175" y="20" text-anchor="middle" class="mono" font-size="10" fill="#9ba6b5">CI FAILING</text>
-      <text x="175" y="43" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#f05252">7</text>
+      <text x="175" y="43" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#f05252">6</text>
 
       <rect x="240" y="0" width="110" height="54" rx="5" fill="#090e16" stroke="#e3a008" stroke-opacity="0.72"/>
       <text x="295" y="20" text-anchor="middle" class="mono" font-size="10" fill="#9ba6b5">WARN / SKIP</text>
