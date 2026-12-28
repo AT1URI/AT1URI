@@ -1,22 +1,22 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-28T03:33:03Z",
+  "generated_at": "2026-12-28T04:29:12Z",
   "summary": {
-    "total_units": 39,
+    "total_units": 40,
     "divisions": {
-      "A": 13,
+      "A": 14,
       "B": 15,
       "C": 11
     },
     "ci_counts": {
-      "passing": 23,
+      "passing": 24,
       "failing": 6,
       "warning": 1,
       "running": 0,
       "configured_no_runs": 1,
       "none": 8
     },
-    "total_workflows": 91
+    "total_workflows": 92
   },
   "architectural_links": [
     {
@@ -108,6 +108,31 @@
       "source": "Declarative-Change-Verifier",
       "target": "Eval-Boundary-Controller",
       "relation": "blast-radius"
+    },
+    {
+      "source": "K8s-Outbox-Feed-Runtime",
+      "target": "Eks-Slo-Platform",
+      "relation": "private-eks"
+    },
+    {
+      "source": "K8s-Outbox-Feed-Runtime",
+      "target": "Privatelink-Serverless-api",
+      "relation": "outbox-dlq-idem"
+    },
+    {
+      "source": "K8s-Outbox-Feed-Runtime",
+      "target": "Gitops-OTel-chaos-platform",
+      "relation": "cosign-distroless"
+    },
+    {
+      "source": "K8s-Outbox-Feed-Runtime",
+      "target": "Target-Reconciliation-Service",
+      "relation": "tenant-runtime"
+    },
+    {
+      "source": "K8s-Outbox-Feed-Runtime",
+      "target": "Blackbox-Burnrate-Monitor",
+      "relation": "slo-probes"
     },
     {
       "source": "Model-Lens",
@@ -297,7 +322,7 @@
       ],
       "stars": 109,
       "forks": 1,
-      "pushed_at": "2026-12-27T00:17:10Z",
+      "pushed_at": "2026-12-28T04:13:54Z",
       "default_branch": "main",
       "workflow_count": 1,
       "workflows": [
@@ -313,21 +338,21 @@
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-27T00:17:08Z"
+          "created_at": "2026-12-28T04:13:10Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2026-12-27T00:17:05Z"
+          "created_at": "2026-12-28T04:12:44Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-27T00:17:02Z"
+          "created_at": "2026-12-28T04:12:32Z"
         }
       ],
       "ci_state": "passing",
@@ -869,6 +894,43 @@
       "latest_release": null
     },
     {
+      "division": "A",
+      "name": "K8s-Outbox-Feed-Runtime",
+      "role": "Multi-Tenant EKS Outbox Runtime",
+      "url": "https://github.com/AT1URI/K8s-Outbox-Feed-Runtime",
+      "description": "Multi-tenant publishing and feed runtime on zero-trust private AWS EKS \u2014 atomic transactional outbox relay with backoff/DLQ, SHA-256 idempotency deduplication, keyset cursor pagination, per-tenant token buckets, expand-and-contract migration checks, and Cosign-signed Distroless delivery.",
+      "language": "Rust",
+      "languages": [
+        "Rust",
+        "HCL",
+        "Dockerfile",
+        "Makefile"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-28T04:23:03Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "CI - Outbox Feed Engine Tests, Trivy IaC & Signed Distroless Build",
+          "path": ".github/workflows/ci.yaml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "CI - Outbox Feed Engine Tests, Trivy IaC & Signed Distroless Build",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-12-28T04:23:08Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
       "division": "B",
       "name": "LLM-Hallucination-Detector",
       "role": "Sub-ms Fact Verification",
@@ -884,7 +946,7 @@
       ],
       "stars": 0,
       "forks": 1,
-      "pushed_at": "2026-12-27T00:16:50Z",
+      "pushed_at": "2026-12-28T04:12:08Z",
       "default_branch": "main",
       "workflow_count": 3,
       "workflows": [
@@ -906,25 +968,25 @@
       ],
       "recent_runs": [
         {
-          "name": "Security Analysis",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "push",
-          "created_at": "2026-12-27T00:16:48Z"
-        },
-        {
           "name": "CI / Verification Pipeline",
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-27T00:16:48Z"
+          "created_at": "2026-12-28T04:12:02Z"
+        },
+        {
+          "name": "Security Analysis",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-12-28T04:12:02Z"
         },
         {
           "name": "Security Analysis",
           "status": "completed",
           "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2026-12-27T00:16:44Z"
+          "created_at": "2026-12-28T04:11:59Z"
         }
       ],
       "ci_state": "passing",
@@ -1365,7 +1427,7 @@
         }
       ],
       "ci_state": "failing",
-      "latest_release": null
+      "latest_release": "v0.0.1"
     },
     {
       "division": "B",

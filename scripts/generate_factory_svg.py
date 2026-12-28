@@ -65,20 +65,26 @@ def ci_label(ci_state: str, wf_count: int) -> str:
 
 
 def compute_unit_positions(units: list) -> dict:
-    """Deterministic coordinates across 3 stacked division floors (1200x2592, 39 units)."""
+    """Deterministic coordinates across 3 stacked division floors (1200x2592, 40 units)."""
     pos = {}
     cols = [42, 326, 610, 894]
     card_w = 264
     card_h = 128
 
-    # Division A: Featured Pre-Apply IaC Gate pod + 12 units -> full 4x3 grid
-    featured_a = [u for u in units if u["division"] == "A" and u["name"] == "Declarative-Change-Verifier"]
-    other_a = [u for u in units if u["division"] == "A" and u["name"] != "Declarative-Change-Verifier"]
-    for u in featured_a:
-        pos[u["name"]] = {
-            "x": 326, "y": 178, "w": 548, "h": 128, "cx": 600, "cy": 242,
-            "featured": True, "featured_badge": "NEW // PRE-APPLY IAC GATE", "featured_color": C_GOLD_BRIGHT,
-        }
+    # Division A: Twin featured gateway/runtime pods + 12 units -> full 4x3 grid
+    feat_a_names = ("Declarative-Change-Verifier", "K8s-Outbox-Feed-Runtime")
+    other_a = [u for u in units if u["division"] == "A" and u["name"] not in feat_a_names]
+    for u in units:
+        if u["name"] == "Declarative-Change-Verifier":
+            pos[u["name"]] = {
+                "x": 42, "y": 178, "w": 548, "h": 128, "cx": 316, "cy": 242,
+                "featured": True, "featured_badge": "PRE-APPLY IAC GATE", "featured_color": C_GOLD_BRIGHT,
+            }
+        elif u["name"] == "K8s-Outbox-Feed-Runtime":
+            pos[u["name"]] = {
+                "x": 610, "y": 178, "w": 548, "h": 128, "cx": 884, "cy": 242,
+                "featured": True, "featured_badge": "NEW // EKS OUTBOX RUNTIME", "featured_color": C_GREEN_BRIGHT,
+            }
     for idx, u in enumerate(other_a):
         col = idx % 4
         row = idx // 4
@@ -380,9 +386,9 @@ def generate_svg(data: dict) -> str:
         p = pos[u["name"]]
         div = u["division"]
         if p.get("featured") and div == "A":
-            d_in = make_curved_conduit(600, 154, 600, p["y"], "bezier")
-            d_out = make_curved_conduit(600, p["y"] + p["h"], 600, 468, "bezier")
-            col, cls = C_GOLD_BRIGHT, "flow-fast"
+            d_in = make_curved_conduit(p["cx"], 154, p["cx"], p["y"], "bezier")
+            d_out = make_curved_conduit(p["cx"], p["y"] + p["h"], p["cx"], 468, "bezier")
+            col, cls = p.get("featured_color", C_GOLD_BRIGHT), "flow-fast"
         elif p.get("featured") and div == "C":
             d_in = make_curved_conduit(600, 1656, 600, p["y"], "bezier")
             d_out = make_curved_conduit(600, p["y"] + p["h"], 600, 2032, "bezier")
@@ -428,8 +434,8 @@ def generate_svg(data: dict) -> str:
         tx = tp["cx"] - (18 if sp["cx"] < tp["cx"] else -18)
         ty = tp["cy"]
         d = make_curved_conduit(sx, sy, tx, ty, "bezier")
-        is_gw = s_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor") or t_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor")
-        lcol = C_GREEN_BRIGHT if ("Llm-Gateway-Guardrails" in (s_name, t_name)) else (C_ICE if ("Blackbox-Burnrate-Monitor" in (s_name, t_name)) else C_GOLD_BRIGHT)
+        is_gw = s_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime") or t_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime")
+        lcol = C_GREEN_BRIGHT if ("Llm-Gateway-Guardrails" in (s_name, t_name) or "K8s-Outbox-Feed-Runtime" in (s_name, t_name)) else (C_ICE if ("Blackbox-Burnrate-Monitor" in (s_name, t_name)) else C_GOLD_BRIGHT)
 
         parts.append(f'<path d="{d}" fill="none" stroke="#0d131d" stroke-width="6.4"/>')
         parts.append(f'<path d="{d}" fill="none" stroke="{lcol}" stroke-opacity="0.28" stroke-width="3.8"/>')
