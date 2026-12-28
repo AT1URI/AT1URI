@@ -1,6 +1,6 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-27T21:37:44Z",
+  "generated_at": "2026-12-28T03:33:03Z",
   "summary": {
     "total_units": 39,
     "divisions": {
@@ -9,8 +9,8 @@
       "C": 11
     },
     "ci_counts": {
-      "passing": 24,
-      "failing": 5,
+      "passing": 23,
+      "failing": 6,
       "warning": 1,
       "running": 0,
       "configured_no_runs": 1,
@@ -347,7 +347,7 @@
         "HCL",
         "Dockerfile"
       ],
-      "stars": 67,
+      "stars": 69,
       "forks": 0,
       "pushed_at": "2026-12-26T04:52:47Z",
       "default_branch": "main",
@@ -649,7 +649,7 @@
         "Dockerfile",
         "HTML"
       ],
-      "stars": 53,
+      "stars": 58,
       "forks": 0,
       "pushed_at": "2026-12-19T05:21:28Z",
       "default_branch": "main",
@@ -1281,7 +1281,7 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-26T16:16:05Z",
+      "pushed_at": "2026-12-28T02:55:34Z",
       "default_branch": "main",
       "workflow_count": 11,
       "workflows": [
@@ -1343,28 +1343,28 @@
       ],
       "recent_runs": [
         {
+          "name": "pre-commit",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "pull_request",
+          "created_at": "2026-12-28T02:55:41Z"
+        },
+        {
           "name": "Build-and-test",
           "status": "completed",
-          "conclusion": "success",
+          "conclusion": "failure",
           "event": "pull_request",
-          "created_at": "2026-12-26T16:16:08Z"
+          "created_at": "2026-12-28T02:55:41Z"
         },
         {
           "name": "Provider smoke",
           "status": "completed",
           "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2026-12-26T16:16:08Z"
-        },
-        {
-          "name": "pre-commit",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "pull_request",
-          "created_at": "2026-12-26T16:16:08Z"
+          "created_at": "2026-12-28T02:55:40Z"
         }
       ],
-      "ci_state": "passing",
+      "ci_state": "failing",
       "latest_release": null
     },
     {
@@ -1491,25 +1491,25 @@
       ],
       "recent_runs": [
         {
-          "name": "Website",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-12-27T19:45:21Z"
-        },
-        {
           "name": "Issue to pull request",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-27T19:11:38Z"
+          "created_at": "2026-12-28T03:22:55Z"
         },
         {
           "name": "Thank contributors",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-27T18:59:31Z"
+          "created_at": "2026-12-28T03:01:46Z"
+        },
+        {
+          "name": "Website",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-27T23:51:24Z"
         }
       ],
       "ci_state": "passing",
