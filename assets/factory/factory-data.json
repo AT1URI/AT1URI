@@ -1,6 +1,6 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-28T14:56:15Z",
+  "generated_at": "2026-12-29T01:19:20Z",
   "summary": {
     "total_units": 40,
     "divisions": {
@@ -9,8 +9,8 @@
       "C": 11
     },
     "ci_counts": {
-      "passing": 23,
-      "failing": 7,
+      "passing": 25,
+      "failing": 5,
       "warning": 1,
       "running": 0,
       "configured_no_runs": 1,
@@ -372,7 +372,7 @@
         "HCL",
         "Dockerfile"
       ],
-      "stars": 69,
+      "stars": 70,
       "forks": 0,
       "pushed_at": "2026-12-26T04:52:47Z",
       "default_branch": "main",
@@ -674,7 +674,7 @@
         "Dockerfile",
         "HTML"
       ],
-      "stars": 57,
+      "stars": 59,
       "forks": 0,
       "pushed_at": "2026-12-19T05:21:28Z",
       "default_branch": "main",
@@ -968,6 +968,13 @@
       ],
       "recent_runs": [
         {
+          "name": "Security Analysis",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-28T15:52:34Z"
+        },
+        {
           "name": "CI / Verification Pipeline",
           "status": "completed",
           "conclusion": "success",
@@ -980,13 +987,6 @@
           "conclusion": "success",
           "event": "push",
           "created_at": "2026-12-28T04:12:02Z"
-        },
-        {
-          "name": "Security Analysis",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "pull_request",
-          "created_at": "2026-12-28T04:11:59Z"
         }
       ],
       "ci_state": "passing",
@@ -1405,6 +1405,13 @@
       ],
       "recent_runs": [
         {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-28T15:49:34Z"
+        },
+        {
           "name": "pre-commit",
           "status": "completed",
           "conclusion": "failure",
@@ -1417,16 +1424,9 @@
           "conclusion": "failure",
           "event": "pull_request",
           "created_at": "2026-12-28T02:55:41Z"
-        },
-        {
-          "name": "Provider smoke",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "pull_request",
-          "created_at": "2026-12-28T02:55:40Z"
         }
       ],
-      "ci_state": "failing",
+      "ci_state": "passing",
       "latest_release": null
     },
     {
@@ -1496,7 +1496,7 @@
       ],
       "stars": 2,
       "forks": 1,
-      "pushed_at": "2026-12-15T12:50:55Z",
+      "pushed_at": "2026-12-28T22:36:32Z",
       "default_branch": "main",
       "workflow_count": 10,
       "workflows": [
@@ -1553,28 +1553,28 @@
       ],
       "recent_runs": [
         {
-          "name": "Auto merge",
+          "name": "Issue to pull request",
           "status": "completed",
-          "conclusion": "startup_failure",
-          "event": "pull_request_target",
-          "created_at": "2026-12-28T13:04:59Z"
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-28T23:01:16Z"
         },
         {
-          "name": "Star check",
+          "name": "Thank contributors",
           "status": "completed",
-          "conclusion": "startup_failure",
-          "event": "pull_request_target",
-          "created_at": "2026-12-28T13:04:58Z"
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-28T22:49:51Z"
         },
         {
-          "name": "Lint",
+          "name": "Website",
           "status": "completed",
-          "conclusion": "action_required",
-          "event": "pull_request",
-          "created_at": "2026-12-28T13:04:57Z"
+          "conclusion": "success",
+          "event": "workflow_run",
+          "created_at": "2026-12-28T22:35:52Z"
         }
       ],
-      "ci_state": "failing",
+      "ci_state": "passing",
       "latest_release": null
     },
     {
@@ -1629,6 +1629,13 @@
           "status": "completed",
           "conclusion": "failure",
           "event": "schedule",
+          "created_at": "2026-12-28T16:42:56Z"
+        },
+        {
+          "name": "Pricing drift",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "schedule",
           "created_at": "2026-12-21T15:27:25Z"
         },
         {
@@ -1637,13 +1644,6 @@
           "conclusion": "failure",
           "event": "schedule",
           "created_at": "2026-12-15T01:49:54Z"
-        },
-        {
-          "name": "Pricing drift",
-          "status": "completed",
-          "conclusion": "failure",
-          "event": "schedule",
-          "created_at": "2026-12-07T19:38:52Z"
         }
       ],
       "ci_state": "failing",
@@ -2074,6 +2074,13 @@
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
+          "created_at": "2026-12-28T19:51:49Z"
+        },
+        {
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
           "created_at": "2026-12-21T18:42:34Z"
         },
         {
@@ -2082,13 +2089,6 @@
           "conclusion": "success",
           "event": "schedule",
           "created_at": "2026-12-15T06:17:36Z"
-        },
-        {
-          "name": "CodeQL",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-12-07T22:36:49Z"
         }
       ],
       "ci_state": "passing",
