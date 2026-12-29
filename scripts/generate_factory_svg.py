@@ -92,14 +92,20 @@ def compute_unit_positions(units: list) -> dict:
         y = 334 + row * 150 + (8 if col % 2 == 1 else 0)
         pos[u["name"]] = {"x": x, "y": y, "w": card_w, "h": card_h, "cx": x + card_w / 2, "cy": y + card_h / 2}
 
-    # Division B: Featured Zero-Trust AI Gateway pod + 14 units -> 4-2-4-4 grid around central MCP/Eval Hub
-    featured_b = [u for u in units if u["division"] == "B" and u["name"] == "Llm-Gateway-Guardrails"]
-    other_b = [u for u in units if u["division"] == "B" and u["name"] != "Llm-Gateway-Guardrails"]
-    for u in featured_b:
-        pos[u["name"]] = {
-            "x": 326, "y": 884, "w": 548, "h": 128, "cx": 600, "cy": 948,
-            "featured": True, "featured_badge": "ZERO-TRUST AI GATEWAY", "featured_color": C_GREEN_BRIGHT,
-        }
+    # Division B: Twin featured AI gateway/router pods + 14 units -> 4-2-4-4 grid around central MCP/Eval Hub
+    feat_b_names = ("Llm-Gateway-Guardrails", "Paged-Affinity-Dispatch")
+    other_b = [u for u in units if u["division"] == "B" and u["name"] not in feat_b_names]
+    for u in units:
+        if u["name"] == "Llm-Gateway-Guardrails":
+            pos[u["name"]] = {
+                "x": 42, "y": 884, "w": 548, "h": 128, "cx": 316, "cy": 948,
+                "featured": True, "featured_badge": "ZERO-TRUST AI GATEWAY", "featured_color": C_GREEN_BRIGHT,
+            }
+        elif u["name"] == "Paged-Affinity-Dispatch":
+            pos[u["name"]] = {
+                "x": 610, "y": 884, "w": 548, "h": 128, "cx": 884, "cy": 948,
+                "featured": True, "featured_badge": "NEW // PAGEDATTENTION ROUTER", "featured_color": C_ICE,
+            }
 
     b_slots = [
         (0, 0), (1, 0), (2, 0), (3, 0),
@@ -394,9 +400,9 @@ def generate_svg(data: dict) -> str:
             d_out = make_curved_conduit(600, p["y"] + p["h"], 600, 2032, "bezier")
             col, cls = C_ICE, "flow-fast"
         elif p.get("featured"):
-            d_in = make_curved_conduit(600, 802, 600, p["y"], "bezier")
-            d_out = make_curved_conduit(600, p["y"] + p["h"], HUB_X, HUB_Y, "bezier")
-            col, cls = C_GREEN_BRIGHT, "flow-fast"
+            d_in = make_curved_conduit(p["cx"], 802, p["cx"], p["y"], "bezier")
+            d_out = make_curved_conduit(p["cx"], p["y"] + p["h"], HUB_X, HUB_Y, "bezier")
+            col, cls = p.get("featured_color", C_GREEN_BRIGHT), "flow-fast"
         elif div == "A":
             d_in = make_curved_conduit(p["cx"] - 36, 468, p["cx"] - 36, p["y"], "chamfer")
             d_out = make_curved_conduit(p["cx"] + 36, p["y"] + p["h"], p["cx"] + 36, 478, "chamfer")
@@ -434,8 +440,8 @@ def generate_svg(data: dict) -> str:
         tx = tp["cx"] - (18 if sp["cx"] < tp["cx"] else -18)
         ty = tp["cy"]
         d = make_curved_conduit(sx, sy, tx, ty, "bezier")
-        is_gw = s_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime") or t_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime")
-        lcol = C_GREEN_BRIGHT if ("Llm-Gateway-Guardrails" in (s_name, t_name) or "K8s-Outbox-Feed-Runtime" in (s_name, t_name)) else (C_ICE if ("Blackbox-Burnrate-Monitor" in (s_name, t_name)) else C_GOLD_BRIGHT)
+        is_gw = s_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch") or t_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch")
+        lcol = C_GREEN_BRIGHT if ("Llm-Gateway-Guardrails" in (s_name, t_name) or "K8s-Outbox-Feed-Runtime" in (s_name, t_name)) else (C_ICE if ("Blackbox-Burnrate-Monitor" in (s_name, t_name) or "Paged-Affinity-Dispatch" in (s_name, t_name)) else C_GOLD_BRIGHT)
 
         parts.append(f'<path d="{d}" fill="none" stroke="#0d131d" stroke-width="6.4"/>')
         parts.append(f'<path d="{d}" fill="none" stroke="{lcol}" stroke-opacity="0.28" stroke-width="3.8"/>')
