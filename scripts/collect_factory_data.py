@@ -58,6 +58,7 @@ INVENTORY = [
     ("C", "NeuroMirror", "WebGL 60FPS Neural X-Ray"),
     ("C", "SnapVanish", "Gesture Webcam CV Effects"),
     ("C", "Blackbox-Burnrate-Monitor", "SRE Multi-Window Burn-Rate Prober"),
+    ("C", "Idempotent-Sandbox", "Wasm Capability Sandbox Runtime"),
 ]
 
 # Verified architectural & domain pipeline relationships across the 38 units.
@@ -124,6 +125,11 @@ ARCHITECTURAL_LINKS = [
     ("Blackbox-Burnrate-Monitor", "Target-Reconciliation-Service", "alert-reconcile"),
     ("Blackbox-Burnrate-Monitor", "CoreMach9", "http-probing"),
     ("Blackbox-Burnrate-Monitor", "FrameworkFaceoff", "latency-slo"),
+    ("Idempotent-Sandbox", "K8s-Outbox-Feed-Runtime", "idempotent-replay"),
+    ("Idempotent-Sandbox", "Mcp-Authz-Proxy", "capability-sandbox"),
+    ("Idempotent-Sandbox", "Runloop", "agent-sandbox"),
+    ("Idempotent-Sandbox", "Target-Reconciliation-Service", "audit-chain"),
+    ("Idempotent-Sandbox", "Llm-Gateway-Guardrails", "cosign-distroless"),
 ]
 
 

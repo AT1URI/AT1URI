@@ -1,22 +1,22 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-30T03:52:32Z",
+  "generated_at": "2026-12-30T05:16:36Z",
   "summary": {
-    "total_units": 41,
+    "total_units": 42,
     "divisions": {
       "A": 14,
       "B": 16,
-      "C": 11
+      "C": 12
     },
     "ci_counts": {
-      "passing": 26,
+      "passing": 27,
       "failing": 5,
       "warning": 1,
       "running": 0,
       "configured_no_runs": 1,
       "none": 8
     },
-    "total_workflows": 93
+    "total_workflows": 94
   },
   "architectural_links": [
     {
@@ -328,6 +328,31 @@
       "source": "Blackbox-Burnrate-Monitor",
       "target": "FrameworkFaceoff",
       "relation": "latency-slo"
+    },
+    {
+      "source": "Idempotent-Sandbox",
+      "target": "K8s-Outbox-Feed-Runtime",
+      "relation": "idempotent-replay"
+    },
+    {
+      "source": "Idempotent-Sandbox",
+      "target": "Mcp-Authz-Proxy",
+      "relation": "capability-sandbox"
+    },
+    {
+      "source": "Idempotent-Sandbox",
+      "target": "Runloop",
+      "relation": "agent-sandbox"
+    },
+    {
+      "source": "Idempotent-Sandbox",
+      "target": "Target-Reconciliation-Service",
+      "relation": "audit-chain"
+    },
+    {
+      "source": "Idempotent-Sandbox",
+      "target": "Llm-Gateway-Guardrails",
+      "relation": "cosign-distroless"
     }
   ],
   "units": [
@@ -345,9 +370,9 @@
         "Shell",
         "CSS"
       ],
-      "stars": 111,
+      "stars": 113,
       "forks": 1,
-      "pushed_at": "2026-12-29T21:40:21Z",
+      "pushed_at": "2026-12-30T04:35:15Z",
       "default_branch": "main",
       "workflow_count": 1,
       "workflows": [
@@ -363,21 +388,21 @@
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-29T21:40:19Z"
+          "created_at": "2026-12-30T04:35:14Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2026-12-29T21:40:16Z"
+          "created_at": "2026-12-30T04:35:10Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-29T21:40:12Z"
+          "created_at": "2026-12-30T04:35:07Z"
         }
       ],
       "ci_state": "passing",
@@ -971,7 +996,7 @@
       ],
       "stars": 0,
       "forks": 1,
-      "pushed_at": "2026-12-29T21:40:00Z",
+      "pushed_at": "2026-12-30T04:34:55Z",
       "default_branch": "main",
       "workflow_count": 3,
       "workflows": [
@@ -997,21 +1022,21 @@
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-29T21:39:58Z"
+          "created_at": "2026-12-30T04:34:53Z"
         },
         {
           "name": "Security Analysis",
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-29T21:39:58Z"
+          "created_at": "2026-12-30T04:34:53Z"
         },
         {
-          "name": "Security Analysis",
+          "name": "CI / Verification Pipeline",
           "status": "completed",
           "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2026-12-29T21:39:54Z"
+          "created_at": "2026-12-30T04:34:50Z"
         }
       ],
       "ci_state": "passing",
@@ -1310,6 +1335,13 @@
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
+          "created_at": "2026-12-30T05:00:07Z"
+        },
+        {
+          "name": "Issue Manager",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
           "created_at": "2026-12-29T05:58:35Z"
         },
         {
@@ -1318,13 +1350,6 @@
           "conclusion": "success",
           "event": "schedule",
           "created_at": "2026-12-28T04:52:22Z"
-        },
-        {
-          "name": "Issue Manager",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-12-27T04:26:09Z"
         }
       ],
       "ci_state": "passing",
@@ -1452,7 +1477,7 @@
         }
       ],
       "ci_state": "passing",
-      "latest_release": null
+      "latest_release": "v0.0.1"
     },
     {
       "division": "B",
@@ -2025,7 +2050,7 @@
         "HTML",
         "Shell"
       ],
-      "stars": 33,
+      "stars": 37,
       "forks": 0,
       "pushed_at": "2026-12-26T03:40:25Z",
       "default_branch": "main",
@@ -2333,6 +2358,49 @@
           "conclusion": "success",
           "event": "push",
           "created_at": "2026-12-27T00:30:18Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
+      "division": "C",
+      "name": "Idempotent-Sandbox",
+      "role": "Wasm Capability Sandbox Runtime",
+      "url": "https://github.com/AT1URI/Idempotent-Sandbox",
+      "description": "Capability-isolated WebAssembly sandbox runtime with fuel/epoch preemption, ResourceLimiter memory caps, CRC32 fsync durable step replay, SHA-256 hash-chained audit logging, adversarial escape tests, and Cosign-signed Distroless delivery.",
+      "language": "Rust",
+      "languages": [
+        "Rust",
+        "Dockerfile",
+        "Makefile"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-30T05:08:30Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "CI - Wasmtime Sandbox Tests, Benchmarks, Trivy IaC & Signed Distroless Build",
+          "path": ".github/workflows/ci.yaml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "CI - Wasmtime Sandbox Tests, Benchmarks, Trivy IaC & Signed Distroless Build",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-12-30T05:08:32Z"
+        },
+        {
+          "name": "CI - Wasmtime Sandbox Tests, Benchmarks, Trivy IaC & Signed Distroless Build",
+          "status": "completed",
+          "conclusion": "failure",
+          "event": "push",
+          "created_at": "2026-12-30T05:00:36Z"
         }
       ],
       "ci_state": "passing",

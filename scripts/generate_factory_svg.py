@@ -119,14 +119,20 @@ def compute_unit_positions(units: list) -> dict:
         y = 1038 + row * 150 + (8 if col % 2 == 1 else 0)
         pos[u["name"]] = {"x": x, "y": y, "w": card_w, "h": card_h, "cx": x + card_w / 2, "cy": y + card_h / 2}
 
-    # Division C: Featured SRE Burn-Rate Prober pod + 10 units -> 4-4-2 symmetric grid
-    featured_c = [u for u in units if u["division"] == "C" and u["name"] == "Blackbox-Burnrate-Monitor"]
-    other_c = [u for u in units if u["division"] == "C" and u["name"] != "Blackbox-Burnrate-Monitor"]
-    for u in featured_c:
-        pos[u["name"]] = {
-            "x": 326, "y": 1738, "w": 548, "h": 128, "cx": 600, "cy": 1802,
-            "featured": True, "featured_badge": "NEW // SRE BURNRATE PROBER", "featured_color": C_ICE,
-        }
+    # Division C: Twin featured SRE prober & Wasm sandbox pods + 10 units -> 4-4-2 symmetric grid
+    feat_c_names = ("Blackbox-Burnrate-Monitor", "Idempotent-Sandbox")
+    other_c = [u for u in units if u["division"] == "C" and u["name"] not in feat_c_names]
+    for u in units:
+        if u["name"] == "Blackbox-Burnrate-Monitor":
+            pos[u["name"]] = {
+                "x": 42, "y": 1738, "w": 548, "h": 128, "cx": 316, "cy": 1802,
+                "featured": True, "featured_badge": "SRE BURNRATE PROBER", "featured_color": C_ICE,
+            }
+        elif u["name"] == "Idempotent-Sandbox":
+            pos[u["name"]] = {
+                "x": 610, "y": 1738, "w": 548, "h": 128, "cx": 884, "cy": 1802,
+                "featured": True, "featured_badge": "NEW // WASM SANDBOX RUNTIME", "featured_color": C_GOLD_BRIGHT,
+            }
     c_slots = [
         (0, 0), (1, 0), (2, 0), (3, 0),
         (0, 1), (1, 1), (2, 1), (3, 1),
@@ -396,9 +402,9 @@ def generate_svg(data: dict) -> str:
             d_out = make_curved_conduit(p["cx"], p["y"] + p["h"], p["cx"], 468, "bezier")
             col, cls = p.get("featured_color", C_GOLD_BRIGHT), "flow-fast"
         elif p.get("featured") and div == "C":
-            d_in = make_curved_conduit(600, 1656, 600, p["y"], "bezier")
-            d_out = make_curved_conduit(600, p["y"] + p["h"], 600, 2032, "bezier")
-            col, cls = C_ICE, "flow-fast"
+            d_in = make_curved_conduit(p["cx"], 1656, p["cx"], p["y"], "bezier")
+            d_out = make_curved_conduit(p["cx"], p["y"] + p["h"], p["cx"], 2032, "bezier")
+            col, cls = p.get("featured_color", C_ICE), "flow-fast"
         elif p.get("featured"):
             d_in = make_curved_conduit(p["cx"], 802, p["cx"], p["y"], "bezier")
             d_out = make_curved_conduit(p["cx"], p["y"] + p["h"], HUB_X, HUB_Y, "bezier")
@@ -440,7 +446,7 @@ def generate_svg(data: dict) -> str:
         tx = tp["cx"] - (18 if sp["cx"] < tp["cx"] else -18)
         ty = tp["cy"]
         d = make_curved_conduit(sx, sy, tx, ty, "bezier")
-        is_gw = s_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch") or t_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch")
+        is_gw = s_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch", "Idempotent-Sandbox") or t_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch", "Idempotent-Sandbox")
         lcol = C_GREEN_BRIGHT if ("Llm-Gateway-Guardrails" in (s_name, t_name) or "K8s-Outbox-Feed-Runtime" in (s_name, t_name)) else (C_ICE if ("Blackbox-Burnrate-Monitor" in (s_name, t_name) or "Paged-Affinity-Dispatch" in (s_name, t_name)) else C_GOLD_BRIGHT)
 
         parts.append(f'<path d="{d}" fill="none" stroke="#0d131d" stroke-width="6.4"/>')
