@@ -1,6 +1,6 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-31T03:58:40Z",
+  "generated_at": "2026-12-31T13:33:47Z",
   "summary": {
     "total_units": 43,
     "divisions": {
@@ -395,7 +395,7 @@
         "Shell",
         "CSS"
       ],
-      "stars": 119,
+      "stars": 123,
       "forks": 1,
       "pushed_at": "2026-12-31T03:04:17Z",
       "default_branch": "main",
@@ -1208,7 +1208,7 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-26T03:35:42Z",
+      "pushed_at": "2026-12-31T07:33:39Z",
       "default_branch": "main",
       "workflow_count": 1,
       "workflows": [
@@ -1219,6 +1219,13 @@
         }
       ],
       "recent_runs": [
+        {
+          "name": "cargo in /ai-gateway - Update #1840879475",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "dynamic",
+          "created_at": "2026-12-31T07:32:38Z"
+        },
         {
           "name": "cargo in /ai-gateway for chrono, flate2, opentelemetry-http, opentelemetry, opentelemetry_sdk, opentelemetry-otlp, serde, serde_json, sha2, tokio, tracing-opentelemetry, tracing-subscriber, opentelemetry-proto, prost - Update #1824794457",
           "status": "completed",
@@ -1232,13 +1239,6 @@
           "conclusion": "success",
           "event": "dynamic",
           "created_at": "2026-12-26T03:21:57Z"
-        },
-        {
-          "name": "cargo in /ai-gateway for flate2, opentelemetry-http, opentelemetry, opentelemetry_sdk, opentelemetry-otlp, serde, serde_json, sha2, tokio, tracing-opentelemetry, opentelemetry-proto, prost - Update #1820297097",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "dynamic",
-          "created_at": "2026-12-24T07:32:43Z"
         }
       ],
       "ci_state": "passing",
@@ -1360,6 +1360,13 @@
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
+          "created_at": "2026-12-31T05:04:21Z"
+        },
+        {
+          "name": "Issue Manager",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
           "created_at": "2026-12-30T05:00:07Z"
         },
         {
@@ -1368,13 +1375,6 @@
           "conclusion": "success",
           "event": "schedule",
           "created_at": "2026-12-29T05:58:35Z"
-        },
-        {
-          "name": "Issue Manager",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-12-28T04:52:22Z"
         }
       ],
       "ci_state": "passing",
@@ -1632,21 +1632,21 @@
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-31T02:41:09Z"
+          "created_at": "2026-12-31T10:52:09Z"
         },
         {
           "name": "Issue to pull request",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-31T00:06:43Z"
+          "created_at": "2026-12-31T07:26:35Z"
         },
         {
           "name": "Thank contributors",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-30T23:52:04Z"
+          "created_at": "2026-12-31T06:59:14Z"
         }
       ],
       "ci_state": "passing",
@@ -1795,6 +1795,13 @@
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
+          "created_at": "2026-12-31T08:48:24Z"
+        },
+        {
+          "name": "Manage stale issues and PRs",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
           "created_at": "2026-12-30T08:49:57Z"
         },
         {
@@ -1803,13 +1810,6 @@
           "conclusion": "success",
           "event": "schedule",
           "created_at": "2026-12-29T08:57:07Z"
-        },
-        {
-          "name": "Manage stale issues and PRs",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2026-12-28T09:03:12Z"
         }
       ],
       "ci_state": "passing",
@@ -2075,7 +2075,7 @@
         "HTML",
         "Shell"
       ],
-      "stars": 40,
+      "stars": 44,
       "forks": 0,
       "pushed_at": "2026-12-26T03:40:25Z",
       "default_branch": "main",
