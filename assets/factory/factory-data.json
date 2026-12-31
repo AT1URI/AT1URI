@@ -1,6 +1,6 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-31T03:34:41Z",
+  "generated_at": "2026-12-31T03:58:40Z",
   "summary": {
     "total_units": 43,
     "divisions": {
@@ -1502,7 +1502,7 @@
         }
       ],
       "ci_state": "passing",
-      "latest_release": "v0.0.1"
+      "latest_release": null
     },
     {
       "division": "B",
