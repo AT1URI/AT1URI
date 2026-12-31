@@ -119,7 +119,7 @@ def compute_unit_positions(units: list) -> dict:
         y = 1038 + row * 150 + (8 if col % 2 == 1 else 0)
         pos[u["name"]] = {"x": x, "y": y, "w": card_w, "h": card_h, "cx": x + card_w / 2, "cy": y + card_h / 2}
 
-    # Division C: Twin featured SRE prober & Wasm sandbox pods + 10 units -> 4-4-2 symmetric grid
+    # Division C: Twin featured SRE prober & Wasm sandbox pods + 11 units -> 4-4-3 symmetric grid
     feat_c_names = ("Blackbox-Burnrate-Monitor", "Idempotent-Sandbox")
     other_c = [u for u in units if u["division"] == "C" and u["name"] not in feat_c_names]
     for u in units:
@@ -131,17 +131,15 @@ def compute_unit_positions(units: list) -> dict:
         elif u["name"] == "Idempotent-Sandbox":
             pos[u["name"]] = {
                 "x": 610, "y": 1738, "w": 548, "h": 128, "cx": 884, "cy": 1802,
-                "featured": True, "featured_badge": "NEW // WASM SANDBOX RUNTIME", "featured_color": C_GOLD_BRIGHT,
+                "featured": True, "featured_badge": "WASM SANDBOX RUNTIME", "featured_color": C_GOLD_BRIGHT,
             }
-    c_slots = [
-        (0, 0), (1, 0), (2, 0), (3, 0),
-        (0, 1), (1, 1), (2, 1), (3, 1),
-        (1, 2), (2, 2),
+    c_positions = [
+        (cols[0], 1898), (cols[1], 1906), (cols[2], 1898), (cols[3], 1906),
+        (cols[0], 2048), (cols[1], 2056), (cols[2], 2048), (cols[3], 2056),
+        (184, 2198),     (468, 2206),     (752, 2198),
     ]
     for idx, u in enumerate(other_c):
-        col, row = c_slots[idx]
-        x = cols[col]
-        y = 1898 + row * 150 + (8 if col % 2 == 1 else 0)
+        x, y = c_positions[idx]
         pos[u["name"]] = {"x": x, "y": y, "w": card_w, "h": card_h, "cx": x + card_w / 2, "cy": y + card_h / 2}
 
     return pos
@@ -446,8 +444,8 @@ def generate_svg(data: dict) -> str:
         tx = tp["cx"] - (18 if sp["cx"] < tp["cx"] else -18)
         ty = tp["cy"]
         d = make_curved_conduit(sx, sy, tx, ty, "bezier")
-        is_gw = s_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch", "Idempotent-Sandbox") or t_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch", "Idempotent-Sandbox")
-        lcol = C_GREEN_BRIGHT if ("Llm-Gateway-Guardrails" in (s_name, t_name) or "K8s-Outbox-Feed-Runtime" in (s_name, t_name)) else (C_ICE if ("Blackbox-Burnrate-Monitor" in (s_name, t_name) or "Paged-Affinity-Dispatch" in (s_name, t_name)) else C_GOLD_BRIGHT)
+        is_gw = s_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch", "Idempotent-Sandbox", "Raft-Lsm") or t_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch", "Idempotent-Sandbox", "Raft-Lsm")
+        lcol = C_GREEN_BRIGHT if ("Llm-Gateway-Guardrails" in (s_name, t_name) or "K8s-Outbox-Feed-Runtime" in (s_name, t_name)) else (C_ICE if ("Blackbox-Burnrate-Monitor" in (s_name, t_name) or "Paged-Affinity-Dispatch" in (s_name, t_name) or "Raft-Lsm" in (s_name, t_name)) else C_GOLD_BRIGHT)
 
         parts.append(f'<path d="{d}" fill="none" stroke="#0d131d" stroke-width="6.4"/>')
         parts.append(f'<path d="{d}" fill="none" stroke="{lcol}" stroke-opacity="0.28" stroke-width="3.8"/>')

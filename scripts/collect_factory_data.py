@@ -59,6 +59,7 @@ INVENTORY = [
     ("C", "SnapVanish", "Gesture Webcam CV Effects"),
     ("C", "Blackbox-Burnrate-Monitor", "SRE Multi-Window Burn-Rate Prober"),
     ("C", "Idempotent-Sandbox", "Wasm Capability Sandbox Runtime"),
+    ("C", "Raft-Lsm", "Raft Consensus + LSM-Tree Engine"),
 ]
 
 # Verified architectural & domain pipeline relationships across the 38 units.
@@ -130,6 +131,11 @@ ARCHITECTURAL_LINKS = [
     ("Idempotent-Sandbox", "Runloop", "agent-sandbox"),
     ("Idempotent-Sandbox", "Target-Reconciliation-Service", "audit-chain"),
     ("Idempotent-Sandbox", "Llm-Gateway-Guardrails", "cosign-distroless"),
+    ("Raft-Lsm", "Idempotent-Sandbox", "crc32-fsync-wal"),
+    ("Raft-Lsm", "Oriel", "storage-index"),
+    ("Raft-Lsm", "Target-Reconciliation-Service", "raft-consensus"),
+    ("Raft-Lsm", "CoreMach9", "rust-cpp-storage"),
+    ("Raft-Lsm", "K8s-Outbox-Feed-Runtime", "durable-wal"),
 ]
 
 

@@ -1,22 +1,22 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2026-12-30T23:00:35Z",
+  "generated_at": "2026-12-31T03:34:41Z",
   "summary": {
-    "total_units": 42,
+    "total_units": 43,
     "divisions": {
       "A": 14,
       "B": 16,
-      "C": 12
+      "C": 13
     },
     "ci_counts": {
-      "passing": 27,
+      "passing": 28,
       "failing": 5,
       "warning": 1,
       "running": 0,
       "configured_no_runs": 1,
       "none": 8
     },
-    "total_workflows": 94
+    "total_workflows": 95
   },
   "architectural_links": [
     {
@@ -353,6 +353,31 @@
       "source": "Idempotent-Sandbox",
       "target": "Llm-Gateway-Guardrails",
       "relation": "cosign-distroless"
+    },
+    {
+      "source": "Raft-Lsm",
+      "target": "Idempotent-Sandbox",
+      "relation": "crc32-fsync-wal"
+    },
+    {
+      "source": "Raft-Lsm",
+      "target": "Oriel",
+      "relation": "storage-index"
+    },
+    {
+      "source": "Raft-Lsm",
+      "target": "Target-Reconciliation-Service",
+      "relation": "raft-consensus"
+    },
+    {
+      "source": "Raft-Lsm",
+      "target": "CoreMach9",
+      "relation": "rust-cpp-storage"
+    },
+    {
+      "source": "Raft-Lsm",
+      "target": "K8s-Outbox-Feed-Runtime",
+      "relation": "durable-wal"
     }
   ],
   "units": [
@@ -370,9 +395,9 @@
         "Shell",
         "CSS"
       ],
-      "stars": 118,
+      "stars": 119,
       "forks": 1,
-      "pushed_at": "2026-12-30T04:35:15Z",
+      "pushed_at": "2026-12-31T03:04:17Z",
       "default_branch": "main",
       "workflow_count": 1,
       "workflows": [
@@ -388,21 +413,21 @@
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-30T04:35:14Z"
+          "created_at": "2026-12-31T03:04:15Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2026-12-30T04:35:10Z"
+          "created_at": "2026-12-31T03:04:12Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-30T04:35:07Z"
+          "created_at": "2026-12-31T03:04:08Z"
         }
       ],
       "ci_state": "passing",
@@ -996,7 +1021,7 @@
       ],
       "stars": 0,
       "forks": 1,
-      "pushed_at": "2026-12-30T04:34:55Z",
+      "pushed_at": "2026-12-31T03:03:56Z",
       "default_branch": "main",
       "workflow_count": 3,
       "workflows": [
@@ -1022,21 +1047,21 @@
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-30T04:34:53Z"
+          "created_at": "2026-12-31T03:03:55Z"
         },
         {
           "name": "Security Analysis",
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2026-12-30T04:34:53Z"
+          "created_at": "2026-12-31T03:03:55Z"
         },
         {
           "name": "CI / Verification Pipeline",
           "status": "completed",
           "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2026-12-30T04:34:50Z"
+          "created_at": "2026-12-31T03:03:53Z"
         }
       ],
       "ci_state": "passing",
@@ -1477,7 +1502,7 @@
         }
       ],
       "ci_state": "passing",
-      "latest_release": null
+      "latest_release": "v0.0.1"
     },
     {
       "division": "B",
@@ -1607,21 +1632,21 @@
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2026-12-30T21:22:20Z"
-        },
-        {
-          "name": "Tidy",
-          "status": "completed",
-          "conclusion": "success",
-          "event": "workflow_run",
-          "created_at": "2026-12-30T19:39:14Z"
+          "created_at": "2026-12-31T02:41:09Z"
         },
         {
           "name": "Issue to pull request",
           "status": "completed",
           "conclusion": "success",
-          "event": "workflow_run",
-          "created_at": "2026-12-30T19:39:14Z"
+          "event": "schedule",
+          "created_at": "2026-12-31T00:06:43Z"
+        },
+        {
+          "name": "Thank contributors",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "schedule",
+          "created_at": "2026-12-30T23:52:04Z"
         }
       ],
       "ci_state": "passing",
@@ -2050,7 +2075,7 @@
         "HTML",
         "Shell"
       ],
-      "stars": 41,
+      "stars": 40,
       "forks": 0,
       "pushed_at": "2026-12-26T03:40:25Z",
       "default_branch": "main",
@@ -2401,6 +2426,42 @@
           "conclusion": "failure",
           "event": "push",
           "created_at": "2026-12-30T05:00:36Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
+      "division": "C",
+      "name": "Raft-Lsm",
+      "role": "Raft Consensus + LSM-Tree Engine",
+      "url": "https://github.com/AT1URI/Raft-Lsm",
+      "description": "Crash-safe LSM-Tree storage engine paired with event-driven Raft consensus, linearizable ReadIndex, double-hashed Bloom filters, CRC32 fsync WAL, and a 200-seed Deterministic Simulation Testing (DST) chaos harness in Rust.",
+      "language": "Rust",
+      "languages": [
+        "Rust",
+        "Dockerfile",
+        "Makefile"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-31T03:10:39Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "CI - Raft Consensus, LSM Storage, DST Chaos, Trivy IaC & Signed Distroless Build",
+          "path": ".github/workflows/ci.yaml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "CI - Raft Consensus, LSM Storage, DST Chaos, Trivy IaC & Signed Distroless Build",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2026-12-31T03:10:45Z"
         }
       ],
       "ci_state": "passing",
