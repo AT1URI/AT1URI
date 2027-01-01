@@ -7,7 +7,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 WIDTH = 1200
-HEIGHT = 2592
+HEIGHT = 2748
 
 # Color tokens (Deep Obsidian, Graphite/Charcoal, Glowing Antique Gold/Amber, Crimson, Cool White, Restrained Emerald, Subtle Telemetry Cyan)
 C_BG = "#05070b"
@@ -30,7 +30,7 @@ C_WARN = "#e3a008"
 C_SLATE = "#586069"
 
 HUB_X = 600
-HUB_Y = 1250
+HUB_Y = 1406
 
 
 def seeded_float(seed_str: str, lo: float, hi: float) -> float:
@@ -65,14 +65,14 @@ def ci_label(ci_state: str, wf_count: int) -> str:
 
 
 def compute_unit_positions(units: list) -> dict:
-    """Deterministic coordinates across 3 stacked division floors (1200x2592, 40 units)."""
+    """Deterministic coordinates across 3 stacked division floors (1200x2748, 44 units)."""
     pos = {}
     cols = [42, 326, 610, 894]
     card_w = 264
     card_h = 128
 
-    # Division A: Twin featured gateway/runtime pods + 12 units -> full 4x3 grid
-    feat_a_names = ("Declarative-Change-Verifier", "K8s-Outbox-Feed-Runtime")
+    # Division A: Twin featured gateway/runtime pods + 12 units (4x3 grid) + featured X509-Notary bridge pod
+    feat_a_names = ("Declarative-Change-Verifier", "K8s-Outbox-Feed-Runtime", "X509-Notary")
     other_a = [u for u in units if u["division"] == "A" and u["name"] not in feat_a_names]
     for u in units:
         if u["name"] == "Declarative-Change-Verifier":
@@ -83,7 +83,12 @@ def compute_unit_positions(units: list) -> dict:
         elif u["name"] == "K8s-Outbox-Feed-Runtime":
             pos[u["name"]] = {
                 "x": 610, "y": 178, "w": 548, "h": 128, "cx": 884, "cy": 242,
-                "featured": True, "featured_badge": "NEW // EKS OUTBOX RUNTIME", "featured_color": C_GREEN_BRIGHT,
+                "featured": True, "featured_badge": "EKS OUTBOX RUNTIME", "featured_color": C_GREEN_BRIGHT,
+            }
+        elif u["name"] == "X509-Notary":
+            pos[u["name"]] = {
+                "x": 326, "y": 786, "w": 548, "h": 128, "cx": 600, "cy": 850,
+                "featured": True, "featured_badge": "NEW // SPIFFE & MERKLE NOTARY", "featured_color": C_ICE,
             }
     for idx, u in enumerate(other_a):
         col = idx % 4
@@ -98,13 +103,13 @@ def compute_unit_positions(units: list) -> dict:
     for u in units:
         if u["name"] == "Llm-Gateway-Guardrails":
             pos[u["name"]] = {
-                "x": 42, "y": 884, "w": 548, "h": 128, "cx": 316, "cy": 948,
+                "x": 42, "y": 1040, "w": 548, "h": 128, "cx": 316, "cy": 1104,
                 "featured": True, "featured_badge": "ZERO-TRUST AI GATEWAY", "featured_color": C_GREEN_BRIGHT,
             }
         elif u["name"] == "Paged-Affinity-Dispatch":
             pos[u["name"]] = {
-                "x": 610, "y": 884, "w": 548, "h": 128, "cx": 884, "cy": 948,
-                "featured": True, "featured_badge": "NEW // PAGEDATTENTION ROUTER", "featured_color": C_ICE,
+                "x": 610, "y": 1040, "w": 548, "h": 128, "cx": 884, "cy": 1104,
+                "featured": True, "featured_badge": "PAGEDATTENTION ROUTER", "featured_color": C_ICE,
             }
 
     b_slots = [
@@ -116,7 +121,7 @@ def compute_unit_positions(units: list) -> dict:
     for idx, u in enumerate(other_b):
         col, row = b_slots[idx]
         x = cols[col]
-        y = 1038 + row * 150 + (8 if col % 2 == 1 else 0)
+        y = 1194 + row * 150 + (8 if col % 2 == 1 else 0)
         pos[u["name"]] = {"x": x, "y": y, "w": card_w, "h": card_h, "cx": x + card_w / 2, "cy": y + card_h / 2}
 
     # Division C: Twin featured SRE prober & Wasm sandbox pods + 11 units -> 4-4-3 symmetric grid
@@ -125,18 +130,18 @@ def compute_unit_positions(units: list) -> dict:
     for u in units:
         if u["name"] == "Blackbox-Burnrate-Monitor":
             pos[u["name"]] = {
-                "x": 42, "y": 1738, "w": 548, "h": 128, "cx": 316, "cy": 1802,
+                "x": 42, "y": 1894, "w": 548, "h": 128, "cx": 316, "cy": 1958,
                 "featured": True, "featured_badge": "SRE BURNRATE PROBER", "featured_color": C_ICE,
             }
         elif u["name"] == "Idempotent-Sandbox":
             pos[u["name"]] = {
-                "x": 610, "y": 1738, "w": 548, "h": 128, "cx": 884, "cy": 1802,
+                "x": 610, "y": 1894, "w": 548, "h": 128, "cx": 884, "cy": 1958,
                 "featured": True, "featured_badge": "WASM SANDBOX RUNTIME", "featured_color": C_GOLD_BRIGHT,
             }
     c_positions = [
-        (cols[0], 1898), (cols[1], 1906), (cols[2], 1898), (cols[3], 1906),
-        (cols[0], 2048), (cols[1], 2056), (cols[2], 2048), (cols[3], 2056),
-        (184, 2198),     (468, 2206),     (752, 2198),
+        (cols[0], 2054), (cols[1], 2062), (cols[2], 2054), (cols[3], 2062),
+        (cols[0], 2204), (cols[1], 2212), (cols[2], 2204), (cols[3], 2212),
+        (184, 2354),     (468, 2362),     (752, 2354),
     ]
     for idx, u in enumerate(other_c):
         x, y = c_positions[idx]
@@ -317,16 +322,17 @@ def generate_svg(data: dict) -> str:
     parts.append(f'<rect width="{WIDTH}" height="{HEIGHT}" fill="url(#bg-vignette)"/>')
     parts.append(f'<rect width="{WIDTH}" height="{HEIGHT}" fill="url(#grid-major)" opacity="0.9"/>')
     parts.append(f'<ellipse cx="600" cy="242" rx="460" ry="170" fill="url(#aura-hub)"/>')
-    parts.append(f'<ellipse cx="600" cy="948" rx="460" ry="180" fill="url(#aura-gateway)"/>')
+    parts.append(f'<ellipse cx="600" cy="850" rx="420" ry="140" fill="url(#aura-bottom)"/>')
+    parts.append(f'<ellipse cx="600" cy="1104" rx="460" ry="180" fill="url(#aura-gateway)"/>')
     parts.append(f'<circle cx="{HUB_X}" cy="{HUB_Y}" r="260" fill="url(#aura-hub)"/>')
-    parts.append(f'<ellipse cx="600" cy="1802" rx="460" ry="165" fill="url(#aura-bottom)"/>')
-    parts.append(f'<ellipse cx="600" cy="2477" rx="560" ry="130" fill="url(#aura-bottom)"/>')
+    parts.append(f'<ellipse cx="600" cy="1958" rx="460" ry="165" fill="url(#aura-bottom)"/>')
+    parts.append(f'<ellipse cx="600" cy="2633" rx="560" ry="130" fill="url(#aura-bottom)"/>')
 
     # Layer 0: Stacked Division Floors
     floors = [
-        (22, 118, 1156, 684, "DIVISION A // INFRASTRUCTURE FOUNDRY", f"PRE-APPLY GATES • KUBERNETES • IAC • CONTROL PLANES [{summary['divisions']['A']} UNITS]", C_AMBER),
-        (22, 824, 1156, 832, "DIVISION B // INTELLIGENCE LABORATORY", f"ZERO-TRUST AI • LLM EVALS • AGENTS • MCP GOVERNANCE [{summary['divisions']['B']} UNITS]", C_GOLD_BRIGHT),
-        (22, 1678, 1156, 696, "DIVISION C // SYSTEMS RESEARCH LABORATORY", f"SRE PROBERS • BENCHMARKING • GEOSPATIAL • CV [{summary['divisions']['C']} UNITS]", C_ICE),
+        (22, 118, 1156, 840, "DIVISION A // INFRASTRUCTURE FOUNDRY", f"SPIFFE mTLS • PRE-APPLY GATES • K8S • IAC [{summary['divisions']['A']} UNITS]", C_AMBER),
+        (22, 980, 1156, 832, "DIVISION B // INTELLIGENCE LABORATORY", f"ZERO-TRUST AI • LLM EVALS • AGENTS • MCP GOVERNANCE [{summary['divisions']['B']} UNITS]", C_GOLD_BRIGHT),
+        (22, 1834, 1156, 696, "DIVISION C // SYSTEMS RESEARCH LABORATORY", f"SRE PROBERS • BENCHMARKING • GEOSPATIAL • CV [{summary['divisions']['C']} UNITS]", C_ICE),
     ]
     for fx, fy, fw, fh, title, sub, accent in floors:
         parts.append(
@@ -358,28 +364,30 @@ def generate_svg(data: dict) -> str:
     # Layer 1: High-Glow Dual-Rail Industrial Network Fabric + Spines
     parts.append('<g id="layer-ambient-network">')
     busbars = [
-        # Division A Admission Rail & Dual Rails
+        # Division A Admission Rail, Dual Rails & X509-Notary Bridge Rail
         (42, 242, 326, 242, C_GOLD_BRIGHT, "flow-fast"),
         (874, 242, 1158, 242, C_GOLD_BRIGHT, "flow-rev"),
         (42, 468, 1158, 468, C_AMBER, "flow-slow"),
         (42, 478, 1158, 478, C_GOLD_BRIGHT, "flow-fast"),
+        (42, 850, 326, 850, C_ICE, "flow-fast"),
+        (874, 850, 1158, 850, C_ICE, "flow-rev"),
         # Division B Gateway Rail & Split Rails
-        (42, 948, 326, 948, C_GREEN_BRIGHT, "flow-fast"),
-        (874, 948, 1158, 948, C_GREEN_BRIGHT, "flow-rev"),
-        (42, 1174, 512, 1174, C_GOLD, "flow-med"),
-        (42, 1184, 512, 1184, C_ICE, "flow-rev"),
-        (688, 1174, 1158, 1174, C_GOLD, "flow-rev"),
-        (688, 1184, 1158, 1184, C_ICE, "flow-med"),
-        (42, 1478, 1158, 1478, C_GOLD_BRIGHT, "flow-med"),
+        (42, 1104, 326, 1104, C_GREEN_BRIGHT, "flow-fast"),
+        (874, 1104, 1158, 1104, C_GREEN_BRIGHT, "flow-rev"),
+        (42, 1330, 512, 1330, C_GOLD, "flow-med"),
+        (42, 1340, 512, 1340, C_ICE, "flow-rev"),
+        (688, 1330, 1158, 1330, C_GOLD, "flow-rev"),
+        (688, 1340, 1158, 1340, C_ICE, "flow-med"),
+        (42, 1634, 1158, 1634, C_GOLD_BRIGHT, "flow-med"),
         # Division C Prober Rail & Dual Rails
-        (42, 1802, 326, 1802, C_ICE, "flow-fast"),
-        (874, 1802, 1158, 1802, C_ICE, "flow-rev"),
-        (42, 2032, 1158, 2032, C_ICE, "flow-fast"),
-        (42, 2042, 1158, 2042, C_GREEN_BRIGHT, "flow-med"),
+        (42, 1958, 326, 1958, C_ICE, "flow-fast"),
+        (874, 1958, 1158, 1958, C_ICE, "flow-rev"),
+        (42, 2188, 1158, 2188, C_ICE, "flow-fast"),
+        (42, 2198, 1158, 2198, C_GREEN_BRIGHT, "flow-med"),
         # 3 Illuminated Vertical Inter-Division Spines
-        (312, 154, 312, 2396, C_AMBER, "flow-slow"),
-        (600, 154, 600, 2396, C_GOLD_BRIGHT, "flow-fast"),
-        (884, 154, 884, 2396, C_ICE, "flow-med"),
+        (312, 154, 312, 2552, C_AMBER, "flow-slow"),
+        (600, 154, 600, 2552, C_GOLD_BRIGHT, "flow-fast"),
+        (884, 154, 884, 2552, C_ICE, "flow-med"),
     ]
     for bx1, by1, bx2, by2, col, cls in busbars:
         parts.append(f'<line x1="{bx1}" y1="{by1}" x2="{bx2}" y2="{by2}" stroke="#121a27" stroke-width="5.2"/>')
@@ -387,7 +395,7 @@ def generate_svg(data: dict) -> str:
         parts.append(f'<line x1="{bx1}" y1="{by1}" x2="{bx2}" y2="{by2}" stroke="{col}" stroke-opacity="0.68" stroke-width="1.5" class="{cls}"/>')
 
     for sx, scol, sdur in [(312, C_AMBER, 4.9), (600, C_GOLD_BRIGHT, 3.2), (884, C_ICE, 4.1)]:
-        sd = f"M {sx} 154 L {sx} 2396"
+        sd = f"M {sx} 154 L {sx} 2552"
         parts.append(render_particle(sd, sdur, -0.4, scol, 3.2, glow=True))
         parts.append(render_particle(sd, sdur * 1.4, -2.0, C_GREEN_BRIGHT, 2.3, "rect", glow=True))
         parts.append(render_particle(sd, sdur * 1.8, -3.2, C_WHITE, 2.0))
@@ -395,16 +403,20 @@ def generate_svg(data: dict) -> str:
     for idx, u in enumerate(units):
         p = pos[u["name"]]
         div = u["division"]
-        if p.get("featured") and div == "A":
+        if u["name"] == "X509-Notary":
+            d_in = make_curved_conduit(600, 478, 600, p["y"], "bezier")
+            d_out = make_curved_conduit(600, p["y"] + p["h"], 600, 1040, "bezier")
+            col, cls = C_ICE, "flow-fast"
+        elif p.get("featured") and div == "A":
             d_in = make_curved_conduit(p["cx"], 154, p["cx"], p["y"], "bezier")
             d_out = make_curved_conduit(p["cx"], p["y"] + p["h"], p["cx"], 468, "bezier")
             col, cls = p.get("featured_color", C_GOLD_BRIGHT), "flow-fast"
         elif p.get("featured") and div == "C":
-            d_in = make_curved_conduit(p["cx"], 1656, p["cx"], p["y"], "bezier")
-            d_out = make_curved_conduit(p["cx"], p["y"] + p["h"], p["cx"], 2032, "bezier")
+            d_in = make_curved_conduit(p["cx"], 1812, p["cx"], p["y"], "bezier")
+            d_out = make_curved_conduit(p["cx"], p["y"] + p["h"], p["cx"], 2188, "bezier")
             col, cls = p.get("featured_color", C_ICE), "flow-fast"
         elif p.get("featured"):
-            d_in = make_curved_conduit(p["cx"], 802, p["cx"], p["y"], "bezier")
+            d_in = make_curved_conduit(p["cx"], 958, p["cx"], p["y"], "bezier")
             d_out = make_curved_conduit(p["cx"], p["y"] + p["h"], HUB_X, HUB_Y, "bezier")
             col, cls = p.get("featured_color", C_GREEN_BRIGHT), "flow-fast"
         elif div == "A":
@@ -413,11 +425,11 @@ def generate_svg(data: dict) -> str:
             col, cls = C_AMBER, "flow-med"
         elif div == "B":
             d_in = make_curved_conduit(p["cx"], p["cy"], HUB_X, HUB_Y, "bezier")
-            d_out = make_curved_conduit(p["cx"] + 30, p["y"] + p["h"], p["cx"] + 30, 1478, "chamfer")
+            d_out = make_curved_conduit(p["cx"] + 30, p["y"] + p["h"], p["cx"] + 30, 1634, "chamfer")
             col, cls = C_GOLD, "flow-slow"
         else:
-            d_in = make_curved_conduit(p["cx"] - 36, 2032, p["cx"] - 36, p["y"], "chamfer")
-            d_out = make_curved_conduit(p["cx"] + 36, p["y"] + p["h"], p["cx"] + 36, 2042, "chamfer")
+            d_in = make_curved_conduit(p["cx"] - 36, 2188, p["cx"] - 36, p["y"], "chamfer")
+            d_out = make_curved_conduit(p["cx"] + 36, p["y"] + p["h"], p["cx"] + 36, 2198, "chamfer")
             col, cls = C_ICE, "flow-fast"
 
         parts.append(f'<path d="{d_in}" fill="none" stroke="#131c2a" stroke-width="3.8"/>')
@@ -444,8 +456,8 @@ def generate_svg(data: dict) -> str:
         tx = tp["cx"] - (18 if sp["cx"] < tp["cx"] else -18)
         ty = tp["cy"]
         d = make_curved_conduit(sx, sy, tx, ty, "bezier")
-        is_gw = s_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch", "Idempotent-Sandbox", "Raft-Lsm") or t_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch", "Idempotent-Sandbox", "Raft-Lsm")
-        lcol = C_GREEN_BRIGHT if ("Llm-Gateway-Guardrails" in (s_name, t_name) or "K8s-Outbox-Feed-Runtime" in (s_name, t_name)) else (C_ICE if ("Blackbox-Burnrate-Monitor" in (s_name, t_name) or "Paged-Affinity-Dispatch" in (s_name, t_name) or "Raft-Lsm" in (s_name, t_name)) else C_GOLD_BRIGHT)
+        is_gw = s_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch", "Idempotent-Sandbox", "Raft-Lsm", "X509-Notary") or t_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch", "Idempotent-Sandbox", "Raft-Lsm", "X509-Notary")
+        lcol = C_GREEN_BRIGHT if ("Llm-Gateway-Guardrails" in (s_name, t_name) or "K8s-Outbox-Feed-Runtime" in (s_name, t_name)) else (C_ICE if ("Blackbox-Burnrate-Monitor" in (s_name, t_name) or "Paged-Affinity-Dispatch" in (s_name, t_name) or "Raft-Lsm" in (s_name, t_name) or "X509-Notary" in (s_name, t_name)) else C_GOLD_BRIGHT)
 
         parts.append(f'<path d="{d}" fill="none" stroke="#0d131d" stroke-width="6.4"/>')
         parts.append(f'<path d="{d}" fill="none" stroke="{lcol}" stroke-opacity="0.28" stroke-width="3.8"/>')
@@ -464,11 +476,12 @@ def generate_svg(data: dict) -> str:
     junctions = [
         (312, 242, C_GOLD_BRIGHT), (884, 242, C_GOLD_BRIGHT),
         (312, 468, C_AMBER), (600, 468, C_GOLD_BRIGHT), (884, 468, C_AMBER),
-        (312, 948, C_GREEN_BRIGHT), (884, 948, C_GREEN_BRIGHT),
-        (312, 1174, C_GOLD_BRIGHT), (884, 1174, C_GOLD_BRIGHT),
-        (312, 1478, C_GOLD_BRIGHT), (600, 1478, C_GOLD_BRIGHT), (884, 1478, C_GOLD_BRIGHT),
-        (312, 1802, C_ICE), (884, 1802, C_ICE),
-        (312, 2032, C_ICE), (600, 2032, C_GREEN_BRIGHT), (884, 2032, C_ICE),
+        (312, 850, C_ICE), (884, 850, C_ICE),
+        (312, 1104, C_GREEN_BRIGHT), (884, 1104, C_GREEN_BRIGHT),
+        (312, 1330, C_GOLD_BRIGHT), (884, 1330, C_GOLD_BRIGHT),
+        (312, 1634, C_GOLD_BRIGHT), (600, 1634, C_GOLD_BRIGHT), (884, 1634, C_GOLD_BRIGHT),
+        (312, 1958, C_ICE), (884, 1958, C_ICE),
+        (312, 2188, C_ICE), (600, 2188, C_GREEN_BRIGHT), (884, 2188, C_ICE),
     ]
     for jx, jy, jcol in junctions:
         parts.append(
@@ -477,20 +490,20 @@ def generate_svg(data: dict) -> str:
         )
     parts.append("</g>")
 
-    # Layer 3: Glowing Bottom Output Network & Live Throughput Waveform (y: 2396..2568)
+    # Layer 3: Glowing Bottom Output Network & Live Throughput Waveform (y: 2552..2724)
     wave_d = (
-        "M 42 2442 L 140 2442 L 160 2428 L 178 2454 L 198 2420 L 218 2442 L 340 2442 "
-        "L 360 2430 L 380 2452 L 400 2424 L 420 2442 L 560 2442 L 580 2426 L 600 2458 "
-        "L 620 2418 L 640 2442 L 790 2442 L 810 2430 L 828 2454 L 848 2422 L 868 2442 "
-        "L 1010 2442 L 1030 2428 L 1048 2452 L 1068 2426 L 1088 2442 L 1158 2442"
+        "M 42 2598 L 140 2598 L 160 2584 L 178 2610 L 198 2576 L 218 2598 L 340 2598 "
+        "L 360 2586 L 380 2608 L 400 2580 L 420 2598 L 560 2598 L 580 2582 L 600 2614 "
+        "L 620 2574 L 640 2598 L 790 2598 L 810 2586 L 828 2610 L 848 2578 L 868 2598 "
+        "L 1010 2598 L 1030 2584 L 1048 2608 L 1068 2582 L 1088 2598 L 1158 2598"
     )
     parts.append('<g id="layer-bottom-network">')
     parts.append(
-        f'<rect x="22" y="2396" width="1156" height="172" rx="8" fill="{C_PANEL}" fill-opacity="0.92" stroke="#223146" stroke-width="1.5"/>'
-        f'<rect x="22" y="2396" width="220" height="2.2" fill="url(#sweep-grad)">'
+        f'<rect x="22" y="2552" width="1156" height="172" rx="8" fill="{C_PANEL}" fill-opacity="0.92" stroke="#223146" stroke-width="1.5"/>'
+        f'<rect x="22" y="2552" width="220" height="2.2" fill="url(#sweep-grad)">'
         f'  <animate attributeName="x" values="22;958;22" dur="5.8s" repeatCount="indefinite"/>'
         f'</rect>'
-        f'<text x="42" y="2420" class="mono" font-size="13" font-weight="700" fill="{C_GOLD_BRIGHT}" letter-spacing="1.2">OUTPUT TELEMETRY &amp; ARTIFACT CONVERGENCE BUS</text>'
+        f'<text x="42" y="2576" class="mono" font-size="13" font-weight="700" fill="{C_GOLD_BRIGHT}" letter-spacing="1.2">OUTPUT TELEMETRY &amp; ARTIFACT CONVERGENCE BUS</text>'
         f'<path d="{wave_d}" fill="none" stroke="{C_ICE}" stroke-opacity="0.3" stroke-width="1.4"/>'
         f'<path d="{wave_d}" fill="none" stroke="{C_GREEN_BRIGHT}" stroke-opacity="0.82" stroke-width="1.4" class="flow-fast" filter="url(#glow-soft)"/>'
     )
@@ -498,10 +511,10 @@ def generate_svg(data: dict) -> str:
     parts.append(render_particle(wave_d, 5.2, -1.9, C_ICE, 2.2, glow=True))
 
     manifolds = [
-        (170, 2490, "K8S / IAC BUS", C_AMBER),
-        (456, 2490, "EVAL MANIFOLD", C_GOLD_BRIGHT),
-        (744, 2490, "MCP &amp; GUARDRAIL", C_ICE),
-        (1030, 2490, "SYSTEMS &amp; CV STREAM", C_GREEN_BRIGHT),
+        (170, 2646, "K8S / IAC BUS", C_AMBER),
+        (456, 2646, "EVAL MANIFOLD", C_GOLD_BRIGHT),
+        (744, 2646, "MCP &amp; GUARDRAIL", C_ICE),
+        (1030, 2646, "SYSTEMS &amp; CV STREAM", C_GREEN_BRIGHT),
     ]
     for mx, my, mlabel, mcol in manifolds:
         parts.append(
@@ -510,13 +523,13 @@ def generate_svg(data: dict) -> str:
         )
 
     trunk_paths = [
-        (312, 2352, 170, 2464, C_AMBER, 2.0),
-        (312, 2352, 456, 2464, C_GOLD_BRIGHT, 2.5),
-        (884, 2352, 744, 2464, C_ICE, 1.9),
-        (884, 2352, 1030, 2464, C_GREEN_BRIGHT, 2.4),
-        (292, 2490, 334, 2490, C_GOLD_BRIGHT, 1.5),
-        (578, 2490, 622, 2490, C_ICE, 1.7),
-        (866, 2490, 908, 2490, C_GREEN_BRIGHT, 1.4),
+        (312, 2508, 170, 2620, C_AMBER, 2.0),
+        (312, 2508, 456, 2620, C_GOLD_BRIGHT, 2.5),
+        (884, 2508, 744, 2620, C_ICE, 1.9),
+        (884, 2508, 1030, 2620, C_GREEN_BRIGHT, 2.4),
+        (292, 2646, 334, 2646, C_GOLD_BRIGHT, 1.5),
+        (578, 2646, 622, 2646, C_ICE, 1.7),
+        (866, 2646, 908, 2646, C_GREEN_BRIGHT, 1.4),
     ]
     for i, (x1, y1, x2, y2, col, dur) in enumerate(trunk_paths):
         d = make_curved_conduit(x1, y1, x2, y2, "bezier")
@@ -525,7 +538,7 @@ def generate_svg(data: dict) -> str:
         parts.append(render_particle(d, dur * 1.5, -i * 0.7, C_WHITE, 2.2, "rect"))
 
     parts.append(
-        f'<text x="42" y="2550" class="mono" font-size="11" fill="{C_MUTED}">SOURCE: GITHUB API ({escape(data["owner"])}) • SNAPSHOT: {escape(data["generated_at"])} • SOLID GLOW = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>'
+        f'<text x="42" y="2706" class="mono" font-size="11" fill="{C_MUTED}">SOURCE: GITHUB API ({escape(data["owner"])}) • SNAPSHOT: {escape(data["generated_at"])} • SOLID GLOW = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>'
     )
     parts.append("</g>")
 

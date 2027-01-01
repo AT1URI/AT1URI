@@ -13,7 +13,7 @@ def main():
     readme_text = (root / "README.md").read_text(encoding="utf-8")
 
     units = data["units"]
-    assert len(units) == 43, f"Expected 43 units, got {len(units)}"
+    assert len(units) == 44, f"Expected 44 units, got {len(units)}"
     assert {u["division"] for u in units} == {"A", "B", "C"}
 
     # Ensure metadata collection actually populated primary languages (catches UTF-8 decode issues)
@@ -28,6 +28,17 @@ def main():
     assert "foreignobject" not in svg_text.lower(), "SVG should avoid foreignObject for GitHub compatibility"
     assert "prefers-reduced-motion" in svg_text, "SVG must respect prefers-reduced-motion"
     assert svg_text.count("<animateMotion") >= 64, "Expected >= 64 simultaneous animateMotion particles"
+
+    # Verify OSS merges SVG and README links
+    oss_svg_path = root / "assets" / "factory" / "oss-merges.svg"
+    assert oss_svg_path.exists(), "Missing assets/factory/oss-merges.svg"
+    oss_svg = oss_svg_path.read_text(encoding="utf-8")
+    ET.fromstring(oss_svg)
+    assert "<script" not in oss_svg.lower(), "oss-merges.svg must not contain <script> tags"
+    oss_data = json.loads((root / "assets" / "factory" / "oss-contributions.json").read_text(encoding="utf-8"))
+    for item in oss_data:
+        assert item["url"] in readme_text, f"Missing PR URL {item['url']} in README.md"
+        assert item["url"] in oss_svg, f"Missing PR URL {item['url']} in oss-merges.svg"
 
     # Verify every unit appears in SVG with a clickable repository link and README embeds factory.svg
     assert "assets/factory/factory.svg" in readme_text, "README.md must embed assets/factory/factory.svg"

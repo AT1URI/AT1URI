@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="100%" height="100%" role="img" aria-label="Merged Open Source Contributions">
+
+  <defs>
+    <pattern id="oss-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#111a28" stroke-width="0.8"/>
+    </pattern>
+    <radialGradient id="oss-aura" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#a371f7" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#f7d77d" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#05070b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="oss-hdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0e1320"/>
+      <stop offset="50%" stop-color="#1a1730"/>
+      <stop offset="100%" stop-color="#0e1320"/>
+    </linearGradient>
+    <linearGradient id="oss-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c297ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#c297ff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f7d77d" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="oss-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="oss-soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .dash-flow { stroke-dasharray: 7 9; animation: dashMove 1.8s linear infinite; }
+    .pulse-m { animation: pulseM 2.2s ease-in-out infinite; }
+    .card-link { cursor: pointer; text-decoration: none; }
+    .card-link:hover .oss-shell { stroke: #f7d77d; stroke-width: 2; }
+    @keyframes dashMove { to { stroke-dashoffset: -48; } }
+    @keyframes pulseM { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .dash-flow, .pulse-m { animation: none !important; }
+    }
+  </style>
+
+  <rect width="1200" height="326" rx="8" fill="#05070b"/>
+  <rect width="1200" height="326" rx="8" fill="url(#oss-grid)" opacity="0.9"/>
+  <ellipse cx="600" cy="180" rx="560" ry="150" fill="url(#oss-aura)"/>
+  <rect x="1" y="1" width="1198" height="324" rx="8" fill="none" stroke="#a371f7" stroke-opacity="0.48" stroke-width="1.5"/>
+
+  <!-- Header Strip -->
+  <rect x="20" y="16" width="1160" height="64" rx="7" fill="url(#oss-hdr)" stroke="#a371f7" stroke-opacity="0.5" stroke-width="1.3"/>
+  <rect x="20" y="16" width="220" height="2.2" fill="url(#oss-sweep)">
+    <animate attributeName="x" values="20;960;20" dur="5.4s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Git Merge Icon -->
+  <circle cx="48" cy="40" r="5" fill="none" stroke="#c297ff" stroke-width="2" filter="url(#oss-soft)"/>
+  <circle cx="48" cy="58" r="5" fill="none" stroke="#c297ff" stroke-width="2"/>
+  <circle cx="62" cy="52" r="5" fill="#c297ff" filter="url(#oss-glow)"/>
+  <path d="M 48 45 L 48 53 M 48 45 C 48 51, 56 52, 58 52" fill="none" stroke="#c297ff" stroke-width="1.8"/>
+
+  <text x="80" y="44" class="mono" font-size="16" font-weight="700" fill="#edf2f7" letter-spacing="1.4">UPSTREAM OPEN SOURCE // MERGED CONTRIBUTIONS</text>
+  <text x="80" y="64" class="mono" font-size="11" fill="#c297ff" letter-spacing="0.6">VERIFIED UPSTREAM MERGES • PRODUCTION STATIC ANALYSIS &amp; QUANT LIBRARIES</text>
+
+  <!-- Summary Telemetry Pills -->
+  <g transform="translate(766, 26)">
+    <rect x="0" y="0" width="122" height="44" rx="5" fill="#0b0f18" stroke="#c297ff" stroke-opacity="0.7" filter="url(#oss-soft)"/>
+    <text x="61" y="16" text-anchor="middle" class="mono" font-size="9" fill="#9ba6b5">MERGED PRS</text>
+    <text x="61" y="35" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#c297ff">3</text>
+
+    <rect x="132" y="0" width="128" height="44" rx="5" fill="#0b0f18" stroke="#f7d77d" stroke-opacity="0.7"/>
+    <text x="196" y="16" text-anchor="middle" class="mono" font-size="9" fill="#9ba6b5">UPSTREAM STARS</text>
+    <text x="196" y="35" text-anchor="middle" class="mono" font-size="15.5" font-weight="700" fill="#f7d77d">32.3K★</text>
+
+    <rect x="270" y="0" width="126" height="44" rx="5" fill="#0b0f18" stroke="#56d364" stroke-opacity="0.7"/>
+    <text x="333" y="16" text-anchor="middle" class="mono" font-size="9" fill="#9ba6b5">DIFF (9 FILES)</text>
+    <text x="333" y="35" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" fill="#56d364">+775 <tspan fill="#f05252">-64</tspan></text>
+  </g>
+
+<a href="https://github.com/uber-go/nilaway/pull/619" target="_blank" rel="noopener noreferrer" class="card-link">
+<title>uber-go/nilaway#619 — fix(assertiontree): report reads of map entries removed by delete/clear</title>
+
+  <g id="oss-pr-619">
+    <rect class="oss-shell" x="20" y="100" width="374" height="202" rx="7" fill="#0f1622" stroke="#c297ff" stroke-opacity="0.58" stroke-width="1.5"/>
+    <rect x="20" y="100" width="5" height="202" rx="2" fill="#c297ff"/>
+
+    <!-- Top Row: MERGED pill + Date -->
+    <rect x="38" y="116" width="78" height="22" rx="4" fill="#231738" stroke="#c297ff" stroke-opacity="0.85" stroke-width="1.1"/>
+    <circle cx="50" cy="127" r="3.5" fill="#c297ff" class="pulse-m" filter="url(#oss-glow)"/>
+    <text x="60" y="131" class="mono" font-size="9.5" font-weight="700" fill="#c297ff">MERGED</text>
+    <text x="128" y="131" class="mono" font-size="10.5" fill="#f7d77d" font-weight="700">PR #619</text>
+    <text x="376" y="131" text-anchor="end" class="mono" font-size="10" fill="#9ba6b5">2026-12-31</text>
+
+    <!-- Repo & Stars -->
+    <text x="38" y="160" class="mono" font-size="14" font-weight="700" fill="#edf2f7">uber-go/nilaway</text>
+    <text x="38" y="179" class="mono" font-size="10.5" fill="#c297ff">Go • ★3,958 • 2 commits</text>
+
+    <!-- PR Title -->
+    <text x="38" y="208" class="sans" font-size="12.5" font-weight="600" fill="#edf2f7">fix(assertiontree): report reads of map</text>
+    <text x="38" y="226" class="sans" font-size="12.5" font-weight="600" fill="#edf2f7">entries removed by delete/clear</text>
+
+    <!-- Diff Stats -->
+    <text x="38" y="256" class="mono" font-size="11" font-weight="700" fill="#56d364">+668</text>
+    <text x="84" y="256" class="mono" font-size="11" font-weight="700" fill="#f05252">-23</text>
+    <text x="128" y="256" class="mono" font-size="10.5" fill="#9ba6b5">• 5 files changed</text>
+    <text x="376" y="256" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#c297ff">VIEW PR ↗</text>
+
+    <!-- Merge Rail Animation -->
+    <path d="M 38 280 L 376 280" fill="none" stroke="#1e2738" stroke-width="3"/>
+    <path d="M 38 280 L 376 280" fill="none" stroke="#c297ff" stroke-opacity="0.72" stroke-width="1.4" class="dash-flow"/>
+    <circle cx="38" cy="280" r="4.2" fill="#0b0f18" stroke="#c297ff" stroke-width="1.5"/>
+    <circle cx="376" cy="280" r="4.8" fill="#c297ff" filter="url(#oss-glow)" class="pulse-m"/>
+    <circle r="3" fill="#f7d77d" filter="url(#oss-soft)">
+      <animateMotion dur="2.10s" repeatCount="indefinite" path="M 38 280 L 376 280"/>
+    </circle>
+    <rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1" fill="#edf2f7">
+      <animateMotion dur="3.04s" begin="-0.9s" repeatCount="indefinite" path="M 38 280 L 376 280"/>
+    </rect>
+  </g>
+</a>
+
+<a href="https://github.com/ranaroussi/yfinance/pull/3204" target="_blank" rel="noopener noreferrer" class="card-link">
+<title>ranaroussi/yfinance#3204 — fix(market): avoid returning raw Yahoo error envelopes on parse failure</title>
+
+  <g id="oss-pr-3204">
+    <rect class="oss-shell" x="413" y="100" width="374" height="202" rx="7" fill="#0f1622" stroke="#f7d77d" stroke-opacity="0.58" stroke-width="1.5"/>
+    <rect x="413" y="100" width="5" height="202" rx="2" fill="#c297ff"/>
+
+    <!-- Top Row: MERGED pill + Date -->
+    <rect x="431" y="116" width="78" height="22" rx="4" fill="#231738" stroke="#c297ff" stroke-opacity="0.85" stroke-width="1.1"/>
+    <circle cx="443" cy="127" r="3.5" fill="#c297ff" class="pulse-m" filter="url(#oss-glow)"/>
+    <text x="453" y="131" class="mono" font-size="9.5" font-weight="700" fill="#c297ff">MERGED</text>
+    <text x="521" y="131" class="mono" font-size="10.5" fill="#f7d77d" font-weight="700">PR #3204</text>
+    <text x="769" y="131" text-anchor="end" class="mono" font-size="10" fill="#9ba6b5">2026-12-31</text>
+
+    <!-- Repo & Stars -->
+    <text x="431" y="160" class="mono" font-size="14" font-weight="700" fill="#edf2f7">ranaroussi/yfinance</text>
+    <text x="431" y="179" class="mono" font-size="10.5" fill="#f7d77d">Python • ★26,319 • 1 commit</text>
+
+    <!-- PR Title -->
+    <text x="431" y="208" class="sans" font-size="12.5" font-weight="600" fill="#edf2f7">fix(market): avoid returning raw Yahoo</text>
+    <text x="431" y="226" class="sans" font-size="12.5" font-weight="600" fill="#edf2f7">error envelopes on parse failure</text>
+
+    <!-- Diff Stats -->
+    <text x="431" y="256" class="mono" font-size="11" font-weight="700" fill="#56d364">+83</text>
+    <text x="477" y="256" class="mono" font-size="11" font-weight="700" fill="#f05252">-36</text>
+    <text x="521" y="256" class="mono" font-size="10.5" fill="#9ba6b5">• 2 files changed</text>
+    <text x="769" y="256" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#f7d77d">VIEW PR ↗</text>
+
+    <!-- Merge Rail Animation -->
+    <path d="M 431 280 L 769 280" fill="none" stroke="#1e2738" stroke-width="3"/>
+    <path d="M 431 280 L 769 280" fill="none" stroke="#c297ff" stroke-opacity="0.72" stroke-width="1.4" class="dash-flow"/>
+    <circle cx="431" cy="280" r="4.2" fill="#0b0f18" stroke="#f7d77d" stroke-width="1.5"/>
+    <circle cx="769" cy="280" r="4.8" fill="#c297ff" filter="url(#oss-glow)" class="pulse-m"/>
+    <circle r="3" fill="#f7d77d" filter="url(#oss-soft)">
+      <animateMotion dur="2.55s" repeatCount="indefinite" path="M 431 280 L 769 280"/>
+    </circle>
+    <rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1" fill="#edf2f7">
+      <animateMotion dur="3.70s" begin="-0.9s" repeatCount="indefinite" path="M 431 280 L 769 280"/>
+    </rect>
+  </g>
+</a>
+
+<a href="https://github.com/stefan-jansen/zipline-reloaded/pull/393" target="_blank" rel="noopener noreferrer" class="card-link">
+<title>stefan-jansen/zipline-reloaded#393 — Fix LinearWeightedMovingAverage normalization with missing values</title>
+
+  <g id="oss-pr-393">
+    <rect class="oss-shell" x="806" y="100" width="374" height="202" rx="7" fill="#0f1622" stroke="#79c0ff" stroke-opacity="0.58" stroke-width="1.5"/>
+    <rect x="806" y="100" width="5" height="202" rx="2" fill="#c297ff"/>
+
+    <!-- Top Row: MERGED pill + Date -->
+    <rect x="824" y="116" width="78" height="22" rx="4" fill="#231738" stroke="#c297ff" stroke-opacity="0.85" stroke-width="1.1"/>
+    <circle cx="836" cy="127" r="3.5" fill="#c297ff" class="pulse-m" filter="url(#oss-glow)"/>
+    <text x="846" y="131" class="mono" font-size="9.5" font-weight="700" fill="#c297ff">MERGED</text>
+    <text x="914" y="131" class="mono" font-size="10.5" fill="#f7d77d" font-weight="700">PR #393</text>
+    <text x="1162" y="131" text-anchor="end" class="mono" font-size="10" fill="#9ba6b5">2026-12-30</text>
+
+    <!-- Repo & Stars -->
+    <text x="824" y="160" class="mono" font-size="14" font-weight="700" fill="#edf2f7">stefan-jansen/zipline-reloaded</text>
+    <text x="824" y="179" class="mono" font-size="10.5" fill="#79c0ff">Python • ★2,066 • 1 commit</text>
+
+    <!-- PR Title -->
+    <text x="824" y="208" class="sans" font-size="12.5" font-weight="600" fill="#edf2f7">Fix LinearWeightedMovingAverage</text>
+    <text x="824" y="226" class="sans" font-size="12.5" font-weight="600" fill="#edf2f7">normalization with missing values</text>
+
+    <!-- Diff Stats -->
+    <text x="824" y="256" class="mono" font-size="11" font-weight="700" fill="#56d364">+24</text>
+    <text x="870" y="256" class="mono" font-size="11" font-weight="700" fill="#f05252">-5</text>
+    <text x="914" y="256" class="mono" font-size="10.5" fill="#9ba6b5">• 2 files changed</text>
+    <text x="1162" y="256" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#79c0ff">VIEW PR ↗</text>
+
+    <!-- Merge Rail Animation -->
+    <path d="M 824 280 L 1162 280" fill="none" stroke="#1e2738" stroke-width="3"/>
+    <path d="M 824 280 L 1162 280" fill="none" stroke="#c297ff" stroke-opacity="0.72" stroke-width="1.4" class="dash-flow"/>
+    <circle cx="824" cy="280" r="4.2" fill="#0b0f18" stroke="#79c0ff" stroke-width="1.5"/>
+    <circle cx="1162" cy="280" r="4.8" fill="#c297ff" filter="url(#oss-glow)" class="pulse-m"/>
+    <circle r="3" fill="#f7d77d" filter="url(#oss-soft)">
+      <animateMotion dur="3.00s" repeatCount="indefinite" path="M 824 280 L 1162 280"/>
+    </circle>
+    <rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx="1" fill="#edf2f7">
+      <animateMotion dur="4.35s" begin="-0.9s" repeatCount="indefinite" path="M 824 280 L 1162 280"/>
+    </rect>
+  </g>
+</a>
+
+</svg>
