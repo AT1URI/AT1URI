@@ -889,7 +889,7 @@
 <path d="M 866.0 2646.0 C 882.0 2646.0, 892.0 2646.0, 908.0 2646.0" fill="none" stroke="#56d364" stroke-opacity="0.65" stroke-width="2.0" class="flow-fast"/>
 <circle r="3.2" fill="#56d364" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.40s" begin="-2.40s" repeatCount="indefinite" path="M 866.0 2646.0 C 882.0 2646.0, 892.0 2646.0, 908.0 2646.0"/></circle>
 <rect x="-2.1" y="-2.1" width="4.2" height="4.2" rx="1.2" fill="#edf2f7" opacity="0.96"><animateMotion dur="2.10s" begin="-4.20s" repeatCount="indefinite" path="M 866.0 2646.0 C 882.0 2646.0, 892.0 2646.0, 908.0 2646.0" rotate="auto"/></rect>
-<text x="42" y="2706" class="mono" font-size="11" fill="#9ba6b5">SOURCE: GITHUB API (AT1URI) • SNAPSHOT: 2027-01-01T04:14:11Z • SOLID GLOW = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>
+<text x="42" y="2706" class="mono" font-size="11" fill="#9ba6b5">SOURCE: GITHUB API (AT1URI) • SNAPSHOT: 2027-01-01T14:00:44Z • SOLID GLOW = VERIFIED LINK • DASHED = AMBIENT FABRIC</text>
 </g>
 <g id="layer-production-units">
 <a href="https://github.com/AT1URI/Target-Reconciliation-Service" target="_blank" rel="noopener noreferrer" class="unit-link">
@@ -898,7 +898,7 @@
 <rect class="unit-shell" x="42" y="334" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="42" y="334" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.95"/>
 <circle cx="60" cy="356" r="5.2" fill="#3fb950" class="pulse-ok" filter="url(#glow-gold)"/><text x="73" y="361" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Target-Reconciliation-..</text>
 <text x="58" y="383" class="sans" font-size="11.5" fill="#9ba6b5">K8s Reliability Control Plane</text><text x="58" y="404" class="mono" font-size="11" font-weight="600" fill="#c47d3b">Go</text><text x="292" y="404" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (1)</text>
-<text x="292" y="383" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#f7d77d">★125</text>
+<text x="292" y="383" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#f7d77d">★127</text>
 <path d="M 60.0 440.0 L 117.0 433.0 L 174.0 431.0 L 231.0 433.0 L 288.0 440.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 60.0 440.0 L 117.0 433.0 L 174.0 431.0 L 231.0 433.0 L 288.0 440.0" fill="none" stroke="#c47d3b" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
 <circle r="2.8" fill="#c47d3b" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="5.17s" begin="-1.21s" repeatCount="indefinite" path="M 60.0 440.0 L 117.0 433.0 L 174.0 431.0 L 231.0 433.0 L 288.0 440.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.96"><animateMotion dur="6.83s" begin="-2.38s" repeatCount="indefinite" path="M 60.0 440.0 L 117.0 433.0 L 174.0 431.0 L 231.0 433.0 L 288.0 440.0" rotate="auto"/></rect>
@@ -1307,18 +1307,18 @@
 <a href="https://github.com/AT1URI/Mcp-Server-Atlas" target="_blank" rel="noopener noreferrer" class="unit-link">
 <title>Mcp-Server-Atlas — Open repository on GitHub</title>
 <g id="unit-Mcp-Server-Atlas">
-<rect class="unit-shell" x="42" y="1644" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="42" y="1644" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.95"/>
-<circle cx="60" cy="1666" r="5.2" fill="#3fb950" class="pulse-ok" filter="url(#glow-gold)"/><text x="73" y="1671" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Mcp-Server-Atlas</text>
-<text x="58" y="1693" class="sans" font-size="11.5" fill="#9ba6b5">591-Server MCP Directory</text><text x="58" y="1714" class="mono" font-size="11" font-weight="600" fill="#f7d77d">Python</text><text x="292" y="1714" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (10)</text>
+<rect class="unit-shell" x="42" y="1644" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="42" y="1644" width="4.5" height="128" rx="2" fill="#f7d77d" opacity="0.95"/>
+<circle cx="60" cy="1666" r="5.2" fill="#f7d77d" class="pulse-ok" filter="url(#glow-gold)"/><text x="73" y="1671" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Mcp-Server-Atlas</text>
+<text x="58" y="1693" class="sans" font-size="11.5" fill="#9ba6b5">591-Server MCP Directory</text><text x="58" y="1714" class="mono" font-size="11" font-weight="600" fill="#f7d77d">Python</text><text x="292" y="1714" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#f7d77d">CI:RUN (10)</text>
 <text x="292" y="1693" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#f7d77d">★4</text>
 <path d="M 60.0 1750.0 L 117.0 1743.0 L 174.0 1741.0 L 231.0 1743.0 L 288.0 1750.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 60.0 1750.0 L 117.0 1743.0 L 174.0 1741.0 L 231.0 1743.0 L 288.0 1750.0" fill="none" stroke="#f7d77d" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
 <circle r="2.8" fill="#f7d77d" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="1.67s" begin="-0.63s" repeatCount="indefinite" path="M 60.0 1750.0 L 117.0 1743.0 L 174.0 1741.0 L 231.0 1743.0 L 288.0 1750.0"/></circle>
-<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.96"><animateMotion dur="2.20s" begin="-0.80s" repeatCount="indefinite" path="M 60.0 1750.0 L 117.0 1743.0 L 174.0 1741.0 L 231.0 1743.0 L 288.0 1750.0" rotate="auto"/></rect>
+<rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#f7d77d" opacity="0.96"><animateMotion dur="2.20s" begin="-0.80s" repeatCount="indefinite" path="M 60.0 1750.0 L 117.0 1743.0 L 174.0 1741.0 L 231.0 1743.0 L 288.0 1750.0" rotate="auto"/></rect>
 <circle cx="60.0" cy="1750.0" r="4.3" fill="#090e16" stroke="#f7d77d" stroke-width="1.5" filter="url(#glow-soft)"/><circle cx="60.0" cy="1750.0" r="1.9" fill="#f7d77d"/><text x="60.0" y="1762.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f7d77d" opacity="0.95">SRC</text>
-<circle cx="117.0" cy="1743.0" r="4.3" fill="#090e16" stroke="#f7d77d" stroke-width="1.5" filter="url(#glow-soft)"/><circle cx="117.0" cy="1743.0" r="1.9" fill="#f7d77d"/><text x="117.0" y="1755.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#f7d77d" opacity="0.95">BLD</text>
-<circle cx="174.0" cy="1741.0" r="4.3" fill="#090e16" stroke="#79c0ff" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="174.0" cy="1741.0" r="1.9" fill="#79c0ff"/><text x="174.0" y="1753.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#79c0ff" opacity="0.95">SEC</text>
-<circle cx="231.0" cy="1743.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="231.0" cy="1743.0" r="1.9" fill="#56d364"/><text x="231.0" y="1755.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">TST</text>
-<circle cx="288.0" cy="1750.0" r="4.3" fill="#090e16" stroke="#56d364" stroke-width="1.5" class="pulse-ok" filter="url(#glow-soft)"/><circle cx="288.0" cy="1750.0" r="1.9" fill="#56d364"/><text x="288.0" y="1762.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#56d364" opacity="0.95">OPS</text>
+<circle cx="117.0" cy="1743.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="117.0" cy="1743.0" r="1.9" fill="#586069"/><text x="117.0" y="1755.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">BLD</text>
+<circle cx="174.0" cy="1741.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="174.0" cy="1741.0" r="1.9" fill="#586069"/><text x="174.0" y="1753.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">SEC</text>
+<circle cx="231.0" cy="1743.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="231.0" cy="1743.0" r="1.9" fill="#586069"/><text x="231.0" y="1755.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">TST</text>
+<circle cx="288.0" cy="1750.0" r="4.3" fill="#090e16" stroke="#586069" stroke-width="1.5"/><circle cx="288.0" cy="1750.0" r="1.9" fill="#586069"/><text x="288.0" y="1762.0" text-anchor="middle" class="mono" font-size="6.9" font-weight="600" fill="#586069" opacity="0.95">OPS</text>
 </g>
 </a>
 <a href="https://github.com/AT1URI/Token-Tariff" target="_blank" rel="noopener noreferrer" class="unit-link">
@@ -1478,7 +1478,7 @@
 <rect class="unit-shell" x="42" y="2204" width="264" height="128" rx="6" fill="#0f1622" stroke="#263449" stroke-width="1.4"/><rect x="42" y="2204" width="4.5" height="128" rx="2" fill="#3fb950" opacity="0.95"/>
 <circle cx="60" cy="2226" r="5.2" fill="#3fb950" class="pulse-ok" filter="url(#glow-gold)"/><text x="73" y="2231" class="mono" font-size="13.5" font-weight="700" fill="#edf2f7">Synoptic</text>
 <text x="58" y="2253" class="sans" font-size="11.5" fill="#9ba6b5">Geospatial Intelligence</text><text x="58" y="2274" class="mono" font-size="11" font-weight="600" fill="#79c0ff">JavaScript</text><text x="292" y="2274" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#3fb950">CI:PASS (2)</text>
-<text x="292" y="2253" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#f7d77d">★46</text>
+<text x="292" y="2253" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#f7d77d">★48</text>
 <path d="M 60.0 2310.0 L 117.0 2303.0 L 174.0 2301.0 L 231.0 2303.0 L 288.0 2310.0" fill="none" stroke="#182231" stroke-width="3.2"/><path d="M 60.0 2310.0 L 117.0 2303.0 L 174.0 2301.0 L 231.0 2303.0 L 288.0 2310.0" fill="none" stroke="#79c0ff" stroke-opacity="0.7" stroke-width="1.4" class="flow-fast"/>
 <circle r="2.8" fill="#79c0ff" opacity="0.96" filter="url(#glow-soft)"><animateMotion dur="4.95s" begin="-0.82s" repeatCount="indefinite" path="M 60.0 2310.0 L 117.0 2303.0 L 174.0 2301.0 L 231.0 2303.0 L 288.0 2310.0"/></circle>
 <rect x="-2.0" y="-2.0" width="4.0" height="4.0" rx="1.2" fill="#3fb950" opacity="0.96"><animateMotion dur="6.54s" begin="-0.13s" repeatCount="indefinite" path="M 60.0 2310.0 L 117.0 2303.0 L 174.0 2301.0 L 231.0 2303.0 L 288.0 2310.0" rotate="auto"/></rect>
@@ -1638,7 +1638,7 @@
     <g transform="translate(690, 30)">
       <rect x="0" y="0" width="110" height="54" rx="5" fill="#090e16" stroke="#56d364" stroke-opacity="0.72" filter="url(#glow-soft)"/>
       <text x="55" y="20" text-anchor="middle" class="mono" font-size="10" fill="#9ba6b5">CI PASSING</text>
-      <text x="55" y="43" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#56d364">29</text>
+      <text x="55" y="43" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#56d364">28</text>
 
       <rect x="120" y="0" width="110" height="54" rx="5" fill="#090e16" stroke="#f05252" stroke-opacity="0.72" filter="url(#glow-soft)"/>
       <text x="175" y="20" text-anchor="middle" class="mono" font-size="10" fill="#9ba6b5">CI FAILING</text>
