@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate README.md displaying AT1URI // CONVERGENCE + Merged Open Source Contributions SVG."""
 
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -14,8 +15,9 @@ def main():
     oss = json.loads((root / "assets" / "factory" / "oss-contributions.json").read_text(encoding="utf-8"))
     total_units = data["summary"]["total_units"]
     version_tag = re.sub(r"[^0-9]", "", data["generated_at"])
+    oss_hash = hashlib.sha256((root / "assets" / "factory" / "oss-merges.svg").read_bytes()).hexdigest()[:8]
     factory_url = f"https://raw.githubusercontent.com/AT1URI/AT1URI/main/assets/factory/factory.svg?v={version_tag}"
-    oss_url = f"https://raw.githubusercontent.com/AT1URI/AT1URI/main/assets/factory/oss-merges.svg?v={version_tag}"
+    oss_url = f"https://raw.githubusercontent.com/AT1URI/AT1URI/main/assets/factory/oss-merges.svg?v={version_tag}-{oss_hash}"
 
     links = " &nbsp;•&nbsp; ".join(
         f'<a href="{item["url"]}"><b>{item["repo"]} #{item["number"]}</b></a>'
