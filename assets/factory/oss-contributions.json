@@ -1,20 +1,20 @@
 [
   {
     "repo": "uber-go/nilaway",
-    "stars": 3958,
+    "stars": 3959,
     "language": "Go",
-    "number": 619,
-    "title": "fix(assertiontree): report reads of map entries removed by delete/clear",
-    "url": "https://github.com/uber-go/nilaway/pull/619",
-    "merged_at": "2026-12-31T18:18:01Z",
-    "additions": 668,
-    "deletions": 23,
-    "changed_files": 5,
-    "commits": 2
+    "number": 618,
+    "title": "fix(inference): propagate always-safe error returns across packages",
+    "url": "https://github.com/uber-go/nilaway/pull/618",
+    "merged_at": "2027-01-01T18:57:39Z",
+    "additions": 875,
+    "deletions": 30,
+    "changed_files": 7,
+    "commits": 6
   },
   {
     "repo": "ranaroussi/yfinance",
-    "stars": 26319,
+    "stars": 26331,
     "language": "Python",
     "number": 3204,
     "title": "fix(market): avoid returning raw Yahoo error envelopes on parse failure",
@@ -26,8 +26,21 @@
     "commits": 1
   },
   {
+    "repo": "uber-go/nilaway",
+    "stars": 3959,
+    "language": "Go",
+    "number": 619,
+    "title": "fix(assertiontree): report reads of map entries removed by delete/clear",
+    "url": "https://github.com/uber-go/nilaway/pull/619",
+    "merged_at": "2026-12-31T18:18:01Z",
+    "additions": 668,
+    "deletions": 23,
+    "changed_files": 5,
+    "commits": 2
+  },
+  {
     "repo": "stefan-jansen/zipline-reloaded",
-    "stars": 2066,
+    "stars": 2069,
     "language": "Python",
     "number": 393,
     "title": "Fix LinearWeightedMovingAverage normalization with missing values",

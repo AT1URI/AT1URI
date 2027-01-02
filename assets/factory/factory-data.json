@@ -1,22 +1,22 @@
 {
   "owner": "AT1URI",
-  "generated_at": "2027-01-02T12:42:21Z",
+  "generated_at": "2027-01-02T13:59:31Z",
   "summary": {
-    "total_units": 44,
+    "total_units": 45,
     "divisions": {
-      "A": 15,
+      "A": 16,
       "B": 16,
       "C": 13
     },
     "ci_counts": {
-      "passing": 28,
+      "passing": 29,
       "failing": 6,
       "warning": 1,
       "running": 0,
       "configured_no_runs": 1,
       "none": 8
     },
-    "total_workflows": 96
+    "total_workflows": 97
   },
   "architectural_links": [
     {
@@ -158,6 +158,31 @@
       "source": "X509-Notary",
       "target": "K8s-Outbox-Feed-Runtime",
       "relation": "signed-attestation"
+    },
+    {
+      "source": "Codel-Binpack",
+      "target": "Eks-Slo-Platform",
+      "relation": "spot-binpack"
+    },
+    {
+      "source": "Codel-Binpack",
+      "target": "Target-Reconciliation-Service",
+      "relation": "reclamation-drain"
+    },
+    {
+      "source": "Codel-Binpack",
+      "target": "Paged-Affinity-Dispatch",
+      "relation": "gradient2-codel"
+    },
+    {
+      "source": "Codel-Binpack",
+      "target": "Token-Tariff",
+      "relation": "unit-cost-ledger"
+    },
+    {
+      "source": "Codel-Binpack",
+      "target": "Blackbox-Burnrate-Monitor",
+      "relation": "spike-benchmarks"
     },
     {
       "source": "Model-Lens",
@@ -422,7 +447,7 @@
       ],
       "stars": 132,
       "forks": 1,
-      "pushed_at": "2027-01-01T01:15:56Z",
+      "pushed_at": "2027-01-02T13:37:31Z",
       "default_branch": "main",
       "workflow_count": 1,
       "workflows": [
@@ -438,21 +463,21 @@
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2027-01-01T01:15:54Z"
+          "created_at": "2027-01-02T13:37:30Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2027-01-01T01:15:50Z"
+          "created_at": "2027-01-02T13:37:26Z"
         },
         {
           "name": "Build, test, and lab verification",
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2027-01-01T01:15:47Z"
+          "created_at": "2027-01-02T13:37:24Z"
         }
       ],
       "ci_state": "passing",
@@ -1074,6 +1099,42 @@
       "latest_release": null
     },
     {
+      "division": "A",
+      "name": "Codel-Binpack",
+      "role": "CoDel + Spot Bin-Packing Engine",
+      "url": "https://github.com/AT1URI/Codel-Binpack",
+      "description": "Adaptive concurrency controllers (TCP Vegas, Gradient2, RFC 8289 CoDel), multi-AZ Spot-aware bin-packing with live reclamation drain, and a per-tenant unit-cost attribution ledger in Rust \u2014 verified with comparative spike & cost benchmarks and signed Distroless CI.",
+      "language": "Rust",
+      "languages": [
+        "Rust",
+        "Dockerfile",
+        "Makefile"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2027-01-02T13:40:33Z",
+      "default_branch": "main",
+      "workflow_count": 1,
+      "workflows": [
+        {
+          "name": "CI - CoDel, Vegas, Gradient2, Spot Bin-Packing, Trivy IaC & Signed Distroless Build",
+          "path": ".github/workflows/ci.yaml",
+          "state": "active"
+        }
+      ],
+      "recent_runs": [
+        {
+          "name": "CI - CoDel, Vegas, Gradient2, Spot Bin-Packing, Trivy IaC & Signed Distroless Build",
+          "status": "completed",
+          "conclusion": "success",
+          "event": "push",
+          "created_at": "2027-01-02T13:40:38Z"
+        }
+      ],
+      "ci_state": "passing",
+      "latest_release": null
+    },
+    {
       "division": "B",
       "name": "LLM-Hallucination-Detector",
       "role": "Sub-ms Fact Verification",
@@ -1089,7 +1150,7 @@
       ],
       "stars": 0,
       "forks": 1,
-      "pushed_at": "2027-01-01T01:15:34Z",
+      "pushed_at": "2027-01-02T13:37:12Z",
       "default_branch": "main",
       "workflow_count": 3,
       "workflows": [
@@ -1115,21 +1176,21 @@
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2027-01-01T01:15:32Z"
+          "created_at": "2027-01-02T13:37:11Z"
         },
         {
           "name": "Security Analysis",
           "status": "completed",
           "conclusion": "success",
           "event": "push",
-          "created_at": "2027-01-01T01:15:32Z"
+          "created_at": "2027-01-02T13:37:11Z"
         },
         {
-          "name": "Security Analysis",
+          "name": "CI / Verification Pipeline",
           "status": "completed",
           "conclusion": "success",
           "event": "pull_request",
-          "created_at": "2027-01-01T01:15:29Z"
+          "created_at": "2027-01-02T13:37:08Z"
         }
       ],
       "ci_state": "passing",
@@ -1570,7 +1631,7 @@
         }
       ],
       "ci_state": "passing",
-      "latest_release": null
+      "latest_release": "v0.0.1"
     },
     {
       "division": "B",
@@ -1696,25 +1757,25 @@
       ],
       "recent_runs": [
         {
-          "name": "Thank contributors",
+          "name": "Website",
           "status": "completed",
           "conclusion": "success",
           "event": "schedule",
-          "created_at": "2027-01-02T08:10:35Z"
+          "created_at": "2027-01-02T13:41:57Z"
         },
         {
           "name": "Issue to pull request",
           "status": "completed",
           "conclusion": "success",
-          "event": "schedule",
-          "created_at": "2027-01-02T07:13:56Z"
+          "event": "workflow_run",
+          "created_at": "2027-01-02T13:02:17Z"
         },
         {
           "name": "Thank contributors",
           "status": "completed",
           "conclusion": "success",
           "event": "workflow_run",
-          "created_at": "2027-01-02T06:36:44Z"
+          "created_at": "2027-01-02T13:02:17Z"
         }
       ],
       "ci_state": "passing",
@@ -2143,7 +2204,7 @@
         "HTML",
         "Shell"
       ],
-      "stars": 53,
+      "stars": 54,
       "forks": 0,
       "pushed_at": "2027-01-02T10:12:48Z",
       "default_branch": "main",

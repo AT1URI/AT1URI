@@ -29,7 +29,7 @@ def main():
         f'alt="AT1URI // CONVERGENCE — {total_units} Autonomous Production Units (Click to open interactive clickable map)"/>\n'
         '</a>\n\n'
         f'<img src="{oss_url}" width="100%" '
-        'alt="Upstream Open Source — 3 Merged Pull Requests across uber-go/nilaway, ranaroussi/yfinance, and stefan-jansen/zipline-reloaded"/>\n\n'
+        f'alt="Upstream Open Source — {len(oss)} Merged Pull Requests"/>\n\n'
         f'<p><sub>{links}</sub></p>\n\n'
         '</div>\n'
     )

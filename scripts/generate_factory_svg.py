@@ -65,14 +65,14 @@ def ci_label(ci_state: str, wf_count: int) -> str:
 
 
 def compute_unit_positions(units: list) -> dict:
-    """Deterministic coordinates across 3 stacked division floors (1200x2748, 44 units)."""
+    """Deterministic coordinates across 3 stacked division floors (1200x2748, 45 units)."""
     pos = {}
     cols = [42, 326, 610, 894]
     card_w = 264
     card_h = 128
 
-    # Division A: Twin featured gateway/runtime pods + 12 units (4x3 grid) + featured X509-Notary bridge pod
-    feat_a_names = ("Declarative-Change-Verifier", "K8s-Outbox-Feed-Runtime", "X509-Notary")
+    # Division A: Twin featured gateway/runtime pods + 12 units (4x3 grid) + twin featured Notary & CoDel pods
+    feat_a_names = ("Declarative-Change-Verifier", "K8s-Outbox-Feed-Runtime", "X509-Notary", "Codel-Binpack")
     other_a = [u for u in units if u["division"] == "A" and u["name"] not in feat_a_names]
     for u in units:
         if u["name"] == "Declarative-Change-Verifier":
@@ -87,8 +87,13 @@ def compute_unit_positions(units: list) -> dict:
             }
         elif u["name"] == "X509-Notary":
             pos[u["name"]] = {
-                "x": 326, "y": 786, "w": 548, "h": 128, "cx": 600, "cy": 850,
-                "featured": True, "featured_badge": "NEW // SPIFFE & MERKLE NOTARY", "featured_color": C_ICE,
+                "x": 42, "y": 786, "w": 548, "h": 128, "cx": 316, "cy": 850,
+                "featured": True, "featured_badge": "SPIFFE & MERKLE NOTARY", "featured_color": C_ICE,
+            }
+        elif u["name"] == "Codel-Binpack":
+            pos[u["name"]] = {
+                "x": 610, "y": 786, "w": 548, "h": 128, "cx": 884, "cy": 850,
+                "featured": True, "featured_badge": "NEW // CODEL & SPOT BINPACK", "featured_color": C_GOLD_BRIGHT,
             }
     for idx, u in enumerate(other_a):
         col = idx % 4
@@ -403,10 +408,10 @@ def generate_svg(data: dict) -> str:
     for idx, u in enumerate(units):
         p = pos[u["name"]]
         div = u["division"]
-        if u["name"] == "X509-Notary":
-            d_in = make_curved_conduit(600, 478, 600, p["y"], "bezier")
-            d_out = make_curved_conduit(600, p["y"] + p["h"], 600, 1040, "bezier")
-            col, cls = C_ICE, "flow-fast"
+        if u["name"] in ("X509-Notary", "Codel-Binpack"):
+            d_in = make_curved_conduit(p["cx"], 478, p["cx"], p["y"], "bezier")
+            d_out = make_curved_conduit(p["cx"], p["y"] + p["h"], p["cx"], 1040, "bezier")
+            col, cls = p.get("featured_color", C_ICE), "flow-fast"
         elif p.get("featured") and div == "A":
             d_in = make_curved_conduit(p["cx"], 154, p["cx"], p["y"], "bezier")
             d_out = make_curved_conduit(p["cx"], p["y"] + p["h"], p["cx"], 468, "bezier")
@@ -456,7 +461,7 @@ def generate_svg(data: dict) -> str:
         tx = tp["cx"] - (18 if sp["cx"] < tp["cx"] else -18)
         ty = tp["cy"]
         d = make_curved_conduit(sx, sy, tx, ty, "bezier")
-        is_gw = s_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch", "Idempotent-Sandbox", "Raft-Lsm", "X509-Notary") or t_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch", "Idempotent-Sandbox", "Raft-Lsm", "X509-Notary")
+        is_gw = s_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch", "Idempotent-Sandbox", "Raft-Lsm", "X509-Notary", "Codel-Binpack") or t_name in ("Llm-Gateway-Guardrails", "Declarative-Change-Verifier", "Blackbox-Burnrate-Monitor", "K8s-Outbox-Feed-Runtime", "Paged-Affinity-Dispatch", "Idempotent-Sandbox", "Raft-Lsm", "X509-Notary", "Codel-Binpack")
         lcol = C_GREEN_BRIGHT if ("Llm-Gateway-Guardrails" in (s_name, t_name) or "K8s-Outbox-Feed-Runtime" in (s_name, t_name)) else (C_ICE if ("Blackbox-Burnrate-Monitor" in (s_name, t_name) or "Paged-Affinity-Dispatch" in (s_name, t_name) or "Raft-Lsm" in (s_name, t_name) or "X509-Notary" in (s_name, t_name)) else C_GOLD_BRIGHT)
 
         parts.append(f'<path d="{d}" fill="none" stroke="#0d131d" stroke-width="6.4"/>')
